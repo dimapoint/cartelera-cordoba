@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T00:39",
+ "actualizado": "2026-11-28T17:40",
  "funciones": [
   {
    "fuente": "cinexo",
@@ -28,42 +28,6 @@
   {
    "fuente": "cinexo",
    "cine": "lastipas",
-   "titulo": "El gato con sombrero",
-   "diaDeCine": "2026-11-28",
-   "inicio": "2026-11-28T14:30",
-   "formato": "3D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3443&pid=549",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F549%2Fprimario.png?alt=media",
-   "duracion": 91
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "lastipas",
-   "titulo": "Hechizo: Bienvenidos a Hexe 4D+3D XL",
-   "diaDeCine": "2026-11-28",
-   "inicio": "2026-11-28T13:30",
-   "formato": "4D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3597&pid=550",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F550%2Fprimario.png?alt=media",
-   "duracion": 103
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "lastipas",
-   "titulo": "Hechizo: Bienvenidos a Hexe 4D+3D XL",
-   "diaDeCine": "2026-11-28",
-   "inicio": "2026-11-28T16:00",
-   "formato": "4D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3570&pid=550",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F550%2Fprimario.png?alt=media",
-   "duracion": 103
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "lastipas",
    "titulo": "Hechizo: Bienvenidos a Hexe 4D+3D XL",
    "diaDeCine": "2026-11-28",
    "inicio": "2026-11-28T19:00",
@@ -72,18 +36,6 @@
    "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3571&pid=550",
    "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F550%2Fprimario.png?alt=media",
    "duracion": 103
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "lastipas",
-   "titulo": "La nueva Focker",
-   "diaDeCine": "2026-11-28",
-   "inicio": "2026-11-28T14:50",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3481&pid=551",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F551%2Fprimario.png?alt=media",
-   "duracion": 105
   },
   {
    "fuente": "cinexo",
@@ -150,18 +102,6 @@
    "cine": "lastipas",
    "titulo": "Los juegos del hambre: Amanecer en la cosecha 4D+2D",
    "diaDeCine": "2026-11-28",
-   "inicio": "2026-11-28T15:00",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3638&pid=553",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F553%2Fprimario.png?alt=media",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "lastipas",
-   "titulo": "Los juegos del hambre: Amanecer en la cosecha 4D+2D",
-   "diaDeCine": "2026-11-28",
    "inicio": "2026-11-28T18:10",
    "formato": "2D",
    "version": "SUB",
@@ -180,18 +120,6 @@
    "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3424&pid=576",
    "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F576%2Fprimario.png?alt=media",
    "duracion": 158
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "lastipas",
-   "titulo": "Ebenezer: Los fantasmas de Navidad",
-   "diaDeCine": "2026-11-28",
-   "inicio": "2026-11-28T14:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3508&pid=577",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F577%2Fprimario.png?alt=media",
-   "duracion": 116
   },
   {
    "fuente": "cinexo",
@@ -240,18 +168,6 @@
    "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3629&pid=588",
    "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F588%2Fprimario.png?alt=media",
    "duracion": 103
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "lastipas",
-   "titulo": "Ramayana: El nacimiento de una leyenda",
-   "diaDeCine": "2026-11-28",
-   "inicio": "2026-11-28T15:40",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3608&pid=589",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F589%2Fprimario.png?alt=media",
-   "duracion": 195
   },
   {
    "fuente": "cinexo",
