@@ -1,16 +1,6 @@
 {
- "actualizado": "2026-11-30T00:03",
+ "actualizado": "2026-12-02T08:29",
  "funciones": [
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "EL GATO CON SOMBRERO",
-   "diaDeCine": "2026-11-30",
-   "inicio": "2026-11-30T16:50",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6078"
-  },
   {
    "fuente": "cinemacenter",
    "cine": "altagracia",
@@ -20,16 +10,6 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinemacenter.com.ar/ficha/6078"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-   "diaDeCine": "2026-11-30",
-   "inicio": "2026-11-30T18:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6090"
   },
   {
    "fuente": "cinemacenter",
@@ -45,16 +25,6 @@
    "fuente": "cinemacenter",
    "cine": "altagracia",
    "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-   "diaDeCine": "2026-11-30",
-   "inicio": "2026-11-30T21:40",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6091"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
    "diaDeCine": "2026-12-02",
    "inicio": "2026-12-02T21:40",
    "formato": "2D",
@@ -65,16 +35,6 @@
    "fuente": "cinemacenter",
    "cine": "altagracia",
    "titulo": "LA NUEVA FOCKER",
-   "diaDeCine": "2026-11-30",
-   "inicio": "2026-11-30T19:10",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6129"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "LA NUEVA FOCKER",
    "diaDeCine": "2026-12-02",
    "inicio": "2026-12-02T19:10",
    "formato": "2D",
@@ -90,16 +50,6 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinemacenter.com.ar/ficha/6129"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "LA NUEVA FOCKER",
-   "diaDeCine": "2026-11-30",
-   "inicio": "2026-11-30T22:00",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6130"
   },
   {
    "fuente": "cinemacenter",
@@ -110,36 +60,6 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinemacenter.com.ar/ficha/6130"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "HECHIZO: BIENVENIDOS A HEXE",
-   "diaDeCine": "2026-11-30",
-   "inicio": "2026-11-30T17:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6132"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "HECHIZO: BIENVENIDOS A HEXE",
-   "diaDeCine": "2026-11-30",
-   "inicio": "2026-11-30T19:40",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6132"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "HECHIZO: BIENVENIDOS A HEXE",
-   "diaDeCine": "2026-11-30",
-   "inicio": "2026-11-30T21:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6132"
   },
   {
    "fuente": "cinemacenter",
