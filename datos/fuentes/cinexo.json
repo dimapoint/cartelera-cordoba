@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T05:48",
+ "actualizado": "2026-12-04T18:17",
  "funciones": [
   {
    "fuente": "cinexo",
@@ -18,48 +18,12 @@
    "cine": "lastipas",
    "titulo": "Hechizo: Bienvenidos a Hexe 4D+3D XL",
    "diaDeCine": "2026-12-04",
-   "inicio": "2026-12-04T16:00",
-   "formato": "4D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3676&pid=550",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F550%2Fprimario.png?alt=media",
-   "duracion": 103
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "lastipas",
-   "titulo": "Hechizo: Bienvenidos a Hexe 4D+3D XL",
-   "diaDeCine": "2026-12-04",
    "inicio": "2026-12-04T19:00",
    "formato": "4D",
    "version": "CAST",
    "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3677&pid=550",
    "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F550%2Fprimario.png?alt=media",
    "duracion": 103
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "lastipas",
-   "titulo": "La nueva Focker",
-   "diaDeCine": "2026-12-04",
-   "inicio": "2026-12-04T14:50",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3724&pid=551",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F551%2Fprimario.png?alt=media",
-   "duracion": 105
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "lastipas",
-   "titulo": "La nueva Focker",
-   "diaDeCine": "2026-12-04",
-   "inicio": "2026-12-04T17:20",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3725&pid=551",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F551%2Fprimario.png?alt=media",
-   "duracion": 105
   },
   {
    "fuente": "cinexo",
@@ -114,18 +78,6 @@
    "cine": "lastipas",
    "titulo": "Los juegos del hambre: Amanecer en la cosecha 4D+2D",
    "diaDeCine": "2026-12-04",
-   "inicio": "2026-12-04T15:00",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3651&pid=553",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F553%2Fprimario.png?alt=media",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "lastipas",
-   "titulo": "Los juegos del hambre: Amanecer en la cosecha 4D+2D",
-   "diaDeCine": "2026-12-04",
    "inicio": "2026-12-04T18:10",
    "formato": "2D",
    "version": "CAST",
@@ -160,18 +112,6 @@
   {
    "fuente": "cinexo",
    "cine": "lastipas",
-   "titulo": "Ramayana: El nacimiento de una leyenda",
-   "diaDeCine": "2026-12-04",
-   "inicio": "2026-12-04T15:40",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3763&pid=589",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F589%2Fprimario.png?alt=media",
-   "duracion": 195
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "lastipas",
    "titulo": "La psicópata",
    "diaDeCine": "2026-12-04",
    "inicio": "2026-12-04T21:40",
@@ -180,30 +120,6 @@
    "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3714&pid=594",
    "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F594%2Fprimario.png?alt=media",
    "duracion": 90
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "lastipas",
-   "titulo": "Shaun, el cordero: El monstruo de Mossy Bottom",
-   "diaDeCine": "2026-12-04",
-   "inicio": "2026-12-04T16:40",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3749&pid=595",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F595%2Fprimario.png?alt=media",
-   "duracion": 80
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "lastipas",
-   "titulo": "One Piece: Doble aventura",
-   "diaDeCine": "2026-12-04",
-   "inicio": "2026-12-04T16:50",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3696&pid=596",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F596%2Fprimario.png?alt=media",
-   "duracion": 125
   },
   {
    "fuente": "cinexo",
@@ -2217,18 +2133,6 @@
    "cine": "altagracia",
    "titulo": "HECHIZO: BIENVENIDOS A HEZE",
    "diaDeCine": "2026-12-04",
-   "inicio": "2026-12-04T17:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18934&pid=491",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F491%2Fprimario.png?alt=media",
-   "duracion": 94
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "altagracia",
-   "titulo": "HECHIZO: BIENVENIDOS A HEZE",
-   "diaDeCine": "2026-12-04",
    "inicio": "2026-12-04T19:40",
    "formato": "2D",
    "version": "CAST",
@@ -2247,18 +2151,6 @@
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18961&pid=492",
    "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F492%2Fprimario.png?alt=media",
    "duracion": 106
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "altagracia",
-   "titulo": "SHAUN EL CORDERO: EL MONSTRUO DE MOSSY BOTTOM",
-   "diaDeCine": "2026-12-04",
-   "inicio": "2026-12-04T17:20",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18948&pid=508",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F508%2Fprimario.png?alt=media",
-   "duracion": 80
   },
   {
    "fuente": "cinexo",
