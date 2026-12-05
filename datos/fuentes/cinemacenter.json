@@ -1,16 +1,6 @@
 {
- "actualizado": "2026-12-04T05:48",
+ "actualizado": "2026-12-05T18:03",
  "funciones": [
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-   "diaDeCine": "2026-12-04",
-   "inicio": "2026-12-04T18:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6090"
-  },
   {
    "fuente": "cinemacenter",
    "cine": "altagracia",
@@ -60,16 +50,6 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinemacenter.com.ar/ficha/6090"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-   "diaDeCine": "2026-12-04",
-   "inicio": "2026-12-04T21:40",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6091"
   },
   {
    "fuente": "cinemacenter",
@@ -125,16 +105,6 @@
    "fuente": "cinemacenter",
    "cine": "altagracia",
    "titulo": "LA NUEVA FOCKER",
-   "diaDeCine": "2026-12-04",
-   "inicio": "2026-12-04T21:30",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6130"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "LA NUEVA FOCKER",
    "diaDeCine": "2026-12-05",
    "inicio": "2026-12-05T21:30",
    "formato": "2D",
@@ -180,26 +150,6 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinemacenter.com.ar/ficha/6130"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "HECHIZO: BIENVENIDOS A HEXE",
-   "diaDeCine": "2026-12-04",
-   "inicio": "2026-12-04T17:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6132"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "HECHIZO: BIENVENIDOS A HEXE",
-   "diaDeCine": "2026-12-04",
-   "inicio": "2026-12-04T19:40",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6132"
   },
   {
    "fuente": "cinemacenter",
@@ -300,26 +250,6 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinemacenter.com.ar/ficha/6132"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "SHAUN EL CORDERO: EL MONSTRUO DE MOSSY BOTTOM",
-   "diaDeCine": "2026-12-04",
-   "inicio": "2026-12-04T17:20",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6161"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "SHAUN EL CORDERO: EL MONSTRUO DE MOSSY BOTTOM",
-   "diaDeCine": "2026-12-04",
-   "inicio": "2026-12-04T19:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6161"
   },
   {
    "fuente": "cinemacenter",
