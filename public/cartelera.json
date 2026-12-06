@@ -1,18 +1,17 @@
 {
- "generado": "2026-12-06T18:01",
+ "generado": "2026-12-06T18:26",
  "fuentes": {
   "cinemark": {
    "ok": true,
-   "actualizado": "2026-12-06T18:01"
+   "actualizado": "2026-12-06T18:26"
   },
   "cinexo": {
-   "ok": false,
-   "actualizado": "2026-12-05T23:54",
-   "error": "The operation timed out. en https://apifront.cinexo.com.ar/mobile/consultas/peliculas/PeliculasConFuncionesYHorarios?idComplejo=1009&fecha=17/12/2026"
+   "ok": true,
+   "actualizado": "2026-12-06T18:26"
   },
   "cinemacenter": {
    "ok": true,
-   "actualizado": "2026-12-06T18:01"
+   "actualizado": "2026-12-06T18:26"
   }
  },
  "peliculas": [
@@ -21,14 +20,6 @@
    "titulo": "HECHIZO: BIENVENIDOS A HEXE",
    "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F491%2Fprimario.png?alt=media",
    "duracion": 94,
-   "idiomaOriginal": "otro",
-   "decididoPor": "Wikidata (idioma original: en)"
-  },
-  {
-   "id": "tt45368240",
-   "titulo": "PUEDES VERLO TODO",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013415.jpg",
-   "duracion": 174,
    "idiomaOriginal": "otro",
    "decididoPor": "Wikidata (idioma original: en)"
   },
@@ -69,6 +60,14 @@
    "titulo": "SPIDER-MAN: UN NUEVO DÍA",
    "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013504.jpg",
    "duracion": 163,
+   "idiomaOriginal": "otro",
+   "decididoPor": "Wikidata (idioma original: en)"
+  },
+  {
+   "id": "tt45368240",
+   "titulo": "PUEDES VERLO TODO",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013415.jpg",
+   "duracion": 174,
    "idiomaOriginal": "otro",
    "decididoPor": "Wikidata (idioma original: en)"
   },
@@ -121,18 +120,18 @@
    "decididoPor": "Wikidata (idioma original: en)"
   },
   {
-   "id": "tt2321555",
-   "titulo": "El gato con sombrero",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F549%2Fprimario.png?alt=media",
-   "duracion": 91,
-   "idiomaOriginal": "otro",
-   "decididoPor": "Wikidata (idioma original: en)"
-  },
-  {
    "id": "tt11995650",
    "titulo": "Yo soy Rocky",
    "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F583%2Fprimario.png?alt=media",
    "duracion": 128,
+   "idiomaOriginal": "otro",
+   "decididoPor": "Wikidata (idioma original: en)"
+  },
+  {
+   "id": "tt2321555",
+   "titulo": "El gato con sombrero",
+   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F549%2Fprimario.png?alt=media",
+   "duracion": 91,
    "idiomaOriginal": "otro",
    "decididoPor": "Wikidata (idioma original: en)"
   },
@@ -147,118 +146,17 @@
  ],
  "funciones": [
   {
-   "cine": "lastipas",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T13:30",
-   "formato": "4D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3671&pid=550",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt2321555",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T14:30",
-   "formato": "3D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3703&pid=549",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt36841161",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T14:40",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3791&pid=595",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T14:50",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3732&pid=551",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T15:00",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3655&pid=553",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt27988879",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T15:40",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3765&pid=589",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T16:00",
-   "formato": "4D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3680&pid=550",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt36841161",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T16:40",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3751&pid=595",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "titulo:one piece doble aventura",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T16:50",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3698&pid=596",
-   "estado": "ok"
-  },
-  {
    "cine": "altagracia",
    "pelicula": "tt36841161",
    "diaDeCine": "2026-12-06",
    "inicio": "2026-12-06T17:20",
    "formato": "2D",
    "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18952&pid=508",
-   "estado": "ok",
+   "compra": "https://www.cinemacenter.com.ar/ficha/6161",
+   "estado": "una_fuente",
    "segun": {
-    "cinexo": "CAST",
     "cinemacenter": "CAST"
    }
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T17:20",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3733&pid=551",
-   "estado": "ok"
   },
   {
    "cine": "altagracia",
@@ -267,10 +165,9 @@
    "inicio": "2026-12-06T17:30",
    "formato": "2D",
    "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18938&pid=491",
-   "estado": "ok",
+   "compra": "https://www.cinemacenter.com.ar/ficha/6132",
+   "estado": "una_fuente",
    "segun": {
-    "cinexo": "CAST",
     "cinemacenter": "CAST"
    }
   },
@@ -282,28 +179,6 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3656&pid=553",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt45368240",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T18:20",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/puedes-verlo-todo",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt45368240",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T18:25",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/puedes-verlo-todo",
    "estado": "ok"
   },
   {
@@ -820,17 +695,6 @@
   },
   {
    "cine": "patioolmos",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-07",
-   "inicio": "2026-12-07T13:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 7",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
    "pelicula": "tt34966140",
    "diaDeCine": "2026-12-07",
    "inicio": "2026-12-07T13:00",
@@ -838,6 +702,17 @@
    "version": "CAST",
    "sala": "Sala 6",
    "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-07",
+   "inicio": "2026-12-07T13:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 7",
+   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
    "estado": "ok"
   },
   {
@@ -1800,17 +1675,6 @@
   },
   {
    "cine": "patioolmos",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-08",
-   "inicio": "2026-12-08T13:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 7",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
    "pelicula": "tt34966140",
    "diaDeCine": "2026-12-08",
    "inicio": "2026-12-08T13:00",
@@ -1818,6 +1682,17 @@
    "version": "CAST",
    "sala": "Sala 6",
    "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-08",
+   "inicio": "2026-12-08T13:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 7",
+   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
    "estado": "ok"
   },
   {
@@ -3038,17 +2913,6 @@
   },
   {
    "cine": "patioolmos",
-   "pelicula": "tt36841161",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T17:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/shaun-el-cordero-el-monstruo-de-mossy-bottom",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
    "pelicula": "tt38077943",
    "diaDeCine": "2026-12-09",
    "inicio": "2026-12-09T17:00",
@@ -3056,6 +2920,17 @@
    "version": "CAST",
    "sala": "Sala 4",
    "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt36841161",
+   "diaDeCine": "2026-12-09",
+   "inicio": "2026-12-09T17:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 8",
+   "compra": "https://www.cinemark.com.ar/pelicula/shaun-el-cordero-el-monstruo-de-mossy-bottom",
    "estado": "ok"
   },
   {
