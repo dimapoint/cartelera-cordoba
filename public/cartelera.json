@@ -1,18 +1,18 @@
 {
- "generado": "2026-12-05T23:54",
+ "generado": "2026-12-06T18:01",
  "fuentes": {
   "cinemark": {
    "ok": true,
-   "actualizado": "2026-12-05T23:54"
+   "actualizado": "2026-12-06T18:01"
   },
   "cinexo": {
-   "ok": true,
-   "actualizado": "2026-12-05T23:54"
+   "ok": false,
+   "actualizado": "2026-12-05T23:54",
+   "error": "The operation timed out. en https://apifront.cinexo.com.ar/mobile/consultas/peliculas/PeliculasConFuncionesYHorarios?idComplejo=1009&fecha=17/12/2026"
   },
   "cinemacenter": {
-   "ok": false,
-   "actualizado": "2026-12-05T18:03",
-   "error": "The operation timed out. en https://www.cinemacenter.com.ar/horarios"
+   "ok": true,
+   "actualizado": "2026-12-06T18:01"
   }
  },
  "peliculas": [
@@ -25,26 +25,10 @@
    "decididoPor": "Wikidata (idioma original: en)"
   },
   {
-   "id": "tt36841161",
-   "titulo": "SHAUN, EL CORDERO: EL MONSTRUO DE MOSSY BOTTOM",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013418.jpg",
-   "duracion": 80,
-   "idiomaOriginal": "otro",
-   "decididoPor": "Wikidata (idioma original: en)"
-  },
-  {
-   "id": "tt34374553",
-   "titulo": "LA PSICÓPATA",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013540.jpg",
-   "duracion": 102,
-   "idiomaOriginal": "otro",
-   "decididoPor": "Wikidata (idioma original: en)"
-  },
-  {
-   "id": "tt34966140",
-   "titulo": "LA NUEVA FOCKER",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013425.jpg",
-   "duracion": 105,
+   "id": "tt45368240",
+   "titulo": "PUEDES VERLO TODO",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013415.jpg",
+   "duracion": 174,
    "idiomaOriginal": "otro",
    "decididoPor": "Wikidata (idioma original: en)"
   },
@@ -57,10 +41,26 @@
    "decididoPor": "Wikidata (idioma original: en)"
   },
   {
-   "id": "tt45368240",
-   "titulo": "PUEDES VERLO TODO",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013415.jpg",
-   "duracion": 174,
+   "id": "tt34966140",
+   "titulo": "LA NUEVA FOCKER",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013425.jpg",
+   "duracion": 105,
+   "idiomaOriginal": "otro",
+   "decididoPor": "Wikidata (idioma original: en)"
+  },
+  {
+   "id": "titulo:one piece doble aventura",
+   "titulo": "ONE PIECE: DOBLE AVENTURA",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013514.jpg",
+   "duracion": 124,
+   "idiomaOriginal": "otro",
+   "decididoPor": "manual: anime japonés: programa doble con dos películas de 2001 y 2002"
+  },
+  {
+   "id": "tt34374553",
+   "titulo": "LA PSICÓPATA",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013540.jpg",
+   "duracion": 102,
    "idiomaOriginal": "otro",
    "decididoPor": "Wikidata (idioma original: en)"
   },
@@ -73,12 +73,12 @@
    "decididoPor": "Wikidata (idioma original: en)"
   },
   {
-   "id": "titulo:one piece doble aventura",
-   "titulo": "ONE PIECE: DOBLE AVENTURA",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013514.jpg",
-   "duracion": 124,
+   "id": "tt36841161",
+   "titulo": "SHAUN, EL CORDERO: EL MONSTRUO DE MOSSY BOTTOM",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013418.jpg",
+   "duracion": 80,
    "idiomaOriginal": "otro",
-   "decididoPor": "manual: anime japonés: programa doble con dos películas de 2001 y 2002"
+   "decididoPor": "Wikidata (idioma original: en)"
   },
   {
    "id": "tt1160419",
@@ -113,14 +113,6 @@
    "decididoPor": "Wikidata (idioma original: en)"
   },
   {
-   "id": "tt11995650",
-   "titulo": "Yo soy Rocky",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F583%2Fprimario.png?alt=media",
-   "duracion": 128,
-   "idiomaOriginal": "otro",
-   "decididoPor": "Wikidata (idioma original: en)"
-  },
-  {
    "id": "tt7526136",
    "titulo": "El corazón de la bestia",
    "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F522%2Fprimario.png?alt=media",
@@ -137,6 +129,14 @@
    "decididoPor": "Wikidata (idioma original: en)"
   },
   {
+   "id": "tt11995650",
+   "titulo": "Yo soy Rocky",
+   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F583%2Fprimario.png?alt=media",
+   "duracion": 128,
+   "idiomaOriginal": "otro",
+   "decididoPor": "Wikidata (idioma original: en)"
+  },
+  {
    "id": "tt27988879",
    "titulo": "Ramayana: El nacimiento de una leyenda",
    "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F589%2Fprimario.png?alt=media",
@@ -147,205 +147,6 @@
  ],
  "funciones": [
   {
-   "cine": "altagracia",
-   "pelicula": "tt36841161",
-   "diaDeCine": "2026-12-05",
-   "inicio": "2026-12-05T17:20",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6161",
-   "estado": "una_fuente",
-   "segun": {
-    "cinemacenter": "CAST"
-   }
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-05",
-   "inicio": "2026-12-05T17:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6132",
-   "estado": "una_fuente",
-   "segun": {
-    "cinemacenter": "CAST"
-   }
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-05",
-   "inicio": "2026-12-05T18:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6090",
-   "estado": "una_fuente",
-   "segun": {
-    "cinemacenter": "CAST"
-   }
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt36841161",
-   "diaDeCine": "2026-12-05",
-   "inicio": "2026-12-05T19:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6161",
-   "estado": "una_fuente",
-   "segun": {
-    "cinemacenter": "CAST"
-   }
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-05",
-   "inicio": "2026-12-05T19:40",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6132",
-   "estado": "una_fuente",
-   "segun": {
-    "cinemacenter": "CAST"
-   }
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-05",
-   "inicio": "2026-12-05T21:30",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6130",
-   "estado": "una_fuente",
-   "segun": {
-    "cinemacenter": "SUB"
-   }
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-05",
-   "inicio": "2026-12-05T21:40",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6091",
-   "estado": "una_fuente",
-   "segun": {
-    "cinemacenter": "SUB"
-   }
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-05",
-   "inicio": "2026-12-05T22:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3731&pid=551",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt11995650",
-   "diaDeCine": "2026-12-05",
-   "inicio": "2026-12-05T22:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3757&pid=583",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt36841161",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T12:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/shaun-el-cordero-el-monstruo-de-mossy-bottom",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt34374553",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T12:10",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 3",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-psicopata",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T12:20",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T12:30",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T13:00",
-   "formato": "2D · D-BOX",
-   "version": "CAST",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T13:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T13:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 7",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt36841161",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T13:05",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/shaun-el-cordero-el-monstruo-de-mossy-bottom",
-   "estado": "ok"
-  },
-  {
    "cine": "lastipas",
    "pelicula": "tt38077943",
    "diaDeCine": "2026-12-06",
@@ -353,61 +154,6 @@
    "formato": "4D",
    "version": "CAST",
    "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3671&pid=550",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt36841161",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T14:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/shaun-el-cordero-el-monstruo-de-mossy-bottom",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34374553",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T14:00",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-psicopata",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T14:05",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T14:20",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T14:25",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
    "estado": "ok"
   },
   {
@@ -421,17 +167,6 @@
    "estado": "ok"
   },
   {
-   "cine": "nuevocentro",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T14:30",
-   "formato": "2D · D-BOX",
-   "version": "CAST",
-   "sala": "Sala 3",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
    "cine": "lastipas",
    "pelicula": "tt36841161",
    "diaDeCine": "2026-12-06",
@@ -439,17 +174,6 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3791&pid=595",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt45368240",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T14:45",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/puedes-verlo-todo",
    "estado": "ok"
   },
   {
@@ -463,17 +187,6 @@
    "estado": "ok"
   },
   {
-   "cine": "nuevocentro",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T14:50",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
    "cine": "lastipas",
    "pelicula": "tt32558705",
    "diaDeCine": "2026-12-06",
@@ -481,61 +194,6 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3655&pid=553",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T15:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T15:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 3",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt36841161",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T15:05",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/shaun-el-cordero-el-monstruo-de-mossy-bottom",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T15:15",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T15:30",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 7",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
    "estado": "ok"
   },
   {
@@ -559,39 +217,6 @@
    "estado": "ok"
   },
   {
-   "cine": "nuevocentro",
-   "pelicula": "tt36841161",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T16:10",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/shaun-el-cordero-el-monstruo-de-mossy-bottom",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt22084616",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T16:15",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/spider-man-un-nuevo-nuevo-dia",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T16:20",
-   "formato": "2D · D-BOX",
-   "version": "SUB",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
    "cine": "lastipas",
    "pelicula": "tt36841161",
    "diaDeCine": "2026-12-06",
@@ -609,39 +234,6 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3698&pid=596",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T17:00",
-   "formato": "3D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T17:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt36841161",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T17:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/shaun-el-cordero-el-monstruo-de-mossy-bottom",
    "estado": "ok"
   },
   {
@@ -669,17 +261,6 @@
    "estado": "ok"
   },
   {
-   "cine": "nuevocentro",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T17:20",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
    "cine": "altagracia",
    "pelicula": "tt38077943",
    "diaDeCine": "2026-12-06",
@@ -692,61 +273,6 @@
     "cinexo": "CAST",
     "cinemacenter": "CAST"
    }
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T17:35",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T17:40",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T17:40",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T18:00",
-   "formato": "2D · D-BOX",
-   "version": "SUB",
-   "sala": "Sala 3",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-06",
-   "inicio": "2026-12-06T18:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 7",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
   },
   {
    "cine": "lastipas",
@@ -1294,17 +820,6 @@
   },
   {
    "cine": "patioolmos",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-07",
-   "inicio": "2026-12-07T13:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
    "pelicula": "tt38077943",
    "diaDeCine": "2026-12-07",
    "inicio": "2026-12-07T13:00",
@@ -1312,6 +827,17 @@
    "version": "CAST",
    "sala": "Sala 7",
    "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt34966140",
+   "diaDeCine": "2026-12-07",
+   "inicio": "2026-12-07T13:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
    "estado": "ok"
   },
   {
@@ -3512,17 +3038,6 @@
   },
   {
    "cine": "patioolmos",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T17:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
    "pelicula": "tt36841161",
    "diaDeCine": "2026-12-09",
    "inicio": "2026-12-09T17:00",
@@ -3530,6 +3045,17 @@
    "version": "CAST",
    "sala": "Sala 8",
    "compra": "https://www.cinemark.com.ar/pelicula/shaun-el-cordero-el-monstruo-de-mossy-bottom",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-09",
+   "inicio": "2026-12-09T17:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 4",
+   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
    "estado": "ok"
   },
   {
