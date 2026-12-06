@@ -65,7 +65,7 @@ flowchart TD
 
 Lo que no se resuelve queda como desconocido y se vuelve a intentar en la próxima corrida.
 
-**Si un cine no responde**, el scraper usa el último resguardo de esa fuente y la página avisa de cuándo son esos datos. Cinemacenter es opcional: Cinexo ya cubre Alta Gracia, y desde los servidores de GitHub se cuelga seguido, así que su caída solo deja una advertencia en el log.
+**Si un cine no responde**, el scraper usa el último resguardo de esa fuente y la página avisa de cuándo son esos datos. Cinemacenter es opcional: Cinexo ya cubre Alta Gracia, y desde los servidores de GitHub se cuelga seguido, así que su caída solo deja una advertencia en el log. Cinexo se pide fecha por fecha y a veces se cuelga con una sola: esa fecha se cubre con lo que tenía en la corrida anterior y queda una advertencia; la fuente se da por caída recién si fallan más de dos fechas en la misma corrida, o si la misma fecha lleva más de un día sin responder.
 
 **Antes de escribir**, `scraper/validar.ts` comprueba las invariantes del JSON (ids, estados, que el día de cine cuadre con la hora de inicio, que un conflicto tenga dos versiones distintas). Si algo falla, el archivo no se toca y la página sigue con la última cartelera sana.
 

@@ -10,7 +10,7 @@ import { unificar } from "./unificacion/unificar"
 import { validarCartelera } from "./validar"
 
 const ahora = ahoraEnCordoba()
-const { resultados, estados } = await bajarTodas(ahora)
+const { resultados, estados, avisos } = await bajarTodas(ahora)
 const crudas = Object.values(resultados).flatMap((resultado) => resultado.funciones)
 
 const cache = await leerJson<CacheIdiomas>(RUTAS.cacheIdiomas, {})
@@ -37,5 +37,7 @@ console.log(
 for (const [fuente, estado] of Object.entries(estados)) {
   if (!estado.ok && process.env.GITHUB_ACTIONS) console.log(`::warning title=${fuente} no respondió::${estado.error}`)
 }
+// Una fecha suelta que no respondió se cubrió con la corrida anterior: advertencia, sin fallar.
+for (const aviso of avisos) if (process.env.GITHUB_ACTIONS) console.log(`::warning title=Fecha sin responder::${aviso}`)
 // Falla la corrida si se cayó una fuente que importa, para que GitHub avise por mail.
 if (fuentesCriticasCaidas(estados).length) process.exitCode = 1

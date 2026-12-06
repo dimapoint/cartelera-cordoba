@@ -39,6 +39,15 @@ describe("bajarTodas", () => {
     expect((await Bun.file(rutaDe("cinexo")).json()).actualizado).toBe("2026-11-18T12:00") // no pisa el resguardo
   })
 
+  test("los avisos de una fuente a medias van al log y no al resguardo", async () => {
+    const aMedias = async () => ({ funciones: [crudaDePrueba()], avisos: ["lastipas 2026-12-17 no respondió"] })
+    const { estados, resultados, avisos } = await bajarTodas("2026-11-18T15:00", { cinemark: funciona("A"), cinexo: aMedias, cinemacenter: funciona("C") }, rutaDe)
+    expect(estados.cinexo.ok).toBe(true)
+    expect(avisos).toEqual(["cinexo: lastipas 2026-12-17 no respondió"])
+    expect(resultados.cinexo).not.toHaveProperty("avisos")
+    expect(await Bun.file(rutaDe("cinexo")).json()).not.toHaveProperty("avisos")
+  })
+
   test("una fuente rota sin corridas anteriores queda vacía, sin romper el resto", async () => {
     const { resultados, estados } = await bajarTodas("2026-11-18T15:00", { cinemark: seRompe("HTTP 500"), cinexo: funciona("B"), cinemacenter: funciona("C") }, rutaDe)
     expect(estados.cinemark).toEqual({ ok: false, actualizado: "", error: "HTTP 500" })

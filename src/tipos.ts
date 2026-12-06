@@ -17,11 +17,13 @@ export type FuncionCruda = {
   compra?: string
   poster?: string
   duracion?: number
+  reusadaDesde?: string // solo Cinexo: la fecha no respondió y esto viene del resguardo bajado en ese momento
 }
 
 export type ResultadoFuente = {
   funciones: FuncionCruda[]
   cubreHasta?: string // último día que publica la fuente (Cinemacenter solo publica la semana en curso)
+  avisos?: string[] // problemas parciales que no tiran la fuente (una fecha que no respondió); van al log, no al JSON
 }
 
 export type Funcion = {

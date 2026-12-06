@@ -20,6 +20,7 @@ concurrency:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     environment:
       name: github-pages
       url: ${{ steps.publicar_reintento.outputs.page_url || steps.publicar.outputs.page_url }}
@@ -33,9 +34,11 @@ jobs:
 
       # Si una fuente se cae, el scraper usa sus datos anteriores y termina con error:
       # se publica igual y el job falla al final para que llegue el mail.
+      # Una corrida normal tarda 1 a 5 min; el tope evita que un sitio colgado trabe la cola del cron.
       - name: Bajar horarios
         id: scraper
         continue-on-error: true
+        timeout-minutes: 25
         run: bun run actualizar
 
       # Commitear los datos guarda el historial y además mantiene activo el cron (GitHub lo apaga tras 60 días sin actividad).
