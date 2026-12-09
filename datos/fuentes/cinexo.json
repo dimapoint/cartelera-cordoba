@@ -1,77 +1,6 @@
 {
- "actualizado": "2026-12-08T20:51",
+ "actualizado": "2026-12-09T09:12",
  "funciones": [
-  {
-   "fuente": "cinexo",
-   "cine": "lastipas",
-   "titulo": "La nueva Focker",
-   "diaDeCine": "2026-12-08",
-   "inicio": "2026-12-08T21:50",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3780&pid=551",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F551%2Fprimario.png?alt=media",
-   "duracion": 105
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "lastipas",
-   "titulo": "La nueva Focker",
-   "diaDeCine": "2026-12-08",
-   "inicio": "2026-12-08T22:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3743&pid=551",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F551%2Fprimario.png?alt=media",
-   "duracion": 105
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "lastipas",
-   "titulo": "Los juegos del hambre: Amanecer en la cosecha 4D+2D",
-   "diaDeCine": "2026-12-08",
-   "inicio": "2026-12-08T21:30",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3668&pid=553",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F553%2Fprimario.png?alt=media",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "lastipas",
-   "titulo": "Yo soy Rocky",
-   "diaDeCine": "2026-12-08",
-   "inicio": "2026-12-08T22:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3760&pid=583",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F583%2Fprimario.png?alt=media",
-   "duracion": 128
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "lastipas",
-   "titulo": "La psicópata",
-   "diaDeCine": "2026-12-08",
-   "inicio": "2026-12-08T21:40",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3718&pid=594",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F594%2Fprimario.png?alt=media",
-   "duracion": 90
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "lastipas",
-   "titulo": "Spider-man: Un Nuevo Día 2D+4D XL",
-   "diaDeCine": "2026-12-08",
-   "inicio": "2026-12-08T22:00",
-   "formato": "4D",
-   "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3693&pid=597",
-   "duracion": 150
-  },
   {
    "fuente": "cinexo",
    "cine": "lastipas",
@@ -979,42 +908,6 @@
    "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1925&pid=524",
    "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F524%2Fprimario.png?alt=media",
    "duracion": 165
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "altagracia",
-   "titulo": "LOS JUEGOS EL HAMBRE: AMANECER EN LA COSECHA",
-   "diaDeCine": "2026-12-08",
-   "inicio": "2026-12-08T21:40",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18972&pid=407",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F407%2Fprimario.png?alt=media",
-   "duracion": 120
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "altagracia",
-   "titulo": "LA NUEVA FOCKER",
-   "diaDeCine": "2026-12-08",
-   "inicio": "2026-12-08T21:30",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18965&pid=492",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F492%2Fprimario.png?alt=media",
-   "duracion": 106
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "altagracia",
-   "titulo": "LA PSICÓPATA",
-   "diaDeCine": "2026-12-08",
-   "inicio": "2026-12-08T22:00",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18930&pid=509",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F509%2Fprimario.png?alt=media",
-   "duracion": 104
   },
   {
    "fuente": "cinexo",
