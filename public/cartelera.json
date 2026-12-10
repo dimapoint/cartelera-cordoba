@@ -1,25 +1,34 @@
 {
- "generado": "2026-12-09T09:12",
+ "generado": "2026-12-10T00:51",
  "fuentes": {
   "cinemark": {
    "ok": true,
-   "actualizado": "2026-12-09T09:12"
+   "actualizado": "2026-12-10T00:51"
   },
   "cinexo": {
    "ok": true,
-   "actualizado": "2026-12-09T09:12"
+   "actualizado": "2026-12-10T00:51"
   },
   "cinemacenter": {
-   "ok": true,
-   "actualizado": "2026-12-09T09:12"
+   "ok": false,
+   "actualizado": "2026-12-09T09:12",
+   "error": "The operation timed out. en https://www.cinemacenter.com.ar/horarios"
   }
  },
  "peliculas": [
   {
+   "id": "tt32558705",
+   "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013363.jpg",
+   "duracion": 158,
+   "idiomaOriginal": "otro",
+   "decididoPor": "Wikidata (idioma original: en)"
+  },
+  {
    "id": "tt38077943",
    "titulo": "HECHIZO: BIENVENIDOS A HEXE",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F491%2Fprimario.png?alt=media",
-   "duracion": 94,
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013448.jpg",
+   "duracion": 109,
    "idiomaOriginal": "otro",
    "decididoPor": "Wikidata (idioma original: en)"
   },
@@ -30,54 +39,6 @@
    "duracion": 105,
    "idiomaOriginal": "otro",
    "decididoPor": "Wikidata (idioma original: en)"
-  },
-  {
-   "id": "tt32558705",
-   "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013363.jpg",
-   "duracion": 158,
-   "idiomaOriginal": "otro",
-   "decididoPor": "Wikidata (idioma original: en)"
-  },
-  {
-   "id": "tt36841161",
-   "titulo": "SHAUN, EL CORDERO: EL MONSTRUO DE MOSSY BOTTOM",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013418.jpg",
-   "duracion": 80,
-   "idiomaOriginal": "otro",
-   "decididoPor": "Wikidata (idioma original: en)"
-  },
-  {
-   "id": "tt34374553",
-   "titulo": "LA PSICÓPATA",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013540.jpg",
-   "duracion": 102,
-   "idiomaOriginal": "otro",
-   "decididoPor": "Wikidata (idioma original: en)"
-  },
-  {
-   "id": "tt45368240",
-   "titulo": "PUEDES VERLO TODO",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013415.jpg",
-   "duracion": 174,
-   "idiomaOriginal": "otro",
-   "decididoPor": "Wikidata (idioma original: en)"
-  },
-  {
-   "id": "tt22084616",
-   "titulo": "SPIDER-MAN: UN NUEVO DÍA",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013504.jpg",
-   "duracion": 163,
-   "idiomaOriginal": "otro",
-   "decididoPor": "Wikidata (idioma original: en)"
-  },
-  {
-   "id": "titulo:one piece doble aventura",
-   "titulo": "ONE PIECE: DOBLE AVENTURA",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013514.jpg",
-   "duracion": 124,
-   "idiomaOriginal": "otro",
-   "decididoPor": "manual: anime japonés: programa doble con dos películas de 2001 y 2002"
   },
   {
    "id": "tt38686316",
@@ -102,6 +63,30 @@
    "duracion": 135,
    "idiomaOriginal": "otro",
    "decididoPor": "Wikidata (idioma original: ja)"
+  },
+  {
+   "id": "tt45368240",
+   "titulo": "PUEDES VERLO TODO",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013415.jpg",
+   "duracion": 174,
+   "idiomaOriginal": "otro",
+   "decididoPor": "Wikidata (idioma original: en)"
+  },
+  {
+   "id": "tt22084616",
+   "titulo": "SPIDER-MAN: UN NUEVO DÍA",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013504.jpg",
+   "duracion": 163,
+   "idiomaOriginal": "otro",
+   "decididoPor": "Wikidata (idioma original: en)"
+  },
+  {
+   "id": "tt34374553",
+   "titulo": "LA PSICÓPATA",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013540.jpg",
+   "duracion": 102,
+   "idiomaOriginal": "otro",
+   "decididoPor": "Wikidata (idioma original: en)"
   },
   {
    "id": "tt1160419",
@@ -136,959 +121,15 @@
    "decididoPor": "Wikidata (idioma original: en)"
   },
   {
-   "id": "tt7526136",
-   "titulo": "El corazón de la bestia",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F522%2Fprimario.png?alt=media",
-   "duracion": 102,
+   "id": "tt36841161",
+   "titulo": "SHAUN EL CORDERO: EL MONSTRUO DE MOSSY BOTTOM",
+   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F508%2Fprimario.png?alt=media",
+   "duracion": 80,
    "idiomaOriginal": "otro",
    "decididoPor": "Wikidata (idioma original: en)"
-  },
-  {
-   "id": "tt11995650",
-   "titulo": "Yo soy Rocky",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F583%2Fprimario.png?alt=media",
-   "duracion": 128,
-   "idiomaOriginal": "otro",
-   "decididoPor": "Wikidata (idioma original: en)"
-  },
-  {
-   "id": "tt27988879",
-   "titulo": "Ramayana: El nacimiento de una leyenda",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F589%2Fprimario.png?alt=media",
-   "duracion": 195,
-   "idiomaOriginal": "otro",
-   "decididoPor": "Wikidata (idioma original: hi)"
   }
  ],
  "funciones": [
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T12:20",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T12:30",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T13:00",
-   "formato": "2D · D-BOX",
-   "version": "CAST",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T13:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T13:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 7",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt36841161",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T13:05",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/shaun-el-cordero-el-monstruo-de-mossy-bottom",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt36841161",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T14:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/shaun-el-cordero-el-monstruo-de-mossy-bottom",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34374553",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T14:00",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-psicopata",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T14:05",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T14:20",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T14:25",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T14:30",
-   "formato": "2D · D-BOX",
-   "version": "CAST",
-   "sala": "Sala 3",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt45368240",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T14:45",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/puedes-verlo-todo",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T14:50",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3744&pid=551",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T14:50",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T15:00",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3661&pid=553",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T15:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T15:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 3",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt36841161",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T15:05",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/shaun-el-cordero-el-monstruo-de-mossy-bottom",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T15:15",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T15:30",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 7",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt27988879",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T15:40",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3768&pid=589",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T16:00",
-   "formato": "4D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3686&pid=550",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt36841161",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T16:10",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/shaun-el-cordero-el-monstruo-de-mossy-bottom",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt22084616",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T16:15",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/spider-man-un-nuevo-nuevo-dia",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T16:20",
-   "formato": "2D · D-BOX",
-   "version": "SUB",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt36841161",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T16:40",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3754&pid=595",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "titulo:one piece doble aventura",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T16:50",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3701&pid=596",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T17:00",
-   "formato": "3D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T17:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt36841161",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T17:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/shaun-el-cordero-el-monstruo-de-mossy-bottom",
-   "estado": "ok"
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt36841161",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T17:20",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18958&pid=508",
-   "estado": "ok",
-   "segun": {
-    "cinexo": "CAST",
-    "cinemacenter": "CAST"
-   }
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T17:20",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3745&pid=551",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T17:20",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T17:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18944&pid=491",
-   "estado": "ok",
-   "segun": {
-    "cinexo": "CAST",
-    "cinemacenter": "CAST"
-   }
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T17:35",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T17:40",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T17:40",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T18:00",
-   "formato": "2D · D-BOX",
-   "version": "SUB",
-   "sala": "Sala 3",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T18:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 7",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T18:10",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3662&pid=553",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt45368240",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T18:20",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/puedes-verlo-todo",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt45368240",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T18:25",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/puedes-verlo-todo",
-   "estado": "ok"
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T18:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18924&pid=407",
-   "estado": "ok",
-   "segun": {
-    "cinexo": "CAST",
-    "cinemacenter": "CAST"
-   }
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T18:30",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 3",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T19:00",
-   "formato": "4D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3687&pid=550",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T19:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt7526136",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T19:10",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3712&pid=522",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T19:20",
-   "formato": "3D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3789&pid=598",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T19:25",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt36841161",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T19:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18959&pid=508",
-   "estado": "ok",
-   "segun": {
-    "cinexo": "CAST",
-    "cinemacenter": "CAST"
-   }
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T19:40",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18945&pid=491",
-   "estado": "ok",
-   "segun": {
-    "cinexo": "CAST",
-    "cinemacenter": "CAST"
-   }
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T19:40",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3781&pid=551",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T19:40",
-   "formato": "2D · D-BOX",
-   "version": "CAST",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T19:40",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T19:50",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "titulo:one piece doble aventura",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T20:00",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/one-piece-doble-aventura",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T20:05",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T20:10",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3746&pid=551",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt34374553",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T20:20",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-psicopata",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34374553",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T20:30",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 7",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-psicopata",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T21:05",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T21:30",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18966&pid=492",
-   "estado": "ok",
-   "segun": {
-    "cinexo": "SUB",
-    "cinemacenter": "SUB"
-   }
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T21:30",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3669&pid=553",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T21:30",
-   "formato": "2D · D-BOX",
-   "version": "SUB",
-   "sala": "Sala 3",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T21:40",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18973&pid=407",
-   "estado": "ok",
-   "segun": {
-    "cinexo": "SUB",
-    "cinemacenter": "SUB"
-   }
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt34374553",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T21:40",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3719&pid=594",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T21:50",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3782&pid=551",
-   "estado": "ok"
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt34374553",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T22:00",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18931&pid=509",
-   "estado": "una_fuente",
-   "segun": {
-    "cinexo": "SUB"
-   }
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt22084616",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T22:00",
-   "formato": "4D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3694&pid=597",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt22084616",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T22:00",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/spider-man-un-nuevo-nuevo-dia",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt22084616",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T22:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/spider-man-un-nuevo-nuevo-dia",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt45368240",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T22:05",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/puedes-verlo-todo",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T22:05",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 3",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T22:20",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T22:25",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T22:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3747&pid=551",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt11995650",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T22:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3761&pid=583",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T22:30",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T22:30",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt34374553",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T22:50",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-psicopata",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34374553",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T22:50",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 7",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-psicopata",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T23:00",
-   "formato": "2D · D-BOX",
-   "version": "SUB",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-09",
-   "inicio": "2026-12-09T23:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
   {
    "cine": "nuevocentro",
    "pelicula": "tt32558705",
@@ -1185,6 +226,17 @@
    "formato": "2D",
    "version": "SUB",
    "sala": "Sala 5",
+   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
+   "estado": "ok"
+  },
+  {
+   "cine": "nuevocentro",
+   "pelicula": "tt32558705",
+   "diaDeCine": "2026-12-10",
+   "inicio": "2026-12-10T14:10",
+   "formato": "2D · D-BOX",
+   "version": "SUB",
+   "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
    "estado": "ok"
   },
@@ -1332,6 +384,37 @@
    "estado": "ok"
   },
   {
+   "cine": "altagracia",
+   "pelicula": "tt36841161",
+   "diaDeCine": "2026-12-10",
+   "inicio": "2026-12-10T17:20",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18974&pid=508",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-10",
+   "inicio": "2026-12-10T17:30",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18994&pid=491",
+   "estado": "ok"
+  },
+  {
+   "cine": "nuevocentro",
+   "pelicula": "tt32558705",
+   "diaDeCine": "2026-12-10",
+   "inicio": "2026-12-10T17:30",
+   "formato": "2D · D-BOX",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt38077943",
    "diaDeCine": "2026-12-10",
@@ -1398,6 +481,16 @@
    "estado": "ok"
   },
   {
+   "cine": "altagracia",
+   "pelicula": "tt32558705",
+   "diaDeCine": "2026-12-10",
+   "inicio": "2026-12-10T18:30",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19004&pid=407",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt32558705",
    "diaDeCine": "2026-12-10",
@@ -1450,6 +543,26 @@
    "version": "SUB",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/realmente-amor-2003",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt34966140",
+   "diaDeCine": "2026-12-10",
+   "inicio": "2026-12-10T19:20",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18979&pid=492",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-10",
+   "inicio": "2026-12-10T19:40",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18999&pid=491",
    "estado": "ok"
   },
   {
@@ -1519,6 +632,17 @@
    "estado": "ok"
   },
   {
+   "cine": "nuevocentro",
+   "pelicula": "tt32558705",
+   "diaDeCine": "2026-12-10",
+   "inicio": "2026-12-10T21:00",
+   "formato": "2D · D-BOX",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt32558705",
    "diaDeCine": "2026-12-10",
@@ -1527,6 +651,36 @@
    "version": "CAST",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt34966140",
+   "diaDeCine": "2026-12-10",
+   "inicio": "2026-12-10T21:30",
+   "formato": "2D",
+   "version": "SUB",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18984&pid=492",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt32558705",
+   "diaDeCine": "2026-12-10",
+   "inicio": "2026-12-10T21:40",
+   "formato": "2D",
+   "version": "SUB",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19009&pid=407",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt34374553",
+   "diaDeCine": "2026-12-10",
+   "inicio": "2026-12-10T22:00",
+   "formato": "2D",
+   "version": "SUB",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18989&pid=509",
    "estado": "ok"
   },
   {
@@ -1915,6 +1069,26 @@
    "estado": "ok"
   },
   {
+   "cine": "altagracia",
+   "pelicula": "tt36841161",
+   "diaDeCine": "2026-12-11",
+   "inicio": "2026-12-11T17:20",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18975&pid=508",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-11",
+   "inicio": "2026-12-11T17:30",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18995&pid=491",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt38077943",
    "diaDeCine": "2026-12-11",
@@ -1992,6 +1166,16 @@
    "estado": "ok"
   },
   {
+   "cine": "altagracia",
+   "pelicula": "tt32558705",
+   "diaDeCine": "2026-12-11",
+   "inicio": "2026-12-11T18:30",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19005&pid=407",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt32558705",
    "diaDeCine": "2026-12-11",
@@ -2044,6 +1228,26 @@
    "version": "SUB",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/realmente-amor-2003",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt34966140",
+   "diaDeCine": "2026-12-11",
+   "inicio": "2026-12-11T19:20",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18980&pid=492",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-11",
+   "inicio": "2026-12-11T19:40",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19000&pid=491",
    "estado": "ok"
   },
   {
@@ -2124,6 +1328,16 @@
    "estado": "ok"
   },
   {
+   "cine": "altagracia",
+   "pelicula": "tt34966140",
+   "diaDeCine": "2026-12-11",
+   "inicio": "2026-12-11T21:30",
+   "formato": "2D",
+   "version": "SUB",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18985&pid=492",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt32558705",
    "diaDeCine": "2026-12-11",
@@ -2132,6 +1346,26 @@
    "version": "CAST",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt32558705",
+   "diaDeCine": "2026-12-11",
+   "inicio": "2026-12-11T21:40",
+   "formato": "2D",
+   "version": "SUB",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19010&pid=407",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt34374553",
+   "diaDeCine": "2026-12-11",
+   "inicio": "2026-12-11T22:00",
+   "formato": "2D",
+   "version": "SUB",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18990&pid=509",
    "estado": "ok"
   },
   {
@@ -2520,6 +1754,26 @@
    "estado": "ok"
   },
   {
+   "cine": "altagracia",
+   "pelicula": "tt36841161",
+   "diaDeCine": "2026-12-12",
+   "inicio": "2026-12-12T17:20",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18976&pid=508",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-12",
+   "inicio": "2026-12-12T17:30",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18996&pid=491",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt38077943",
    "diaDeCine": "2026-12-12",
@@ -2597,6 +1851,16 @@
    "estado": "ok"
   },
   {
+   "cine": "altagracia",
+   "pelicula": "tt32558705",
+   "diaDeCine": "2026-12-12",
+   "inicio": "2026-12-12T18:30",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19006&pid=407",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt32558705",
    "diaDeCine": "2026-12-12",
@@ -2649,6 +1913,26 @@
    "version": "SUB",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/realmente-amor-2003",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt34966140",
+   "diaDeCine": "2026-12-12",
+   "inicio": "2026-12-12T19:20",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18981&pid=492",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-12",
+   "inicio": "2026-12-12T19:40",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19001&pid=491",
    "estado": "ok"
   },
   {
@@ -2729,6 +2013,16 @@
    "estado": "ok"
   },
   {
+   "cine": "altagracia",
+   "pelicula": "tt34966140",
+   "diaDeCine": "2026-12-12",
+   "inicio": "2026-12-12T21:30",
+   "formato": "2D",
+   "version": "SUB",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18986&pid=492",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt32558705",
    "diaDeCine": "2026-12-12",
@@ -2737,6 +2031,26 @@
    "version": "CAST",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt32558705",
+   "diaDeCine": "2026-12-12",
+   "inicio": "2026-12-12T21:40",
+   "formato": "2D",
+   "version": "SUB",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19011&pid=407",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt34374553",
+   "diaDeCine": "2026-12-12",
+   "inicio": "2026-12-12T22:00",
+   "formato": "2D",
+   "version": "SUB",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18991&pid=509",
    "estado": "ok"
   },
   {
@@ -3125,6 +2439,26 @@
    "estado": "ok"
   },
   {
+   "cine": "altagracia",
+   "pelicula": "tt36841161",
+   "diaDeCine": "2026-12-13",
+   "inicio": "2026-12-13T17:20",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18977&pid=508",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-13",
+   "inicio": "2026-12-13T17:30",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18997&pid=491",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt38077943",
    "diaDeCine": "2026-12-13",
@@ -3202,6 +2536,16 @@
    "estado": "ok"
   },
   {
+   "cine": "altagracia",
+   "pelicula": "tt32558705",
+   "diaDeCine": "2026-12-13",
+   "inicio": "2026-12-13T18:30",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19007&pid=407",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt32558705",
    "diaDeCine": "2026-12-13",
@@ -3254,6 +2598,26 @@
    "version": "SUB",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/realmente-amor-2003",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt34966140",
+   "diaDeCine": "2026-12-13",
+   "inicio": "2026-12-13T19:20",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18982&pid=492",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-13",
+   "inicio": "2026-12-13T19:40",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19002&pid=491",
    "estado": "ok"
   },
   {
@@ -3334,6 +2698,16 @@
    "estado": "ok"
   },
   {
+   "cine": "altagracia",
+   "pelicula": "tt34966140",
+   "diaDeCine": "2026-12-13",
+   "inicio": "2026-12-13T21:30",
+   "formato": "2D",
+   "version": "SUB",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18987&pid=492",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt32558705",
    "diaDeCine": "2026-12-13",
@@ -3342,6 +2716,26 @@
    "version": "CAST",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt32558705",
+   "diaDeCine": "2026-12-13",
+   "inicio": "2026-12-13T21:40",
+   "formato": "2D",
+   "version": "SUB",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19012&pid=407",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt34374553",
+   "diaDeCine": "2026-12-13",
+   "inicio": "2026-12-13T22:00",
+   "formato": "2D",
+   "version": "SUB",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18992&pid=509",
    "estado": "ok"
   },
   {
@@ -3730,6 +3124,26 @@
    "estado": "ok"
   },
   {
+   "cine": "altagracia",
+   "pelicula": "tt36841161",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T17:20",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18978&pid=508",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T17:30",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18998&pid=491",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt38077943",
    "diaDeCine": "2026-12-14",
@@ -3807,6 +3221,16 @@
    "estado": "ok"
   },
   {
+   "cine": "altagracia",
+   "pelicula": "tt32558705",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T18:30",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19008&pid=407",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt32558705",
    "diaDeCine": "2026-12-14",
@@ -3859,6 +3283,26 @@
    "version": "SUB",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/realmente-amor-2003",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt34966140",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T19:20",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18983&pid=492",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T19:40",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19003&pid=491",
    "estado": "ok"
   },
   {
@@ -3939,6 +3383,16 @@
    "estado": "ok"
   },
   {
+   "cine": "altagracia",
+   "pelicula": "tt34966140",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T21:30",
+   "formato": "2D",
+   "version": "SUB",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18988&pid=492",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt32558705",
    "diaDeCine": "2026-12-14",
@@ -3947,6 +3401,26 @@
    "version": "CAST",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt32558705",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T21:40",
+   "formato": "2D",
+   "version": "SUB",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19013&pid=407",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt34374553",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T22:00",
+   "formato": "2D",
+   "version": "SUB",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18993&pid=509",
    "estado": "ok"
   },
   {
@@ -4232,6 +3706,17 @@
    "estado": "ok"
   },
   {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-16T00:10",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "lastipas",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-15",
@@ -4319,6 +3804,17 @@
    "estado": "ok"
   },
   {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-16T01:05",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 7",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "lastipas",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-15",
@@ -4336,6 +3832,17 @@
    "formato": "3D",
    "version": "CAST",
    "sala": "Sala 8",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "nuevocentro",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-16T01:50",
+   "formato": "2D · D-BOX",
+   "version": "SUB",
+   "sala": "Sala 1",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -4546,6 +4053,16 @@
    "estado": "ok"
   },
   {
+   "cine": "altagracia",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-16",
+   "inicio": "2026-12-16T16:00",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19018&pid=491",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-16",
@@ -4554,6 +4071,16 @@
    "version": "CAST",
    "sala": "Sala 2",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-16",
+   "inicio": "2026-12-16T17:00",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19015&pid=463",
    "estado": "ok"
   },
   {
@@ -4618,6 +4145,16 @@
    "version": "SUB",
    "sala": "Sala 6",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt31378509",
+   "diaDeCine": "2026-12-16",
+   "inicio": "2026-12-16T18:10",
+   "formato": "2D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19016&pid=489",
    "estado": "ok"
   },
   {
@@ -4707,6 +4244,16 @@
    "estado": "ok"
   },
   {
+   "cine": "altagracia",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-16",
+   "inicio": "2026-12-16T20:20",
+   "formato": "3D",
+   "version": "CAST",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19014&pid=464",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-16",
@@ -4747,6 +4294,16 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18377&pid=463",
+   "estado": "ok"
+  },
+  {
+   "cine": "altagracia",
+   "pelicula": "tt31378509",
+   "diaDeCine": "2026-12-16",
+   "inicio": "2026-12-16T21:30",
+   "formato": "2D",
+   "version": "SUB",
+   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19017&pid=489",
    "estado": "ok"
   },
   {
@@ -7729,19 +7286,6 @@
    "estado": "ok"
   },
   {
-   "cine": "altagracia",
-   "pelicula": "tt21357150",
-   "diaDeCine": "2026-12-22",
-   "inicio": "2026-12-22T18:00",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18391&pid=463",
-   "estado": "sospechosa",
-   "segun": {
-    "cinexo": "CAST"
-   }
-  },
-  {
    "cine": "lastipas",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-22",
@@ -7881,19 +7425,6 @@
    "sala": "Sala 4",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt21357150",
-   "diaDeCine": "2026-12-22",
-   "inicio": "2026-12-22T21:20",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18383&pid=463",
-   "estado": "sospechosa",
-   "segun": {
-    "cinexo": "SUB"
-   }
   },
   {
    "cine": "lastipas",
