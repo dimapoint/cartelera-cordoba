@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T00:51",
+ "actualizado": "2026-12-11T03:18",
  "funciones": [
   {
    "fuente": "cinexo",
@@ -681,102 +681,6 @@
    "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1925&pid=524",
    "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F1009%2F524%2Fprimario.png?alt=media",
    "duracion": 165
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "altagracia",
-   "titulo": "LOS JUEGOS EL HAMBRE: AMANECER EN LA COSECHA",
-   "diaDeCine": "2026-12-10",
-   "inicio": "2026-12-10T18:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19004&pid=407",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F407%2Fprimario.png?alt=media",
-   "duracion": 120
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "altagracia",
-   "titulo": "LOS JUEGOS EL HAMBRE: AMANECER EN LA COSECHA",
-   "diaDeCine": "2026-12-10",
-   "inicio": "2026-12-10T21:40",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19009&pid=407",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F407%2Fprimario.png?alt=media",
-   "duracion": 120
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "altagracia",
-   "titulo": "HECHIZO: BIENVENIDOS A HEZE",
-   "diaDeCine": "2026-12-10",
-   "inicio": "2026-12-10T17:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18994&pid=491",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F491%2Fprimario.png?alt=media",
-   "duracion": 94
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "altagracia",
-   "titulo": "HECHIZO: BIENVENIDOS A HEZE",
-   "diaDeCine": "2026-12-10",
-   "inicio": "2026-12-10T19:40",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18999&pid=491",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F491%2Fprimario.png?alt=media",
-   "duracion": 94
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "altagracia",
-   "titulo": "LA NUEVA FOCKER",
-   "diaDeCine": "2026-12-10",
-   "inicio": "2026-12-10T19:20",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18979&pid=492",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F492%2Fprimario.png?alt=media",
-   "duracion": 106
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "altagracia",
-   "titulo": "LA NUEVA FOCKER",
-   "diaDeCine": "2026-12-10",
-   "inicio": "2026-12-10T21:30",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18984&pid=492",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F492%2Fprimario.png?alt=media",
-   "duracion": 106
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "altagracia",
-   "titulo": "SHAUN EL CORDERO: EL MONSTRUO DE MOSSY BOTTOM",
-   "diaDeCine": "2026-12-10",
-   "inicio": "2026-12-10T17:20",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18974&pid=508",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F508%2Fprimario.png?alt=media",
-   "duracion": 80
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "altagracia",
-   "titulo": "LA PSICÓPATA",
-   "diaDeCine": "2026-12-10",
-   "inicio": "2026-12-10T22:00",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18989&pid=509",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F509%2Fprimario.png?alt=media",
-   "duracion": 104
   },
   {
    "fuente": "cinexo",
