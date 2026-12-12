@@ -1,34 +1,42 @@
 {
- "generado": "2026-12-11T03:18",
+ "generado": "2026-12-12T03:16",
  "fuentes": {
   "cinemark": {
    "ok": true,
-   "actualizado": "2026-12-11T03:18"
+   "actualizado": "2026-12-12T03:16"
   },
   "cinexo": {
-   "ok": true,
-   "actualizado": "2026-12-11T03:18"
+   "ok": false,
+   "actualizado": "2026-12-11T03:18",
+   "error": "Cinexo: 0 funciones en lastipas"
   },
   "cinemacenter": {
-   "ok": false,
-   "actualizado": "2026-12-09T09:12",
-   "error": "The operation timed out. en https://www.cinemacenter.com.ar/horarios"
+   "ok": true,
+   "actualizado": "2026-12-12T03:16"
   }
  },
  "peliculas": [
+  {
+   "id": "tt38077943",
+   "titulo": "HECHIZO: BIENVENIDOS A HEXE",
+   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F491%2Fprimario.png?alt=media",
+   "duracion": 94,
+   "idiomaOriginal": "otro",
+   "decididoPor": "Wikidata (idioma original: en)"
+  },
+  {
+   "id": "tt31378509",
+   "titulo": "DUNA: PARTE TRES",
+   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F489%2Fprimario.png?alt=media",
+   "duracion": 180,
+   "idiomaOriginal": "otro",
+   "decididoPor": "Wikidata (idioma original: en)"
+  },
   {
    "id": "tt32558705",
    "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
    "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013363.jpg",
    "duracion": 158,
-   "idiomaOriginal": "otro",
-   "decididoPor": "Wikidata (idioma original: en)"
-  },
-  {
-   "id": "tt38077943",
-   "titulo": "HECHIZO: BIENVENIDOS A HEXE",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013448.jpg",
-   "duracion": 109,
    "idiomaOriginal": "otro",
    "decididoPor": "Wikidata (idioma original: en)"
   },
@@ -89,14 +97,6 @@
    "decididoPor": "Wikidata (idioma original: en)"
   },
   {
-   "id": "tt15239678",
-   "titulo": "DUNA: PARTE DOS (2024)",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00009837.jpg",
-   "duracion": 175,
-   "idiomaOriginal": "otro",
-   "decididoPor": "Wikidata (idioma original: en)"
-  },
-  {
    "id": "tt1160419",
    "titulo": "DUNA (2021)",
    "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013517.jpg",
@@ -105,10 +105,10 @@
    "decididoPor": "Wikidata (idioma original: en)"
   },
   {
-   "id": "tt31378509",
-   "titulo": "DUNA: PARTE TRES",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
-   "duracion": 150,
+   "id": "tt15239678",
+   "titulo": "DUNA: PARTE DOS (2024)",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00009837.jpg",
+   "duracion": 175,
    "idiomaOriginal": "otro",
    "decididoPor": "Wikidata (idioma original: en)"
   },
@@ -130,691 +130,6 @@
   }
  ],
  "funciones": [
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T12:00",
-   "formato": "2D · D-BOX",
-   "version": "SUB",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T12:30",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T12:50",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T13:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt38686316",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T13:25",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 7",
-   "compra": "https://www.cinemark.com.ar/pelicula/el-angel-guardian",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt0314331",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T13:50",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/realmente-amor-2003",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T14:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34384661",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T14:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/godzilla-minus-zero-minus-color",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T14:05",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T14:30",
-   "formato": "2D · D-BOX",
-   "version": "SUB",
-   "sala": "Sala 3",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T14:30",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt45368240",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T14:45",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/puedes-verlo-todo",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt22084616",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T14:55",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/spider-man-un-nuevo-nuevo-dia",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T15:00",
-   "formato": "3D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T15:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 3",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T15:20",
-   "formato": "2D · D-BOX",
-   "version": "CAST",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T15:20",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T15:20",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34374553",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T15:40",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 7",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-psicopata",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T16:30",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt34374553",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T16:45",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-psicopata",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt0314331",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T17:00",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/realmente-amor-2003",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T17:10",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt36841161",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T17:20",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18975&pid=508",
-   "estado": "ok"
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T17:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18995&pid=491",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T17:30",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T17:35",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T17:40",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T17:50",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T18:00",
-   "formato": "2D · D-BOX",
-   "version": "CAST",
-   "sala": "Sala 3",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt38686316",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T18:15",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 7",
-   "compra": "https://www.cinemark.com.ar/pelicula/el-angel-guardian",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt45368240",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T18:25",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/puedes-verlo-todo",
-   "estado": "ok"
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T18:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19005&pid=407",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T18:35",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 3",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T18:40",
-   "formato": "2D · D-BOX",
-   "version": "SUB",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt22084616",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T18:40",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/spider-man-un-nuevo-nuevo-dia",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt22084616",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T19:00",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/spider-man-un-nuevo-nuevo-dia",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt0314331",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T19:15",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/realmente-amor-2003",
-   "estado": "ok"
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T19:20",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18980&pid=492",
-   "estado": "ok"
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T19:40",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19000&pid=491",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T19:45",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T20:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34384661",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T20:00",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/godzilla-minus-zero-minus-color",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T20:10",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T20:20",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34374553",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T20:30",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 7",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-psicopata",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T21:05",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T21:30",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18985&pid=492",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T21:30",
-   "formato": "2D · D-BOX",
-   "version": "CAST",
-   "sala": "Sala 3",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T21:40",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19010&pid=407",
-   "estado": "ok"
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt34374553",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T22:00",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18990&pid=509",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt15239678",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T22:00",
-   "formato": "2D · D-BOX",
-   "version": "SUB",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-dos-2024",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt15239678",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T22:00",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 3",
-   "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-dos-2024",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt45368240",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T22:05",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/puedes-verlo-todo",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt45368240",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T22:10",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/puedes-verlo-todo",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt22084616",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T22:10",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/spider-man-un-nuevo-nuevo-dia",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T22:20",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt22084616",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T22:30",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/spider-man-un-nuevo-nuevo-dia",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T22:35",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T22:40",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T22:50",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt0314331",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T22:50",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/realmente-amor-2003",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt38686316",
-   "diaDeCine": "2026-12-11",
-   "inicio": "2026-12-11T23:00",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 7",
-   "compra": "https://www.cinemark.com.ar/pelicula/el-angel-guardian",
-   "estado": "ok"
-  },
   {
    "cine": "nuevocentro",
    "pelicula": "tt32558705",
@@ -1076,7 +391,10 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18976&pid=508",
-   "estado": "ok"
+   "estado": "una_fuente",
+   "segun": {
+    "cinexo": "CAST"
+   }
   },
   {
    "cine": "altagracia",
@@ -1086,7 +404,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18996&pid=491",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "nuevocentro",
@@ -1173,7 +495,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19006&pid=407",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "patioolmos",
@@ -1238,7 +564,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18981&pid=492",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "altagracia",
@@ -1248,7 +578,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19001&pid=491",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "patioolmos",
@@ -1335,7 +669,11 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18986&pid=492",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "SUB",
+    "cinemacenter": "SUB"
+   }
   },
   {
    "cine": "nuevocentro",
@@ -1356,7 +694,11 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19011&pid=407",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "SUB",
+    "cinemacenter": "SUB"
+   }
   },
   {
    "cine": "altagracia",
@@ -1366,7 +708,11 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18991&pid=509",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "SUB",
+    "cinemacenter": "SUB"
+   }
   },
   {
    "cine": "nuevocentro",
@@ -1761,7 +1107,10 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18977&pid=508",
-   "estado": "ok"
+   "estado": "una_fuente",
+   "segun": {
+    "cinexo": "CAST"
+   }
   },
   {
    "cine": "altagracia",
@@ -1771,7 +1120,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18997&pid=491",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "nuevocentro",
@@ -1858,7 +1211,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19007&pid=407",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "patioolmos",
@@ -1923,7 +1280,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18982&pid=492",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "altagracia",
@@ -1933,7 +1294,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19002&pid=491",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "patioolmos",
@@ -2020,7 +1385,11 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18987&pid=492",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "SUB",
+    "cinemacenter": "SUB"
+   }
   },
   {
    "cine": "nuevocentro",
@@ -2041,7 +1410,11 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19012&pid=407",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "SUB",
+    "cinemacenter": "SUB"
+   }
   },
   {
    "cine": "altagracia",
@@ -2051,7 +1424,11 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18992&pid=509",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "SUB",
+    "cinemacenter": "SUB"
+   }
   },
   {
    "cine": "nuevocentro",
@@ -2446,7 +1823,10 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18978&pid=508",
-   "estado": "ok"
+   "estado": "una_fuente",
+   "segun": {
+    "cinexo": "CAST"
+   }
   },
   {
    "cine": "altagracia",
@@ -2456,7 +1836,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18998&pid=491",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "nuevocentro",
@@ -2543,7 +1927,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19008&pid=407",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "patioolmos",
@@ -2597,7 +1985,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18983&pid=492",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "altagracia",
@@ -2607,7 +1999,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19003&pid=491",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "patioolmos",
@@ -2694,7 +2090,11 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18988&pid=492",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "SUB",
+    "cinemacenter": "SUB"
+   }
   },
   {
    "cine": "nuevocentro",
@@ -2715,7 +2115,11 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19013&pid=407",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "SUB",
+    "cinemacenter": "SUB"
+   }
   },
   {
    "cine": "altagracia",
@@ -2725,7 +2129,11 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18993&pid=509",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "SUB",
+    "cinemacenter": "SUB"
+   }
   },
   {
    "cine": "patioolmos",
@@ -2882,6 +2290,28 @@
    "estado": "ok"
   },
   {
+   "cine": "nuevocentro",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T12:40",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
+   "estado": "ok"
+  },
+  {
+   "cine": "nuevocentro",
+   "pelicula": "tt0314331",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T12:50",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 5",
+   "compra": "https://www.cinemark.com.ar/pelicula/realmente-amor-2003",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt45368240",
    "diaDeCine": "2026-12-15",
@@ -2904,6 +2334,17 @@
    "estado": "ok"
   },
   {
+   "cine": "nuevocentro",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T13:20",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt38686316",
    "diaDeCine": "2026-12-15",
@@ -2915,6 +2356,17 @@
    "estado": "ok"
   },
   {
+   "cine": "nuevocentro",
+   "pelicula": "tt32558705",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T13:30",
+   "formato": "2D · D-BOX",
+   "version": "SUB",
+   "sala": "Sala 3",
+   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt32558705",
    "diaDeCine": "2026-12-15",
@@ -2923,6 +2375,17 @@
    "version": "CAST",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
+   "estado": "ok"
+  },
+  {
+   "cine": "nuevocentro",
+   "pelicula": "tt34966140",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T14:10",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 4",
+   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
    "estado": "ok"
   },
   {
@@ -2969,6 +2432,28 @@
    "estado": "ok"
   },
   {
+   "cine": "nuevocentro",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T15:10",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
+   "estado": "ok"
+  },
+  {
+   "cine": "nuevocentro",
+   "pelicula": "tt34374553",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T15:40",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 5",
+   "compra": "https://www.cinemark.com.ar/pelicula/la-psicopata",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt34374553",
    "diaDeCine": "2026-12-15",
@@ -3002,6 +2487,17 @@
    "estado": "ok"
   },
   {
+   "cine": "nuevocentro",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T16:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt0314331",
    "diaDeCine": "2026-12-15",
@@ -3010,6 +2506,17 @@
    "version": "SUB",
    "sala": "Sala 1",
    "compra": "https://www.cinemark.com.ar/pelicula/realmente-amor-2003",
+   "estado": "ok"
+  },
+  {
+   "cine": "nuevocentro",
+   "pelicula": "tt34966140",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T16:40",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 4",
+   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
    "estado": "ok"
   },
   {
@@ -3035,6 +2542,17 @@
    "estado": "ok"
   },
   {
+   "cine": "nuevocentro",
+   "pelicula": "tt32558705",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T17:00",
+   "formato": "2D · D-BOX",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt34966140",
    "diaDeCine": "2026-12-15",
@@ -3057,6 +2575,17 @@
    "estado": "ok"
   },
   {
+   "cine": "nuevocentro",
+   "pelicula": "tt22084616",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T17:40",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/spider-man-un-nuevo-nuevo-dia",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt22084616",
    "diaDeCine": "2026-12-15",
@@ -3065,6 +2594,17 @@
    "version": "CAST",
    "sala": "Sala 2",
    "compra": "https://www.cinemark.com.ar/pelicula/spider-man-un-nuevo-nuevo-dia",
+   "estado": "ok"
+  },
+  {
+   "cine": "nuevocentro",
+   "pelicula": "tt0314331",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T18:10",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 5",
+   "compra": "https://www.cinemark.com.ar/pelicula/realmente-amor-2003",
    "estado": "ok"
   },
   {
@@ -3086,6 +2626,28 @@
    "formato": "4D",
    "version": "SUB",
    "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1679&pid=520",
+   "estado": "ok"
+  },
+  {
+   "cine": "nuevocentro",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T18:30",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
+   "estado": "ok"
+  },
+  {
+   "cine": "nuevocentro",
+   "pelicula": "tt34966140",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T19:10",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 4",
+   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
    "estado": "ok"
   },
   {
@@ -3155,6 +2717,17 @@
    "estado": "ok"
   },
   {
+   "cine": "nuevocentro",
+   "pelicula": "tt32558705",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T20:30",
+   "formato": "2D · D-BOX",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt32558705",
    "diaDeCine": "2026-12-15",
@@ -3177,6 +2750,39 @@
    "estado": "ok"
   },
   {
+   "cine": "nuevocentro",
+   "pelicula": "tt32558705",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T21:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
+   "estado": "ok"
+  },
+  {
+   "cine": "nuevocentro",
+   "pelicula": "tt45368240",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T21:10",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 5",
+   "compra": "https://www.cinemark.com.ar/pelicula/puedes-verlo-todo",
+   "estado": "ok"
+  },
+  {
+   "cine": "nuevocentro",
+   "pelicula": "tt22084616",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T21:10",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/spider-man-un-nuevo-nuevo-dia",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt32558705",
    "diaDeCine": "2026-12-15",
@@ -3185,6 +2791,17 @@
    "version": "SUB",
    "sala": "Sala 2",
    "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
+   "estado": "ok"
+  },
+  {
+   "cine": "nuevocentro",
+   "pelicula": "tt34966140",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T21:40",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 4",
+   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
    "estado": "ok"
   },
   {
@@ -3437,6 +3054,17 @@
    "estado": "ok"
   },
   {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-16T01:50",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 3",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-16",
@@ -3489,6 +3117,17 @@
    "version": "SUB",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "nuevocentro",
+   "pelicula": "tt31378509",
+   "diaDeCine": "2026-12-16",
+   "inicio": "2026-12-16T12:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
    "estado": "ok"
   },
   {
@@ -3655,6 +3294,17 @@
   },
   {
    "cine": "nuevocentro",
+   "pelicula": "tt31378509",
+   "diaDeCine": "2026-12-16",
+   "inicio": "2026-12-16T15:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 5",
+   "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
+   "estado": "ok"
+  },
+  {
+   "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-16",
    "inicio": "2026-12-16T15:40",
@@ -3705,7 +3355,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19018&pid=491",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "patioolmos",
@@ -3737,7 +3391,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19015&pid=463",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "patioolmos",
@@ -3780,7 +3438,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18385&pid=463",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "lastipas",
@@ -3822,7 +3484,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19016&pid=489",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "lastipas",
@@ -3951,7 +3617,11 @@
    "formato": "3D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19014&pid=464",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "patioolmos",
@@ -3994,7 +3664,11 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18377&pid=463",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "SUB",
+    "cinemacenter": "SUB"
+   }
   },
   {
    "cine": "altagracia",
@@ -4004,7 +3678,11 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19017&pid=489",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "SUB",
+    "cinemacenter": "SUB"
+   }
   },
   {
    "cine": "lastipas",
@@ -4158,6 +3836,19 @@
    "estado": "ok"
   },
   {
+   "cine": "altagracia",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-16",
+   "inicio": "2026-12-17T00:00",
+   "formato": "2D",
+   "version": "SUB",
+   "compra": "https://www.cinemacenter.com.ar/ficha/5819",
+   "estado": "una_fuente",
+   "segun": {
+    "cinemacenter": "SUB"
+   }
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-16",
@@ -4176,7 +3867,10 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18376&pid=463",
-   "estado": "ok"
+   "estado": "una_fuente",
+   "segun": {
+    "cinexo": "SUB"
+   }
   },
   {
    "cine": "nuevocentro",
@@ -4223,6 +3917,17 @@
    "estado": "ok"
   },
   {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T11:30",
+   "formato": "3D",
+   "version": "SUB",
+   "sala": "Sala 5",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-17",
@@ -4241,6 +3946,17 @@
    "formato": "2D",
    "version": "CAST",
    "sala": "Sala 8",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T12:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -4400,6 +4116,17 @@
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T16:00",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-17",
    "inicio": "2026-12-17T16:20",
    "formato": "2D",
    "version": "CAST",
@@ -4468,6 +4195,17 @@
    "formato": "2D",
    "version": "SUB",
    "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T18:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 7",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -4562,6 +4300,17 @@
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T19:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-17",
    "inicio": "2026-12-17T19:50",
    "formato": "2D",
    "version": "CAST",
@@ -4630,6 +4379,17 @@
    "formato": "2D",
    "version": "SUB",
    "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T21:30",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 7",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -4724,10 +4484,32 @@
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T23:00",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-17",
    "inicio": "2026-12-17T23:20",
    "formato": "2D",
    "version": "CAST",
    "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T11:30",
+   "formato": "3D",
+   "version": "SUB",
+   "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -4750,6 +4532,17 @@
    "formato": "2D",
    "version": "CAST",
    "sala": "Sala 8",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T12:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -4909,6 +4702,17 @@
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T16:00",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
    "inicio": "2026-12-18T16:20",
    "formato": "2D",
    "version": "CAST",
@@ -4977,6 +4781,17 @@
    "formato": "2D",
    "version": "SUB",
    "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T18:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 7",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -5071,6 +4886,17 @@
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T19:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
    "inicio": "2026-12-18T19:50",
    "formato": "2D",
    "version": "CAST",
@@ -5139,6 +4965,17 @@
    "formato": "2D",
    "version": "SUB",
    "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T21:30",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 7",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -5233,6 +5070,17 @@
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T23:00",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
    "inicio": "2026-12-18T23:20",
    "formato": "2D",
    "version": "CAST",
@@ -5285,6 +5133,28 @@
    "estado": "ok"
   },
   {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T10:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 4",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T11:30",
+   "formato": "3D",
+   "version": "SUB",
+   "sala": "Sala 5",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-19",
@@ -5303,6 +5173,17 @@
    "formato": "2D",
    "version": "CAST",
    "sala": "Sala 8",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T12:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -5462,6 +5343,17 @@
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T16:00",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
    "inicio": "2026-12-19T16:20",
    "formato": "2D",
    "version": "CAST",
@@ -5530,6 +5422,17 @@
    "formato": "2D",
    "version": "SUB",
    "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T18:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 7",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -5624,6 +5527,17 @@
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T19:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
    "inicio": "2026-12-19T19:50",
    "formato": "2D",
    "version": "CAST",
@@ -5692,6 +5606,17 @@
    "formato": "2D",
    "version": "SUB",
    "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T21:30",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 7",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -5786,6 +5711,17 @@
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T23:00",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
    "inicio": "2026-12-19T23:20",
    "formato": "2D",
    "version": "CAST",
@@ -5838,6 +5774,28 @@
    "estado": "ok"
   },
   {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T10:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 4",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T11:30",
+   "formato": "3D",
+   "version": "SUB",
+   "sala": "Sala 5",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-20",
@@ -5856,6 +5814,17 @@
    "formato": "2D",
    "version": "CAST",
    "sala": "Sala 8",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T12:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -6015,6 +5984,17 @@
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T16:00",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
    "inicio": "2026-12-20T16:20",
    "formato": "2D",
    "version": "CAST",
@@ -6083,6 +6063,17 @@
    "formato": "2D",
    "version": "SUB",
    "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T18:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 7",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -6177,6 +6168,17 @@
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T19:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
    "inicio": "2026-12-20T19:50",
    "formato": "2D",
    "version": "CAST",
@@ -6245,6 +6247,17 @@
    "formato": "2D",
    "version": "SUB",
    "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T21:30",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 7",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -6339,10 +6352,32 @@
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T23:00",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
    "inicio": "2026-12-20T23:20",
    "formato": "2D",
    "version": "CAST",
    "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T11:30",
+   "formato": "3D",
+   "version": "SUB",
+   "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -6365,6 +6400,17 @@
    "formato": "2D",
    "version": "CAST",
    "sala": "Sala 8",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T12:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -6524,6 +6570,17 @@
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T16:00",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-21",
    "inicio": "2026-12-21T16:20",
    "formato": "2D",
    "version": "CAST",
@@ -6592,6 +6649,17 @@
    "formato": "2D",
    "version": "SUB",
    "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T18:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 7",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -6686,6 +6754,17 @@
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T19:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-21",
    "inicio": "2026-12-21T19:50",
    "formato": "2D",
    "version": "CAST",
@@ -6754,6 +6833,17 @@
    "formato": "2D",
    "version": "SUB",
    "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T21:30",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 7",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -6848,10 +6938,32 @@
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T23:00",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-21",
    "inicio": "2026-12-21T23:20",
    "formato": "2D",
    "version": "CAST",
    "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T11:30",
+   "formato": "3D",
+   "version": "SUB",
+   "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -6874,6 +6986,17 @@
    "formato": "2D",
    "version": "CAST",
    "sala": "Sala 8",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T12:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -7033,6 +7156,17 @@
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T16:00",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-22",
    "inicio": "2026-12-22T16:20",
    "formato": "2D",
    "version": "CAST",
@@ -7091,6 +7225,17 @@
    "formato": "2D",
    "version": "SUB",
    "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T18:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 7",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -7185,6 +7330,17 @@
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T19:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-22",
    "inicio": "2026-12-22T19:50",
    "formato": "2D",
    "version": "CAST",
@@ -7243,6 +7399,17 @@
    "formato": "2D",
    "version": "SUB",
    "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T21:30",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 7",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -7337,10 +7504,32 @@
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T23:00",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-22",
    "inicio": "2026-12-22T23:20",
    "formato": "2D",
    "version": "CAST",
    "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T11:30",
+   "formato": "3D",
+   "version": "SUB",
+   "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -7363,6 +7552,17 @@
    "formato": "2D",
    "version": "CAST",
    "sala": "Sala 8",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T12:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -7522,6 +7722,17 @@
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T16:00",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
    "inicio": "2026-12-23T16:20",
    "formato": "2D",
    "version": "CAST",
@@ -7590,6 +7801,17 @@
    "formato": "2D",
    "version": "SUB",
    "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T18:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 7",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -7684,6 +7906,17 @@
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T19:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
    "inicio": "2026-12-23T19:50",
    "formato": "2D",
    "version": "CAST",
@@ -7752,6 +7985,17 @@
    "formato": "2D",
    "version": "SUB",
    "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T21:30",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 7",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
@@ -7839,6 +8083,17 @@
    "formato": "3D",
    "version": "CAST",
    "sala": "Sala 8",
+   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "patioolmos",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T23:00",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "estado": "ok"
   },
