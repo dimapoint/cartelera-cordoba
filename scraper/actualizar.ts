@@ -39,5 +39,5 @@ for (const [fuente, estado] of Object.entries(estados)) {
 }
 // Una fecha suelta que no respondió se cubrió con la corrida anterior: advertencia, sin fallar.
 for (const aviso of avisos) if (process.env.GITHUB_ACTIONS) console.log(`::warning title=Fecha sin responder::${aviso}`)
-// Falla la corrida si se cayó una fuente que importa, para que GitHub avise por mail.
+// Sale con 1 si se cayó una fuente que importa, para notarlo al correrlo a mano. En la Action es solo una advertencia (sin mail).
 if (fuentesCriticasCaidas(estados).length) process.exitCode = 1

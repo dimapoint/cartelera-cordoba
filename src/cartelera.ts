@@ -19,7 +19,7 @@ export function hayDudosas(funciones: Funcion[], peliculas: Map<string, Pelicula
   })
 }
 
-/** Fuentes caídas que sí importan: las opcionales no avisan en la página ni hacen fallar la Action. */
+/** Fuentes caídas que sí importan: las opcionales no avisan en la página ni hacen salir con error al scraper. */
 export function fuentesCriticasCaidas(fuentes: Record<Fuente, EstadoFuente>): Fuente[] {
   return (Object.entries(fuentes) as [Fuente, EstadoFuente][])
     .filter(([fuente, estado]) => !estado.ok && !FUENTES_OPCIONALES.includes(fuente))

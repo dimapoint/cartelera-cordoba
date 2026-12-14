@@ -75,7 +75,7 @@ describe("fuentesCriticasCaidas", () => {
   const bien = { ok: true, actualizado: "2026-11-18T10:00" }
   const mal = { ok: false, actualizado: "2026-11-18T07:00", error: "timeout" }
 
-  test("Cinemacenter caído no cuenta: ni avisa en la página ni hace fallar la Action", () => {
+  test("Cinemacenter caído no cuenta: ni avisa en la página ni hace salir con error al scraper", () => {
     expect(fuentesCriticasCaidas({ cinemark: bien, cinexo: bien, cinemacenter: mal })).toEqual([])
   })
   test("Cinemark o Cinexo caídos sí cuentan, aunque Cinemacenter también lo esté", () => {

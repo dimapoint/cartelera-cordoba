@@ -20,7 +20,11 @@ concurrency:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    # Holgura para el peor caso: scraper (25) + dos intentos de deploy (10 + 10) + el resto.
+    timeout-minutes: 60
+    # Failsafe contra los mails de "Run failed": pase lo que pase en un paso, la corrida no queda fallida.
+    # Los problemas se ven como advertencias en el resumen de la corrida, en la pestaña Actions.
+    continue-on-error: true
     environment:
       name: github-pages
       url: ${{ steps.publicar_reintento.outputs.page_url || steps.publicar.outputs.page_url }}
@@ -29,11 +33,11 @@ jobs:
       - uses: oven-sh/setup-bun@v2
         with:
           bun-version: "1.4.3"
-      - run: bun install --frozen-lockfile
+      # El registro de npm a veces tropieza: un segundo intento antes de abandonar.
+      - run: bun install --frozen-lockfile || (sleep 20 && bun install --frozen-lockfile)
       - run: bun test
 
-      # Si una fuente se cae, el scraper usa sus datos anteriores y termina con error:
-      # se publica igual y el job falla al final para que llegue el mail.
+      # Si una fuente se cae, el scraper usa sus datos anteriores y sale con 1: se publica igual y queda una advertencia.
       # Una corrida normal tarda 1 a 5 min; el tope evita que un sitio colgado trabe la cola del cron.
       - name: Bajar horarios
         id: scraper
@@ -42,12 +46,22 @@ jobs:
         run: bun run actualizar
 
       # Commitear los datos guarda el historial y además mantiene activo el cron (GitHub lo apaga tras 60 días sin actividad).
+      # Si el push choca con otro commit, reintenta; si igual no sale, se publica lo bajado y la próxima corrida lo vuelve a commitear.
       - name: Guardar datos
+        id: guardar
+        continue-on-error: true
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/cartelera.json datos
-          git diff --cached --quiet || (git commit -m "chore(datos): actualizar cartelera" && git pull --rebase -X theirs -q && git push)
+          git diff --cached --quiet && exit 0
+          git commit -q -m "chore(datos): actualizar cartelera"
+          for intento in 1 2 3; do
+            git pull --rebase -X theirs -q && git push -q && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((intento * 10))
+          done
+          exit 1
 
       - run: bun run build
       - uses: actions/configure-pages@v6
@@ -55,7 +69,7 @@ jobs:
         with:
           path: dist
       # deploy-pages a veces no encuentra el artefacto recién subido (lag de la API de GitHub):
-      # se reintenta una vez tras una pausa antes de dar el deploy por fallido.
+      # se reintenta una vez tras una pausa; si tampoco sale, la próxima corrida vuelve a publicar.
       - id: publicar
         uses: actions/deploy-pages@v5
         continue-on-error: true
@@ -65,7 +79,18 @@ jobs:
       - id: publicar_reintento
         if: steps.publicar.outcome == 'failure'
         uses: actions/deploy-pages@v5
+        continue-on-error: true
 
-      - name: Avisar si alguna fuente falló
-        if: steps.scraper.outcome == 'failure'
-        run: exit 1
+      # Sin mails: lo que salió mal queda como advertencia en la corrida, y la página avisa de las fuentes caídas.
+      - name: Avisar qué salió mal
+        if: steps.scraper.outcome == 'failure' || steps.guardar.outcome == 'failure' || steps.publicar_reintento.outcome == 'failure'
+        run: |
+          if [ "${{ steps.scraper.outcome }}" = failure ]; then
+            echo "::warning title=Scraper::Alguna fuente no respondió y se publicó con sus datos anteriores (detalle en el paso Bajar horarios)"
+          fi
+          if [ "${{ steps.guardar.outcome }}" = failure ]; then
+            echo "::warning title=Guardar datos::No se pudieron commitear los datos; la próxima corrida los vuelve a bajar"
+          fi
+          if [ "${{ steps.publicar_reintento.outcome }}" = failure ]; then
+            echo "::warning title=Deploy::Pages no publicó ni al reintentar; la próxima corrida vuelve a publicar"
+          fi

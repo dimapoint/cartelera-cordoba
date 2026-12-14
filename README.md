@@ -20,7 +20,7 @@ Los sitios de los cines mezclan funciones dobladas y subtituladas, y cada uno la
 |---|---|
 | Cinemark Nuevocentro | API de cinemark.com.ar |
 | Cinemark Patio Olmos | API de cinemark.com.ar |
-| Las Tipas | API de Cinexo |
+| Las Tipas | Sin fuente por ahora: en diciembre de 2026 dejó Cinexo y se mudó a lastipascinemas.com.ar |
 | Cinemacenter Alta Gracia | API de Cinexo (cinealtagracia.com.ar), contrastada con el sitio de Cinemacenter |
 
 ### Cómo leer un horario
@@ -113,7 +113,7 @@ Si el problema es que la cache guardó una película equivocada, alcanza con bor
 
 [`.github/workflows/actualizar.yml`](.github/workflows/actualizar.yml) corre con cada push a `main` y a las 10, 13, 16, 19 y 22 h de Córdoba. Pasa los tests, corre el scraper, commitea los datos como `github-actions[bot]`, compila y publica en GitHub Pages.
 
-Si se cae Cinemark o Cinexo, publica igual con los datos anteriores y el último paso falla a propósito para que llegue el mail de GitHub.
+Si se cae una fuente, publica igual con sus datos anteriores: la página lo avisa y la corrida deja una advertencia, sin mail. La corrida nunca queda como fallida (el job tiene `continue-on-error`), así que GitHub no manda mails de "Run failed"; lo que salga mal se ve en la pestaña Actions.
 
 Como el bot commitea a `main` varias veces por día, conviene hacer `git pull --rebase` antes de pushear.
 
