@@ -15,6 +15,9 @@ describe("limpiarTitulo", () => {
     // Cinemark distingue los reestrenos con el año entre paréntesis.
     ["DUNA (2021)", "DUNA", ["anio_2021"]],
     ["DUNA: PARTE DOS (2024) - 2D SUB", "DUNA: PARTE DOS", ["anio_2024"]],
+    // Las Tipas los marca con "(RE)".
+    ["Duna: Parte dos (RE)", "Duna: Parte dos", ["reestreno"]],
+    ["RED (RE)", "RED", ["reestreno"]],
     // No toca números ni guiones que son parte del título.
     ["TOY STORY 5 - 3D CAST", "TOY STORY 5", []],
     ["MISIÓN: IMPOSIBLE - SENTENCIA FINAL", "MISIÓN: IMPOSIBLE - SENTENCIA FINAL", []],

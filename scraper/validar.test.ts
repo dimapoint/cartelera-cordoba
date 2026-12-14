@@ -20,7 +20,7 @@ const funcion = (cambios: Partial<Funcion> = {}): Funcion => ({
 })
 const cartelera = (funciones: Funcion[], cambios: Partial<Cartelera> = {}): Cartelera => ({
   generado: "2026-11-18T10:00",
-  fuentes: { cinemark: ESTADO, cinexo: ESTADO, cinemacenter: ESTADO },
+  fuentes: { cinemark: ESTADO, cinexo: ESTADO, lastipas: ESTADO, cinemacenter: ESTADO },
   peliculas: [{ id: "tt1", titulo: "MADRE SINIESTRA", idiomaOriginal: "otro", decididoPor: "prueba" }],
   funciones,
   ...cambios,

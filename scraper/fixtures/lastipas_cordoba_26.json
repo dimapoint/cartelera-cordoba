@@ -1,0 +1,488 @@
+{
+ "status": true,
+ "data": [
+  {
+   "starts_at": "2026-12-15T22:00:00.000Z",
+   "ends_at": "2026-12-16T00:47:00.000Z",
+   "end_time": "00:47:00",
+   "occupied_until": "2026-12-16T01:02:00.000Z",
+   "id": 1779,
+   "show_date": "2026-12-15",
+   "start_time": "22:00:00",
+   "movie_duration": 167,
+   "cleaning_time": 15,
+   "showtime_display_date": "2026-12-15",
+   "is_active": true,
+   "is_premiere": true,
+   "is_pre_sale": true,
+   "is_late_night": false,
+   "is_numbered": true,
+   "incaa_function_code": "3",
+   "schedule_group_id": null,
+   "language_id": 1,
+   "cinema_room_id": 27,
+   "movie_id": 26,
+   "createdAt": "2026-12-09T21:22:38.298Z",
+   "updatedAt": "2026-12-12T00:47:33.756Z",
+   "deletedAt": null,
+   "movie": {
+    "id": 26,
+    "title": "Duna: Parte Tres"
+   },
+   "functionModes": [
+    {
+     "id": 1,
+     "name": "2D",
+     "format_signature": "1",
+     "format_order": "1",
+     "formats": [
+      {
+       "id": 1,
+       "name": "2D",
+       "short_name": "2D",
+       "kind": "base",
+       "logoUrl": null,
+       "description": null
+      }
+     ],
+     "available_seats": 144
+    },
+    {
+     "id": 3,
+     "name": "2D + 4D",
+     "format_signature": "1-3",
+     "format_order": "1-3",
+     "formats": [
+      {
+       "id": 1,
+       "name": "2D",
+       "short_name": "2D",
+       "kind": "base",
+       "logoUrl": null,
+       "description": null
+      },
+      {
+       "id": 3,
+       "name": "4D",
+       "short_name": "4D",
+       "kind": "enhancement",
+       "logoUrl": null,
+       "description": null
+      }
+     ],
+     "available_seats": 15
+    }
+   ],
+   "language": {
+    "id": 1,
+    "name": "Subtitulado",
+    "short_name": "Sub"
+   },
+   "cinemaRoom": {
+    "id": 27,
+    "name": "SALA 2 XL",
+    "number_incaa": "046731",
+    "cinemaBranch": {
+     "id": 8,
+     "name": "CINE LAS TIPAS CORDOBA",
+     "address": "ELIAS YOFRE 920"
+    }
+   },
+   "badges": [
+    {
+     "id": 2,
+     "name": "ATMOS XL",
+     "short_name": "XL",
+     "logoUrl": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/room-badges/71c52e8e-38ac-4cc0-9cb1-6df378b18602.webp",
+     "description": null
+    }
+   ]
+  },
+  {
+   "starts_at": "2026-12-15T18:30:00.000Z",
+   "ends_at": "2026-12-15T21:17:00.000Z",
+   "end_time": "21:17:00",
+   "occupied_until": "2026-12-15T21:32:00.000Z",
+   "id": 1778,
+   "show_date": "2026-12-15",
+   "start_time": "18:30:00",
+   "movie_duration": 167,
+   "cleaning_time": 15,
+   "showtime_display_date": "2026-12-15",
+   "is_active": true,
+   "is_premiere": true,
+   "is_pre_sale": true,
+   "is_late_night": false,
+   "is_numbered": true,
+   "incaa_function_code": "2",
+   "schedule_group_id": null,
+   "language_id": 1,
+   "cinema_room_id": 27,
+   "movie_id": 26,
+   "createdAt": "2026-12-09T21:22:38.298Z",
+   "updatedAt": "2026-12-12T00:47:33.756Z",
+   "deletedAt": null,
+   "movie": {
+    "id": 26,
+    "title": "Duna: Parte Tres"
+   },
+   "functionModes": [
+    {
+     "id": 1,
+     "name": "2D",
+     "format_signature": "1",
+     "format_order": "1",
+     "formats": [
+      {
+       "id": 1,
+       "name": "2D",
+       "short_name": "2D",
+       "kind": "base",
+       "logoUrl": null,
+       "description": null
+      }
+     ],
+     "available_seats": 158
+    },
+    {
+     "id": 3,
+     "name": "2D + 4D",
+     "format_signature": "1-3",
+     "format_order": "1-3",
+     "formats": [
+      {
+       "id": 1,
+       "name": "2D",
+       "short_name": "2D",
+       "kind": "base",
+       "logoUrl": null,
+       "description": null
+      },
+      {
+       "id": 3,
+       "name": "4D",
+       "short_name": "4D",
+       "kind": "enhancement",
+       "logoUrl": null,
+       "description": null
+      }
+     ],
+     "available_seats": 17
+    }
+   ],
+   "language": {
+    "id": 1,
+    "name": "Subtitulado",
+    "short_name": "Sub"
+   },
+   "cinemaRoom": {
+    "id": 27,
+    "name": "SALA 2 XL",
+    "number_incaa": "046731",
+    "cinemaBranch": {
+     "id": 8,
+     "name": "CINE LAS TIPAS CORDOBA",
+     "address": "ELIAS YOFRE 920"
+    }
+   },
+   "badges": [
+    {
+     "id": 2,
+     "name": "ATMOS XL",
+     "short_name": "XL",
+     "logoUrl": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/room-badges/71c52e8e-38ac-4cc0-9cb1-6df378b18602.webp",
+     "description": null
+    }
+   ]
+  },
+  {
+   "starts_at": "2026-12-15T15:00:00.000Z",
+   "ends_at": "2026-12-15T17:47:00.000Z",
+   "end_time": "17:47:00",
+   "occupied_until": "2026-12-15T18:02:00.000Z",
+   "id": 1777,
+   "show_date": "2026-12-15",
+   "start_time": "15:00:00",
+   "movie_duration": 167,
+   "cleaning_time": 15,
+   "showtime_display_date": "2026-12-15",
+   "is_active": true,
+   "is_premiere": true,
+   "is_pre_sale": true,
+   "is_late_night": false,
+   "is_numbered": true,
+   "incaa_function_code": "1",
+   "schedule_group_id": null,
+   "language_id": 2,
+   "cinema_room_id": 27,
+   "movie_id": 26,
+   "createdAt": "2026-12-09T21:22:38.298Z",
+   "updatedAt": "2026-12-12T00:47:33.756Z",
+   "deletedAt": null,
+   "movie": {
+    "id": 26,
+    "title": "Duna: Parte Tres"
+   },
+   "functionModes": [
+    {
+     "id": 1,
+     "name": "2D",
+     "format_signature": "1",
+     "format_order": "1",
+     "formats": [
+      {
+       "id": 1,
+       "name": "2D",
+       "short_name": "2D",
+       "kind": "base",
+       "logoUrl": null,
+       "description": null
+      }
+     ],
+     "available_seats": 248
+    },
+    {
+     "id": 3,
+     "name": "2D + 4D",
+     "format_signature": "1-3",
+     "format_order": "1-3",
+     "formats": [
+      {
+       "id": 1,
+       "name": "2D",
+       "short_name": "2D",
+       "kind": "base",
+       "logoUrl": null,
+       "description": null
+      },
+      {
+       "id": 3,
+       "name": "4D",
+       "short_name": "4D",
+       "kind": "enhancement",
+       "logoUrl": null,
+       "description": null
+      }
+     ],
+     "available_seats": 96
+    }
+   ],
+   "language": {
+    "id": 2,
+    "name": "Doblado",
+    "short_name": "Dob"
+   },
+   "cinemaRoom": {
+    "id": 27,
+    "name": "SALA 2 XL",
+    "number_incaa": "046731",
+    "cinemaBranch": {
+     "id": 8,
+     "name": "CINE LAS TIPAS CORDOBA",
+     "address": "ELIAS YOFRE 920"
+    }
+   },
+   "badges": [
+    {
+     "id": 2,
+     "name": "ATMOS XL",
+     "short_name": "XL",
+     "logoUrl": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/room-badges/71c52e8e-38ac-4cc0-9cb1-6df378b18602.webp",
+     "description": null
+    }
+   ]
+  },
+  {
+   "starts_at": "2026-12-16T22:00:00.000Z",
+   "ends_at": "2026-12-17T00:47:00.000Z",
+   "end_time": "00:47:00",
+   "occupied_until": "2026-12-17T01:02:00.000Z",
+   "id": 1782,
+   "show_date": "2026-12-16",
+   "start_time": "22:00:00",
+   "movie_duration": 167,
+   "cleaning_time": 15,
+   "showtime_display_date": "2026-12-16",
+   "is_active": true,
+   "is_premiere": true,
+   "is_pre_sale": false,
+   "is_late_night": false,
+   "is_numbered": true,
+   "incaa_function_code": "4",
+   "schedule_group_id": null,
+   "language_id": 1,
+   "cinema_room_id": 29,
+   "movie_id": 26,
+   "createdAt": "2026-12-09T21:23:58.302Z",
+   "updatedAt": "2026-12-12T00:47:33.756Z",
+   "deletedAt": null,
+   "movie": {
+    "id": 26,
+    "title": "Duna: Parte Tres"
+   },
+   "functionModes": [
+    {
+     "id": 1,
+     "name": "2D",
+     "format_signature": "1",
+     "format_order": "1",
+     "formats": [
+      {
+       "id": 1,
+       "name": "2D",
+       "short_name": "2D",
+       "kind": "base",
+       "logoUrl": null,
+       "description": null
+      }
+     ],
+     "available_seats": 45
+    }
+   ],
+   "language": {
+    "id": 1,
+    "name": "Subtitulado",
+    "short_name": "Sub"
+   },
+   "cinemaRoom": {
+    "id": 29,
+    "name": "SALA 4",
+    "number_incaa": "046733",
+    "cinemaBranch": {
+     "id": 8,
+     "name": "CINE LAS TIPAS CORDOBA",
+     "address": "ELIAS YOFRE 920"
+    }
+   },
+   "badges": []
+  },
+  {
+   "starts_at": "2026-12-16T18:30:00.000Z",
+   "ends_at": "2026-12-16T21:17:00.000Z",
+   "end_time": "21:17:00",
+   "occupied_until": "2026-12-16T21:32:00.000Z",
+   "id": 1781,
+   "show_date": "2026-12-16",
+   "start_time": "18:30:00",
+   "movie_duration": 167,
+   "cleaning_time": 15,
+   "showtime_display_date": "2026-12-16",
+   "is_active": true,
+   "is_premiere": true,
+   "is_pre_sale": false,
+   "is_late_night": false,
+   "is_numbered": true,
+   "incaa_function_code": "3",
+   "schedule_group_id": null,
+   "language_id": 1,
+   "cinema_room_id": 29,
+   "movie_id": 26,
+   "createdAt": "2026-12-09T21:23:58.302Z",
+   "updatedAt": "2026-12-12T00:47:33.756Z",
+   "deletedAt": null,
+   "movie": {
+    "id": 26,
+    "title": "Duna: Parte Tres"
+   },
+   "functionModes": [
+    {
+     "id": 1,
+     "name": "2D",
+     "format_signature": "1",
+     "format_order": "1",
+     "formats": [
+      {
+       "id": 1,
+       "name": "2D",
+       "short_name": "2D",
+       "kind": "base",
+       "logoUrl": null,
+       "description": null
+      }
+     ],
+     "available_seats": 54
+    }
+   ],
+   "language": {
+    "id": 1,
+    "name": "Subtitulado",
+    "short_name": "Sub"
+   },
+   "cinemaRoom": {
+    "id": 29,
+    "name": "SALA 4",
+    "number_incaa": "046733",
+    "cinemaBranch": {
+     "id": 8,
+     "name": "CINE LAS TIPAS CORDOBA",
+     "address": "ELIAS YOFRE 920"
+    }
+   },
+   "badges": []
+  },
+  {
+   "starts_at": "2026-12-16T15:00:00.000Z",
+   "ends_at": "2026-12-16T17:47:00.000Z",
+   "end_time": "17:47:00",
+   "occupied_until": "2026-12-16T18:02:00.000Z",
+   "id": 1780,
+   "show_date": "2026-12-16",
+   "start_time": "15:00:00",
+   "movie_duration": 167,
+   "cleaning_time": 15,
+   "showtime_display_date": "2026-12-16",
+   "is_active": true,
+   "is_premiere": true,
+   "is_pre_sale": false,
+   "is_late_night": false,
+   "is_numbered": true,
+   "incaa_function_code": "2",
+   "schedule_group_id": null,
+   "language_id": 2,
+   "cinema_room_id": 29,
+   "movie_id": 26,
+   "createdAt": "2026-12-09T21:23:58.302Z",
+   "updatedAt": "2026-12-12T00:47:33.756Z",
+   "deletedAt": null,
+   "movie": {
+    "id": 26,
+    "title": "Duna: Parte Tres"
+   },
+   "functionModes": [
+    {
+     "id": 1,
+     "name": "2D",
+     "format_signature": "1",
+     "format_order": "1",
+     "formats": [
+      {
+       "id": 1,
+       "name": "2D",
+       "short_name": "2D",
+       "kind": "base",
+       "logoUrl": null,
+       "description": null
+      }
+     ],
+     "available_seats": 86
+    }
+   ],
+   "language": {
+    "id": 2,
+    "name": "Doblado",
+    "short_name": "Dob"
+   },
+   "cinemaRoom": {
+    "id": 29,
+    "name": "SALA 4",
+    "number_incaa": "046733",
+    "cinemaBranch": {
+     "id": 8,
+     "name": "CINE LAS TIPAS CORDOBA",
+     "address": "ELIAS YOFRE 920"
+    }
+   },
+   "badges": []
+  }
+ ]
+}

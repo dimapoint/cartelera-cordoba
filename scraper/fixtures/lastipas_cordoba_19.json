@@ -1,0 +1,288 @@
+{
+ "status": true,
+ "data": [
+  {
+   "starts_at": "2026-12-16T00:00:00.000Z",
+   "ends_at": "2026-12-16T02:45:00.000Z",
+   "end_time": "02:45:00",
+   "occupied_until": "2026-12-16T03:00:00.000Z",
+   "id": 1719,
+   "show_date": "2026-12-16",
+   "start_time": "00:00:00",
+   "movie_duration": 165,
+   "cleaning_time": 15,
+   "showtime_display_date": "2026-12-15",
+   "is_active": true,
+   "is_premiere": true,
+   "is_pre_sale": true,
+   "is_late_night": true,
+   "is_numbered": true,
+   "incaa_function_code": "1",
+   "schedule_group_id": null,
+   "language_id": 1,
+   "cinema_room_id": 26,
+   "movie_id": 19,
+   "createdAt": "2026-12-09T18:52:01.769Z",
+   "updatedAt": "2026-12-11T18:51:41.725Z",
+   "deletedAt": null,
+   "movie": {
+    "id": 19,
+    "title": "Avengers: Doomsday"
+   },
+   "functionModes": [
+    {
+     "id": 4,
+     "name": "3D + 4D",
+     "format_signature": "2-3",
+     "format_order": "2-3",
+     "formats": [
+      {
+       "id": 2,
+       "name": "3D",
+       "short_name": "3D",
+       "kind": "base",
+       "logoUrl": null,
+       "description": null
+      },
+      {
+       "id": 3,
+       "name": "4D",
+       "short_name": "4D",
+       "kind": "enhancement",
+       "logoUrl": null,
+       "description": null
+      }
+     ],
+     "available_seats": 0
+    },
+    {
+     "id": 2,
+     "name": "3D",
+     "format_signature": "2",
+     "format_order": "2",
+     "formats": [
+      {
+       "id": 2,
+       "name": "3D",
+       "short_name": "3D",
+       "kind": "base",
+       "logoUrl": null,
+       "description": null
+      }
+     ],
+     "available_seats": 4
+    }
+   ],
+   "language": {
+    "id": 1,
+    "name": "Subtitulado",
+    "short_name": "Sub"
+   },
+   "cinemaRoom": {
+    "id": 26,
+    "name": "SALA 1",
+    "number_incaa": "046730",
+    "cinemaBranch": {
+     "id": 8,
+     "name": "CINE LAS TIPAS CORDOBA",
+     "address": "ELIAS YOFRE 920"
+    }
+   },
+   "badges": []
+  },
+  {
+   "starts_at": "2026-12-16T14:30:00.000Z",
+   "ends_at": "2026-12-16T17:15:00.000Z",
+   "end_time": "17:15:00",
+   "occupied_until": "2026-12-16T17:30:00.000Z",
+   "id": 1722,
+   "show_date": "2026-12-16",
+   "start_time": "14:30:00",
+   "movie_duration": 165,
+   "cleaning_time": 15,
+   "showtime_display_date": "2026-12-16",
+   "is_active": true,
+   "is_premiere": false,
+   "is_pre_sale": false,
+   "is_late_night": false,
+   "is_numbered": true,
+   "incaa_function_code": "2",
+   "schedule_group_id": null,
+   "language_id": 2,
+   "cinema_room_id": 27,
+   "movie_id": 19,
+   "createdAt": "2026-12-09T18:58:56.074Z",
+   "updatedAt": "2026-12-11T19:18:05.712Z",
+   "deletedAt": null,
+   "movie": {
+    "id": 19,
+    "title": "Avengers: Doomsday"
+   },
+   "functionModes": [
+    {
+     "id": 2,
+     "name": "3D",
+     "format_signature": "2",
+     "format_order": "2",
+     "formats": [
+      {
+       "id": 2,
+       "name": "3D",
+       "short_name": "3D",
+       "kind": "base",
+       "logoUrl": null,
+       "description": null
+      }
+     ],
+     "available_seats": 101
+    },
+    {
+     "id": 4,
+     "name": "3D + 4D",
+     "format_signature": "2-3",
+     "format_order": "2-3",
+     "formats": [
+      {
+       "id": 2,
+       "name": "3D",
+       "short_name": "3D",
+       "kind": "base",
+       "logoUrl": null,
+       "description": null
+      },
+      {
+       "id": 3,
+       "name": "4D",
+       "short_name": "4D",
+       "kind": "enhancement",
+       "logoUrl": null,
+       "description": null
+      }
+     ],
+     "available_seats": 1
+    }
+   ],
+   "language": {
+    "id": 2,
+    "name": "Doblado",
+    "short_name": "Dob"
+   },
+   "cinemaRoom": {
+    "id": 27,
+    "name": "SALA 2 XL",
+    "number_incaa": "046731",
+    "cinemaBranch": {
+     "id": 8,
+     "name": "CINE LAS TIPAS CORDOBA",
+     "address": "ELIAS YOFRE 920"
+    }
+   },
+   "badges": [
+    {
+     "id": 2,
+     "name": "ATMOS XL",
+     "short_name": "XL",
+     "logoUrl": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/room-badges/71c52e8e-38ac-4cc0-9cb1-6df378b18602.webp",
+     "description": null
+    }
+   ]
+  },
+  {
+   "starts_at": "2026-12-17T18:00:00.000Z",
+   "ends_at": "2026-12-17T20:45:00.000Z",
+   "end_time": "20:45:00",
+   "occupied_until": "2026-12-17T21:00:00.000Z",
+   "id": 1736,
+   "show_date": "2026-12-17",
+   "start_time": "18:00:00",
+   "movie_duration": 165,
+   "cleaning_time": 15,
+   "showtime_display_date": "2026-12-17",
+   "is_active": true,
+   "is_premiere": false,
+   "is_pre_sale": false,
+   "is_late_night": false,
+   "is_numbered": true,
+   "incaa_function_code": "2",
+   "schedule_group_id": null,
+   "language_id": 1,
+   "cinema_room_id": 27,
+   "movie_id": 19,
+   "createdAt": "2026-12-09T19:18:28.612Z",
+   "updatedAt": "2026-12-11T19:17:39.276Z",
+   "deletedAt": null,
+   "movie": {
+    "id": 19,
+    "title": "Avengers: Doomsday"
+   },
+   "functionModes": [
+    {
+     "id": 2,
+     "name": "3D",
+     "format_signature": "2",
+     "format_order": "2",
+     "formats": [
+      {
+       "id": 2,
+       "name": "3D",
+       "short_name": "3D",
+       "kind": "base",
+       "logoUrl": null,
+       "description": null
+      }
+     ],
+     "available_seats": 82
+    },
+    {
+     "id": 4,
+     "name": "3D + 4D",
+     "format_signature": "2-3",
+     "format_order": "2-3",
+     "formats": [
+      {
+       "id": 2,
+       "name": "3D",
+       "short_name": "3D",
+       "kind": "base",
+       "logoUrl": null,
+       "description": null
+      },
+      {
+       "id": 3,
+       "name": "4D",
+       "short_name": "4D",
+       "kind": "enhancement",
+       "logoUrl": null,
+       "description": null
+      }
+     ],
+     "available_seats": 1
+    }
+   ],
+   "language": {
+    "id": 1,
+    "name": "Subtitulado",
+    "short_name": "Sub"
+   },
+   "cinemaRoom": {
+    "id": 27,
+    "name": "SALA 2 XL",
+    "number_incaa": "046731",
+    "cinemaBranch": {
+     "id": 8,
+     "name": "CINE LAS TIPAS CORDOBA",
+     "address": "ELIAS YOFRE 920"
+    }
+   },
+   "badges": [
+    {
+     "id": 2,
+     "name": "ATMOS XL",
+     "short_name": "XL",
+     "logoUrl": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/room-badges/71c52e8e-38ac-4cc0-9cb1-6df378b18602.webp",
+     "description": null
+    }
+   ]
+  }
+ ]
+}

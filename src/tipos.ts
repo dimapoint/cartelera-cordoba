@@ -1,5 +1,5 @@
 export type Cine = "nuevocentro" | "patioolmos" | "lastipas" | "altagracia"
-export type Fuente = "cinemark" | "cinexo" | "cinemacenter"
+export type Fuente = "cinemark" | "cinexo" | "lastipas" | "cinemacenter"
 export type Version = "SUB" | "CAST"
 export type Estado = "ok" | "conflicto" | "una_fuente" | "sospechosa"
 export type IdiomaOriginal = "es" | "otro" | "desconocido"

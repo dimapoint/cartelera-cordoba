@@ -3,6 +3,7 @@ import { escribirJson, leerJson, RUTAS } from "../almacen"
 import { bajarCinemacenter } from "./cinemacenter"
 import { bajarCinemark } from "./cinemark"
 import { bajarCinexo } from "./cinexo"
+import { bajarLasTipas } from "./lastipas"
 
 type Guardado = ResultadoFuente & { actualizado: string }
 export type Bajadores = Record<Fuente, () => Promise<ResultadoFuente>>
@@ -11,11 +12,12 @@ const bajadoresReales = (hoy: string): Bajadores => ({
   cinemark: () => bajarCinemark(),
   // Cinexo recibe su resguardo para cubrir, fecha por fecha, las que no respondan.
   cinexo: async () => bajarCinexo(hoy, undefined, await leerJson<Guardado>(RUTAS.fuente("cinexo"), { actualizado: "", funciones: [] })),
+  lastipas: () => bajarLasTipas(),
   cinemacenter: () => bajarCinemacenter(),
 })
 
 /**
- * Baja las tres fuentes. Si una se rompe, usa lo último que se bajó bien de ella,
+ * Baja las cuatro fuentes. Si una se rompe, usa lo último que se bajó bien de ella,
  * así la página no pierde ese cine; el estado avisa desde cuándo son esos datos.
  * Los avisos de las fuentes que anduvieron a medias vuelven en `avisos` para el log.
  */

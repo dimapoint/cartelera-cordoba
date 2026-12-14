@@ -1,0 +1,318 @@
+[
+ {
+  "id": 4,
+  "name": "CINE LAS TIPAS SAN JORGE",
+  "address": "Eva Peron 1388",
+  "location": {
+   "crs": {
+    "type": "name",
+    "properties": {
+     "name": "EPSG:4326"
+    }
+   },
+   "type": "Point",
+   "coordinates": [
+    -61.85819002629764,
+    -31.894737397832817
+   ]
+  },
+  "locality": {
+   "name": "San Jorge",
+   "id": 5,
+   "province": {
+    "name": "Santa Fe"
+   }
+  },
+  "formats": [
+   {
+    "id": 1,
+    "name": "2D",
+    "short_name": "2D"
+   },
+   {
+    "id": 2,
+    "name": "3D",
+    "short_name": "3D"
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "name": "CINE LAS TIPAS RAFAELA",
+  "address": "C. CONSCRIPTO ZURBRIGEN 865",
+  "location": {
+   "crs": {
+    "type": "name",
+    "properties": {
+     "name": "EPSG:4326"
+    }
+   },
+   "type": "Point",
+   "coordinates": [
+    -61.51020499431301,
+    -31.25897268250548
+   ]
+  },
+  "locality": {
+   "name": "Rafaela",
+   "id": 4,
+   "province": {
+    "name": "Santa Fe"
+   }
+  },
+  "formats": [
+   {
+    "id": 1,
+    "name": "2D",
+    "short_name": "2D"
+   },
+   {
+    "id": 2,
+    "name": "3D",
+    "short_name": "3D"
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "name": "CINE LAS TIPAS SAN FRANCISCO",
+  "address": "Iturraspe 1448",
+  "location": {
+   "crs": {
+    "type": "name",
+    "properties": {
+     "name": "EPSG:4326"
+    }
+   },
+   "type": "Point",
+   "coordinates": [
+    -62.08231513952441,
+    -31.429096689770155
+   ]
+  },
+  "locality": {
+   "name": "San Francisco",
+   "id": 6,
+   "province": {
+    "name": "Cordoba"
+   }
+  },
+  "formats": [
+   {
+    "id": 1,
+    "name": "2D",
+    "short_name": "2D"
+   },
+   {
+    "id": 2,
+    "name": "3D",
+    "short_name": "3D"
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "name": "CINE LAS TIPAS CORDOBA",
+  "address": "ELIAS YOFRE 920",
+  "location": {
+   "crs": {
+    "type": "name",
+    "properties": {
+     "name": "EPSG:4326"
+    }
+   },
+   "type": "Point",
+   "coordinates": [
+    -64.183989,
+    -31.451232
+   ]
+  },
+  "locality": {
+   "name": "Cordoba",
+   "id": 8,
+   "province": {
+    "name": "Cordoba"
+   }
+  },
+  "formats": [
+   {
+    "id": 1,
+    "name": "2D",
+    "short_name": "2D"
+   },
+   {
+    "id": 2,
+    "name": "3D",
+    "short_name": "3D"
+   },
+   {
+    "id": 3,
+    "name": "4D",
+    "short_name": "4D"
+   }
+  ]
+ },
+ {
+  "id": 1,
+  "name": "CINE LAS TIPAS PARANA",
+  "address": "Shopping Paso del Paraná, E3100 Paraná, Entre Ríos",
+  "location": {
+   "crs": {
+    "type": "name",
+    "properties": {
+     "name": "EPSG:4326"
+    }
+   },
+   "type": "Point",
+   "coordinates": [
+    -60.523318,
+    -31.724903
+   ]
+  },
+  "locality": {
+   "name": "Parana",
+   "id": 1,
+   "province": {
+    "name": "Entre Rios"
+   }
+  },
+  "formats": [
+   {
+    "id": 1,
+    "name": "2D",
+    "short_name": "2D"
+   },
+   {
+    "id": 2,
+    "name": "3D",
+    "short_name": "3D"
+   },
+   {
+    "id": 3,
+    "name": "4D",
+    "short_name": "4D"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "name": "CINE LAS TIPAS MORTEROS",
+  "address": "Bv. Illia 231",
+  "location": {
+   "crs": {
+    "type": "name",
+    "properties": {
+     "name": "EPSG:4326"
+    }
+   },
+   "type": "Point",
+   "coordinates": [
+    -61.999071,
+    -30.716283
+   ]
+  },
+  "locality": {
+   "name": "Morteros",
+   "id": 3,
+   "province": {
+    "name": "Cordoba"
+   }
+  },
+  "formats": [
+   {
+    "id": 1,
+    "name": "2D",
+    "short_name": "2D"
+   },
+   {
+    "id": 2,
+    "name": "3D",
+    "short_name": "3D"
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "name": "CINE LAS TIPAS ROSARIO",
+  "address": "Av SORRENTO 7000",
+  "location": {
+   "crs": {
+    "type": "name",
+    "properties": {
+     "name": "EPSG:4326"
+    }
+   },
+   "type": "Point",
+   "coordinates": [
+    -60.719812,
+    -32.907025
+   ]
+  },
+  "locality": {
+   "name": "Rosario",
+   "id": 2,
+   "province": {
+    "name": "Santa Fe"
+   }
+  },
+  "formats": [
+   {
+    "id": 1,
+    "name": "2D",
+    "short_name": "2D"
+   },
+   {
+    "id": 2,
+    "name": "3D",
+    "short_name": "3D"
+   },
+   {
+    "id": 3,
+    "name": "4D",
+    "short_name": "4D"
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "name": "CINE LAS TIPAS POSADAS",
+  "address": "Av. Tomas Guido 6070",
+  "location": {
+   "crs": {
+    "type": "name",
+    "properties": {
+     "name": "EPSG:4326"
+    }
+   },
+   "type": "Point",
+   "coordinates": [
+    -55.917746,
+    -27.402002
+   ]
+  },
+  "locality": {
+   "name": "Posadas",
+   "id": 7,
+   "province": {
+    "name": "Misiones"
+   }
+  },
+  "formats": [
+   {
+    "id": 1,
+    "name": "2D",
+    "short_name": "2D"
+   },
+   {
+    "id": 2,
+    "name": "3D",
+    "short_name": "3D"
+   },
+   {
+    "id": 3,
+    "name": "4D",
+    "short_name": "4D"
+   }
+  ]
+ }
+]

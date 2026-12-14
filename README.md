@@ -20,7 +20,7 @@ Los sitios de los cines mezclan funciones dobladas y subtituladas, y cada uno la
 |---|---|
 | Cinemark Nuevocentro | API de cinemark.com.ar |
 | Cinemark Patio Olmos | API de cinemark.com.ar |
-| Las Tipas | Sin fuente por ahora: en diciembre de 2026 dejó Cinexo y se mudó a lastipascinemas.com.ar |
+| Las Tipas | API de lastipascinemas.com.ar (hasta diciembre de 2026 salía de Cinexo) |
 | Cinemacenter Alta Gracia | API de Cinexo (cinealtagracia.com.ar), contrastada con el sitio de Cinemacenter |
 
 ### Cómo leer un horario

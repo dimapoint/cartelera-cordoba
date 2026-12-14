@@ -32,7 +32,7 @@ export function limpiarTitulo(crudo: string): { titulo: string; banderas: string
     const anio = contenido.match(ANIO)
     // "DUNA (2021)": el año distingue el reestreno de la película nueva con el mismo nombre.
     if (anio) banderas.add(`anio_${anio[1]}`)
-    else if (REESTRENO.test(contenido)) banderas.add("reestreno")
+    else if (REESTRENO.test(contenido) || /^\s*RE\s*$/i.test(contenido)) banderas.add("reestreno") // Las Tipas: "(RE)"
     else if (/PRE[\s-]?ESTRENO|AVANT|PREMIERE|PREVENTA/i.test(contenido)) banderas.add("preestreno")
   }
   titulo = titulo.replace(PARENTESIS, " ").trim()

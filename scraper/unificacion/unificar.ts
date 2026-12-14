@@ -1,4 +1,4 @@
-import type { Funcion, FuncionCruda, Pelicula } from "../../src/tipos"
+import type { Fuente, Funcion, FuncionCruda, Pelicula } from "../../src/tipos"
 import type { Decision } from "../idioma/tipos"
 import { claveDe } from "../texto"
 import { cruzarAltaGracia, type FuncionCruzada } from "./alta-gracia"
@@ -12,7 +12,7 @@ type Entrada = {
   tieneVenta: (compra: string) => Promise<boolean>
 }
 
-const ORDEN_FUENTES = { cinemark: 0, cinexo: 1, cinemacenter: 2 }
+const ORDEN_FUENTES: Record<Fuente, number> = { cinemark: 0, cinexo: 1, lastipas: 2, cinemacenter: 3 }
 const esAltaGraciaDeCinexo = (cruda: FuncionCruda) => cruda.fuente === "cinexo" && cruda.cine === "altagracia"
 
 /** Junta las funciones de todas las fuentes en la forma que consume la página. */
