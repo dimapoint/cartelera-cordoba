@@ -12,7 +12,7 @@ export const FUENTES_OPCIONALES: Fuente[] = ["cinemacenter"]
 
 export const NOMBRE_FUENTE: Record<Fuente, string> = {
   cinemark: "Cinemark",
-  cinexo: "cinealtagracia.com.ar y Las Tipas",
+  cinexo: "cinealtagracia.com.ar",
   cinemacenter: "Cinemacenter",
 }
 

@@ -63,25 +63,24 @@ describe("fechasPublicadas", () => {
 describe("bajarCinexo", () => {
   const ENTORNO_RAPIDO = { pausa: 0 }
 
-  test("pide cada fecha de cada complejo con el formato DD/MM/AAAA", async () => {
+  test("pide cada fecha de Alta Gracia con el formato DD/MM/AAAA, y ya no pide Las Tipas", async () => {
     const respuesta = await leerFixture("cinexo_4000_2026-12-16.json")
     const { traer, pedidos } = traerFalso((url) => (url.endsWith("/es-AR") ? homeConFechas("2026-12-16") : respuesta))
     const { funciones } = await bajarCinexo("2026-12-16", { ...ENTORNO_RAPIDO, traer })
-    const consultas = pedidos.map((pedido) => pedido.url).filter((url) => url.includes("apifront"))
-    expect(consultas).toEqual([
-      "https://apifront.cinexo.com.ar/mobile/consultas/peliculas/PeliculasConFuncionesYHorarios?idComplejo=1009&fecha=16/12/2026",
+    expect(pedidos.map((pedido) => pedido.url)).toEqual([
+      "https://www.cinealtagracia.com.ar/es-AR",
       "https://apifront.cinexo.com.ar/mobile/consultas/peliculas/PeliculasConFuncionesYHorarios?idComplejo=4000&fecha=16/12/2026",
     ])
-    expect(funciones.filter((funcion) => funcion.cine === "lastipas")).toHaveLength(3)
-    expect(funciones.filter((funcion) => funcion.cine === "altagracia")).toHaveLength(3)
+    expect(funciones).toHaveLength(3)
+    expect(funciones.every((funcion) => funcion.cine === "altagracia")).toBe(true)
   })
 
   test("con el barrido de respaldo encuentra la fecha con funciones", async () => {
     const respuesta = await leerFixture("cinexo_4000_2026-12-16.json")
     const { traer, pedidos } = traerFalso((url) => (url.endsWith("/es-AR") ? "<html></html>" : url.includes("fecha=16/12/2026") ? respuesta : VACIO))
     const { funciones } = await bajarCinexo("2026-12-10", { ...ENTORNO_RAPIDO, traer })
-    expect(pedidos.filter((pedido) => pedido.url.includes("apifront"))).toHaveLength(180)
-    expect(funciones).toHaveLength(6)
+    expect(pedidos.filter((pedido) => pedido.url.includes("apifront"))).toHaveLength(90)
+    expect(funciones).toHaveLength(3)
   })
 
   test("success=false corta con el mensaje del servidor", async () => {
@@ -94,9 +93,9 @@ describe("bajarCinexo", () => {
     const RESGUARDO = {
       actualizado: "2026-12-16T10:00",
       funciones: [
-        anterior("lastipas", "2026-12-17", "VIEJA DEL 17"),
-        anterior("lastipas", "2026-12-16", "VIEJA DEL 16"),
-        anterior("altagracia", "2026-12-17", "VIEJA DE ALTA GRACIA"),
+        anterior("altagracia", "2026-12-17", "VIEJA DEL 17"),
+        anterior("altagracia", "2026-12-16", "VIEJA DEL 16"),
+        anterior("lastipas", "2026-12-17", "VIEJA DE LAS TIPAS"), // de cuando Las Tipas venía de Cinexo
       ],
     }
     const conCaidas = async (caidas: string[], error = (url: string) => `The operation timed out. en ${url}`) => {
@@ -111,51 +110,51 @@ describe("bajarCinexo", () => {
       bajarCinexo(hoy, { ...ENTORNO_RAPIDO, traer: await conCaidas(caidas) }, resguardo)
 
     test("reusa las funciones de esa fecha y ese cine del resguardo, las marca y lo avisa", async () => {
-      const { funciones, avisos } = await bajarCon(["idComplejo=1009&fecha=17/12/2026"])
-      const deLasTipas = funciones.filter((funcion) => funcion.cine === "lastipas")
-      expect(deLasTipas.map((funcion) => funcion.titulo)).toContain("VIEJA DEL 17")
-      expect(deLasTipas.map((funcion) => funcion.titulo)).not.toContain("VIEJA DEL 16") // el 16 respondió: manda lo nuevo
-      expect(funciones.map((funcion) => funcion.titulo)).not.toContain("VIEJA DE ALTA GRACIA") // otro cine, otra respuesta
-      expect(deLasTipas).toHaveLength(4) // 3 del fixture el 16, la reusada del 17, nada el 18
-      expect(deLasTipas.find((funcion) => funcion.titulo === "VIEJA DEL 17")?.reusadaDesde).toBe("2026-12-16T10:00")
-      expect(deLasTipas.filter((funcion) => funcion.reusadaDesde)).toHaveLength(1) // lo recién bajado no lleva marca
-      expect(avisos).toEqual(["lastipas 2026-12-17 no respondió (The operation timed out. en https://apifront.cinexo.com.ar/mobile/consultas/peliculas/PeliculasConFuncionesYHorarios?idComplejo=1009&fecha=17/12/2026); reuso 1 funciones de 2026-12-16T10:00"])
+      const { funciones, avisos } = await bajarCon(["idComplejo=4000&fecha=17/12/2026"])
+      const titulos = funciones.map((funcion) => funcion.titulo)
+      expect(titulos).toContain("VIEJA DEL 17")
+      expect(titulos).not.toContain("VIEJA DEL 16") // el 16 respondió: manda lo nuevo
+      expect(titulos).not.toContain("VIEJA DE LAS TIPAS") // otro cine: ya no sale de Cinexo
+      expect(funciones).toHaveLength(4) // 3 del fixture el 16, la reusada del 17, nada el 18
+      expect(funciones.find((funcion) => funcion.titulo === "VIEJA DEL 17")?.reusadaDesde).toBe("2026-12-16T10:00")
+      expect(funciones.filter((funcion) => funcion.reusadaDesde)).toHaveLength(1) // lo recién bajado no lleva marca
+      expect(avisos).toEqual(["altagracia 2026-12-17 no respondió (The operation timed out. en https://apifront.cinexo.com.ar/mobile/consultas/peliculas/PeliculasConFuncionesYHorarios?idComplejo=4000&fecha=17/12/2026); reuso 1 funciones de 2026-12-16T10:00"])
     })
 
     test("una función reusada otra vez conserva desde cuándo viene", async () => {
-      const yaReusada = { actualizado: "2026-12-16T13:00", funciones: [{ ...anterior("lastipas", "2026-12-17", "VIEJA DEL 17"), reusadaDesde: "2026-12-16T10:00" }] }
-      const { funciones } = await bajarCon(["idComplejo=1009&fecha=17/12/2026"], yaReusada)
+      const yaReusada = { actualizado: "2026-12-16T13:00", funciones: [{ ...anterior("altagracia", "2026-12-17", "VIEJA DEL 17"), reusadaDesde: "2026-12-16T10:00" }] }
+      const { funciones } = await bajarCon(["idComplejo=4000&fecha=17/12/2026"], yaReusada)
       expect(funciones.find((funcion) => funcion.titulo === "VIEJA DEL 17")?.reusadaDesde).toBe("2026-12-16T10:00")
     })
 
     test("una fecha que viene reusada desde antes de ayer es una caída de la fuente", async () => {
-      const deHaceDias = { actualizado: "2026-12-16T22:00", funciones: [{ ...anterior("lastipas", "2026-12-17", "VIEJA DEL 17"), reusadaDesde: "2026-12-14T22:00" }] }
-      await expect(bajarCon(["idComplejo=1009&fecha=17/12/2026"], deHaceDias)).rejects.toThrow("no responde desde 2026-12-14T22:00")
+      const deHaceDias = { actualizado: "2026-12-16T22:00", funciones: [{ ...anterior("altagracia", "2026-12-17", "VIEJA DEL 17"), reusadaDesde: "2026-12-14T22:00" }] }
+      await expect(bajarCon(["idComplejo=4000&fecha=17/12/2026"], deHaceDias)).rejects.toThrow("no responde desde 2026-12-14T22:00")
       // De ayer todavía es un tropiezo: la corrida de las 10 puede cubrirse con la de las 22 del día anterior.
       const deAyer = { ...deHaceDias, funciones: [{ ...deHaceDias.funciones[0], reusadaDesde: "2026-12-15T22:00" }] }
-      await expect(bajarCon(["idComplejo=1009&fecha=17/12/2026"], deAyer)).resolves.toHaveProperty("avisos")
+      await expect(bajarCon(["idComplejo=4000&fecha=17/12/2026"], deAyer)).resolves.toHaveProperty("avisos")
     })
 
     test("sin resguardo de esa fecha sigue con las demás", async () => {
       const { funciones, avisos } = await bajarCon(["idComplejo=4000&fecha=18/12/2026"], { actualizado: "", funciones: [] })
-      expect(funciones).toHaveLength(6)
+      expect(funciones).toHaveLength(3)
       expect(avisos?.[0]).toContain("altagracia 2026-12-18 no respondió")
       expect(avisos?.[0]).toEndWith("reuso 0 funciones")
     })
 
     test(`con exactamente ${MAXIMO_FECHAS_FALLIDAS} fechas caídas la fuente sigue andando`, async () => {
-      const { funciones, avisos } = await bajarCon(["idComplejo=1009&fecha=17/12/2026", "idComplejo=4000&fecha=18/12/2026"])
+      const { funciones, avisos } = await bajarCon(["idComplejo=4000&fecha=17/12/2026", "idComplejo=4000&fecha=18/12/2026"])
       expect(avisos).toHaveLength(MAXIMO_FECHAS_FALLIDAS)
-      expect(funciones).toHaveLength(7) // Las Tipas: 3 del fixture y VIEJA DEL 17; Alta Gracia: 3 del fixture
+      expect(funciones).toHaveLength(4) // 3 del fixture y VIEJA DEL 17
     })
 
     test(`más de ${MAXIMO_FECHAS_FALLIDAS} fechas caídas es una caída de la fuente`, async () => {
-      await expect(bajarCon(["fecha=17/12/2026", "idComplejo=1009&fecha=18/12/2026"])).rejects.toThrow("timed out")
+      await expect(bajarCon(["fecha=16/12/2026", "fecha=17/12/2026", "fecha=18/12/2026"])).rejects.toThrow("timed out")
     })
 
     test("un 4xx no se tapa con el resguardo; un 5xx o un 429, sí", async () => {
       const conError = async (mensaje: string) =>
-        bajarCinexo("2026-12-16", { ...ENTORNO_RAPIDO, traer: await conCaidas(["idComplejo=1009&fecha=17/12/2026"], (url) => `${mensaje} en ${url}`) }, RESGUARDO)
+        bajarCinexo("2026-12-16", { ...ENTORNO_RAPIDO, traer: await conCaidas(["idComplejo=4000&fecha=17/12/2026"], (url) => `${mensaje} en ${url}`) }, RESGUARDO)
       await expect(conError("HTTP 404")).rejects.toThrow("HTTP 404")
       await expect(conError("HTTP 400")).rejects.toThrow("HTTP 400")
       await expect(conError("HTTP 504")).resolves.toHaveProperty("avisos")
@@ -173,7 +172,7 @@ describe("bajarCinexo", () => {
         if (url.includes("fecha=17/12/2026")) throw new Error(`The operation timed out. en ${url}`)
         return VACIO
       }).traer
-      await expect(bajarCinexo("2026-12-16", { ...ENTORNO_RAPIDO, traer }, RESGUARDO)).rejects.toThrow("0 funciones en lastipas")
+      await expect(bajarCinexo("2026-12-16", { ...ENTORNO_RAPIDO, traer }, RESGUARDO)).rejects.toThrow("0 funciones en altagracia")
     })
 
     test("un barrido que pasa su límite de tiempo corta la fuente", async () => {
@@ -197,7 +196,7 @@ describe("bajarCinexo", () => {
 
   test("un complejo sin ninguna función en todas sus fechas es una rotura", async () => {
     const { traer } = traerFalso((url) => (url.endsWith("/es-AR") ? homeConFechas("2026-12-16") : VACIO))
-    await expect(bajarCinexo("2026-12-16", { ...ENTORNO_RAPIDO, traer })).rejects.toThrow("0 funciones en lastipas")
+    await expect(bajarCinexo("2026-12-16", { ...ENTORNO_RAPIDO, traer })).rejects.toThrow("0 funciones en altagracia")
   })
 })
 

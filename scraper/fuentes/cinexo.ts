@@ -3,10 +3,9 @@ import type { Cine, FuncionCruda, ResultadoFuente } from "../../src/tipos"
 import { esperar, leerJsonDe, pedir, traerTexto, type Traer } from "../http"
 
 const API = "https://apifront.cinexo.com.ar/mobile/consultas/peliculas/PeliculasConFuncionesYHorarios"
-const COMPLEJOS: { cine: Cine; id: string; sitio: string }[] = [
-  { cine: "lastipas", id: "1009", sitio: "https://www.cordoba.lastipas.com.ar" },
-  { cine: "altagracia", id: "4000", sitio: "https://www.cinealtagracia.com.ar" },
-]
+// Las Tipas (complejo 1009) se fue de Cinexo en diciembre de 2026 a lastipascinemas.com.ar: su sitio viejo publica
+// "dates":[] y la API devuelve vacío. Pedirlo tiraba la fuente entera, Alta Gracia incluida.
+const COMPLEJOS: { cine: Cine; id: string; sitio: string }[] = [{ cine: "altagracia", id: "4000", sitio: "https://www.cinealtagracia.com.ar" }]
 const DIAS_DE_BARRIDO = 90
 /** Fechas que pueden no responder en una corrida sin dar la fuente por caída; con más, es una caída de verdad. */
 export const MAXIMO_FECHAS_FALLIDAS = 2
@@ -33,7 +32,7 @@ export function esTransitorio(error: unknown): boolean {
 }
 
 /**
- * Baja todas las fechas de los dos complejos. Si una fecha no responde por un error transitorio, reusa lo que esa
+ * Baja todas las fechas de cada complejo. Si una fecha no responde por un error transitorio, reusa lo que esa
  * fecha tenía en el resguardo de la corrida anterior, marcado con `reusadaDesde`, y lo deja en `avisos`, en lugar
  * de perder la fuente entera. Cortan todo: más de MAXIMO_FECHAS_FALLIDAS fechas caídas, una fecha cuyo resguardo
  * viene reusado desde antes de ayer, un 4xx, una respuesta rota (no es JSON, success=false, cambió la forma) y un
