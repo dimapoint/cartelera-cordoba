@@ -1,19 +1,21 @@
 {
- "generado": "2026-12-14T01:04",
+ "generado": "2026-12-14T13:29",
  "fuentes": {
   "cinemark": {
    "ok": true,
-   "actualizado": "2026-12-14T01:04"
+   "actualizado": "2026-12-14T13:29"
   },
   "cinexo": {
-   "ok": false,
-   "actualizado": "2026-12-11T03:18",
-   "error": "Cinexo: 0 funciones en lastipas"
+   "ok": true,
+   "actualizado": "2026-12-14T13:29"
+  },
+  "lastipas": {
+   "ok": true,
+   "actualizado": "2026-12-14T13:29"
   },
   "cinemacenter": {
-   "ok": false,
-   "actualizado": "2026-12-12T03:16",
-   "error": "The operation timed out. en https://www.cinemacenter.com.ar/horarios"
+   "ok": true,
+   "actualizado": "2026-12-14T13:29"
   }
  },
  "peliculas": [
@@ -34,30 +36,6 @@
    "decididoPor": "Wikidata (idioma original: en)"
   },
   {
-   "id": "tt32558705",
-   "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013363.jpg",
-   "duracion": 158,
-   "idiomaOriginal": "otro",
-   "decididoPor": "Wikidata (idioma original: en)"
-  },
-  {
-   "id": "tt34966140",
-   "titulo": "LA NUEVA FOCKER",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013425.jpg",
-   "duracion": 105,
-   "idiomaOriginal": "otro",
-   "decididoPor": "Wikidata (idioma original: en)"
-  },
-  {
-   "id": "tt38686316",
-   "titulo": "EL ÁNGEL GUARDIÁN",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013561.jpg",
-   "duracion": 90,
-   "idiomaOriginal": "otro",
-   "decididoPor": "Wikidata (idioma original: en)"
-  },
-  {
    "id": "tt0314331",
    "titulo": "REALMENTE AMOR (2003)",
    "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013557.jpg",
@@ -72,6 +50,14 @@
    "duracion": 135,
    "idiomaOriginal": "otro",
    "decididoPor": "Wikidata (idioma original: ja)"
+  },
+  {
+   "id": "tt32558705",
+   "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013363.jpg",
+   "duracion": 158,
+   "idiomaOriginal": "otro",
+   "decididoPor": "Wikidata (idioma original: en)"
   },
   {
    "id": "tt45368240",
@@ -90,10 +76,26 @@
    "decididoPor": "Wikidata (idioma original: en)"
   },
   {
+   "id": "tt34966140",
+   "titulo": "LA NUEVA FOCKER",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013425.jpg",
+   "duracion": 105,
+   "idiomaOriginal": "otro",
+   "decididoPor": "Wikidata (idioma original: en)"
+  },
+  {
    "id": "tt34374553",
    "titulo": "LA PSICÓPATA",
    "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013540.jpg",
    "duracion": 102,
+   "idiomaOriginal": "otro",
+   "decididoPor": "Wikidata (idioma original: en)"
+  },
+  {
+   "id": "tt38686316",
+   "titulo": "EL ÁNGEL GUARDIÁN",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013561.jpg",
+   "duracion": 90,
    "idiomaOriginal": "otro",
    "decididoPor": "Wikidata (idioma original: en)"
   },
@@ -114,6 +116,46 @@
    "decididoPor": "Wikidata (idioma original: en)"
   },
   {
+   "id": "tt7526136",
+   "titulo": "El corazón de la bestia",
+   "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/0c6e7415-e479-4b1e-af8f-0e542a8b7ad2/md.webp",
+   "duracion": 101,
+   "idiomaOriginal": "otro",
+   "decididoPor": "Wikidata (idioma original: en)"
+  },
+  {
+   "id": "tt11995650",
+   "titulo": "Yo soy Rocky",
+   "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/28cd877a-9b54-4f59-abe5-90bdd369ba7c/md.webp",
+   "duracion": 128,
+   "idiomaOriginal": "otro",
+   "decididoPor": "Wikidata (idioma original: en)"
+  },
+  {
+   "id": "tt15239678",
+   "titulo": "Duna: Parte dos",
+   "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/9dd51e62-86ef-44d0-a322-f48963f48ac5/md.webp",
+   "duracion": 206,
+   "idiomaOriginal": "otro",
+   "decididoPor": "Wikidata (idioma original: en)"
+  },
+  {
+   "id": "tt2321555",
+   "titulo": "El gato con sombrero",
+   "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/e607c9e4-e528-412c-96be-549611e342e8/md.webp",
+   "duracion": 91,
+   "idiomaOriginal": "otro",
+   "decididoPor": "Wikidata (idioma original: en)"
+  },
+  {
+   "id": "tt33214716",
+   "titulo": "La última entrega",
+   "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/b450e194-98e4-4070-86df-2df6baede296/md.webp",
+   "duracion": 99,
+   "idiomaOriginal": "otro",
+   "decididoPor": "Wikidata (idioma original: en)"
+  },
+  {
    "id": "tt36841161",
    "titulo": "SHAUN EL CORDERO: EL MONSTRUO DE MOSSY BOTTOM",
    "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F508%2Fprimario.png?alt=media",
@@ -123,61 +165,6 @@
   }
  ],
  "funciones": [
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt32558705",
-   "diaDeCine": "2026-12-14",
-   "inicio": "2026-12-14T12:00",
-   "formato": "2D · D-BOX",
-   "version": "SUB",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2026-12-14",
-   "inicio": "2026-12-14T12:30",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-14",
-   "inicio": "2026-12-14T12:50",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt34966140",
-   "diaDeCine": "2026-12-14",
-   "inicio": "2026-12-14T13:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt38686316",
-   "diaDeCine": "2026-12-14",
-   "inicio": "2026-12-14T13:25",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 7",
-   "compra": "https://www.cinemark.com.ar/pelicula/el-angel-guardian",
-   "estado": "ok"
-  },
   {
    "cine": "nuevocentro",
    "pelicula": "tt0314331",
@@ -256,6 +243,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt34966140",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T14:50",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/la-nueva-focker",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt22084616",
    "diaDeCine": "2026-12-14",
@@ -264,6 +262,17 @@
    "version": "CAST",
    "sala": "Sala 2",
    "compra": "https://www.cinemark.com.ar/pelicula/spider-man-un-nuevo-nuevo-dia",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt32558705",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T15:00",
+   "formato": "2D · 4D",
+   "version": "CAST",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/los-juegos-del-hambre-amanecer-en-la-cosecha",
    "estado": "ok"
   },
   {
@@ -322,6 +331,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T15:30",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt34374553",
    "diaDeCine": "2026-12-14",
@@ -330,6 +350,17 @@
    "version": "SUB",
    "sala": "Sala 7",
    "compra": "https://www.cinemark.com.ar/pelicula/la-psicopata",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt2321555",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T16:30",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/el-gato-con-sombrero",
    "estado": "ok"
   },
   {
@@ -344,6 +375,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt0314331",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T16:40",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/realmente-amor",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt34374553",
    "diaDeCine": "2026-12-14",
@@ -352,6 +394,17 @@
    "version": "SUB",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/la-psicopata",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T17:00",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
    "estado": "ok"
   },
   {
@@ -388,6 +441,17 @@
    "segun": {
     "cinexo": "CAST"
    }
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt34966140",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T17:20",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/la-nueva-focker",
+   "estado": "ok"
   },
   {
    "cine": "altagracia",
@@ -459,6 +523,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt32558705",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T18:10",
+   "formato": "2D · 4D",
+   "version": "CAST",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/los-juegos-del-hambre-amanecer-en-la-cosecha",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt38686316",
    "diaDeCine": "2026-12-14",
@@ -495,6 +570,17 @@
    }
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt22084616",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T18:30",
+   "formato": "2D · 4D",
+   "version": "CAST",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/spider-man-un-nuevo-dia",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt32558705",
    "diaDeCine": "2026-12-14",
@@ -528,6 +614,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt7526136",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T19:10",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/el-corazon-de-la-bestia",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt0314331",
    "diaDeCine": "2026-12-14",
@@ -553,6 +650,17 @@
    }
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt11995650",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T19:20",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/yo-soy-rocky",
+   "estado": "ok"
+  },
+  {
    "cine": "altagracia",
    "pelicula": "tt38077943",
    "diaDeCine": "2026-12-14",
@@ -565,6 +673,17 @@
     "cinexo": "CAST",
     "cinemacenter": "CAST"
    }
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T19:40",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
+   "estado": "ok"
   },
   {
    "cine": "patioolmos",
@@ -597,6 +716,17 @@
    "version": "SUB",
    "sala": "Sala 1",
    "compra": "https://www.cinemark.com.ar/pelicula/godzilla-minus-zero-minus-color",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt34966140",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T20:10",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/la-nueva-focker",
    "estado": "ok"
   },
   {
@@ -658,6 +788,17 @@
    }
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt32558705",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T21:30",
+   "formato": "2D · 4D",
+   "version": "SUB",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/los-juegos-del-hambre-amanecer-en-la-cosecha",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt32558705",
    "diaDeCine": "2026-12-14",
@@ -683,6 +824,28 @@
    }
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt33214716",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T21:40",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/la-ultima-entrega",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt38686316",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T21:50",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/el-angel-guardian",
+   "estado": "ok"
+  },
+  {
    "cine": "altagracia",
    "pelicula": "tt34374553",
    "diaDeCine": "2026-12-14",
@@ -695,6 +858,17 @@
     "cinexo": "SUB",
     "cinemacenter": "SUB"
    }
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt15239678",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T22:00",
+   "formato": "2D · 4D",
+   "version": "SUB",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-dos-re",
+   "estado": "ok"
   },
   {
    "cine": "patioolmos",
@@ -749,6 +923,28 @@
    "version": "SUB",
    "sala": "Sala 8",
    "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt34966140",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T22:30",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/la-nueva-focker",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt0314331",
+   "diaDeCine": "2026-12-14",
+   "inicio": "2026-12-14T22:30",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/realmente-amor",
    "estado": "ok"
   },
   {
@@ -984,12 +1180,35 @@
   },
   {
    "cine": "lastipas",
+   "pelicula": "tt34966140",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T14:50",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/la-nueva-focker",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
    "pelicula": "tt31378509",
    "diaDeCine": "2026-12-15",
    "inicio": "2026-12-15T15:00",
-   "formato": "4D",
+   "formato": "2D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1678&pid=520",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt32558705",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T15:00",
+   "formato": "2D · 4D",
+   "version": "CAST",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/los-juegos-del-hambre-amanecer-en-la-cosecha",
    "estado": "ok"
   },
   {
@@ -1070,6 +1289,28 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt2321555",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T16:30",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/el-gato-con-sombrero",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt0314331",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T16:40",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/realmente-amor",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt34966140",
    "diaDeCine": "2026-12-15",
@@ -1100,6 +1341,17 @@
    "version": "CAST",
    "sala": "Sala 8",
    "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T17:00",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
    "estado": "ok"
   },
   {
@@ -1136,6 +1388,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt34966140",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T17:20",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/la-nueva-focker",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt22084616",
    "diaDeCine": "2026-12-15",
@@ -1155,6 +1418,17 @@
    "version": "CAST",
    "sala": "Sala 2",
    "compra": "https://www.cinemark.com.ar/pelicula/spider-man-un-nuevo-nuevo-dia",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt32558705",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T18:10",
+   "formato": "2D · 4D",
+   "version": "SUB",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/los-juegos-del-hambre-amanecer-en-la-cosecha",
    "estado": "ok"
   },
   {
@@ -1184,9 +1458,10 @@
    "pelicula": "tt31378509",
    "diaDeCine": "2026-12-15",
    "inicio": "2026-12-15T18:30",
-   "formato": "4D",
+   "formato": "2D · 4D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1679&pid=520",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
    "estado": "ok"
   },
   {
@@ -1198,6 +1473,17 @@
    "version": "CAST",
    "sala": "Sala 6",
    "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt7526136",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T19:10",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/el-corazon-de-la-bestia",
    "estado": "ok"
   },
   {
@@ -1220,6 +1506,17 @@
    "version": "SUB",
    "sala": "Sala 1",
    "compra": "https://www.cinemark.com.ar/pelicula/godzilla-minus-zero-minus-color",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt11995650",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T19:20",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/yo-soy-rocky",
    "estado": "ok"
   },
   {
@@ -1264,6 +1561,28 @@
    "version": "SUB",
    "sala": "Sala 4",
    "compra": "https://www.cinemark.com.ar/pelicula/la-nueva-focker",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T19:40",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt34966140",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T20:10",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/la-nueva-focker",
    "estado": "ok"
   },
   {
@@ -1323,17 +1642,6 @@
   },
   {
    "cine": "nuevocentro",
-   "pelicula": "tt22084616",
-   "diaDeCine": "2026-12-15",
-   "inicio": "2026-12-15T21:10",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/spider-man-un-nuevo-nuevo-dia",
-   "estado": "ok"
-  },
-  {
-   "cine": "nuevocentro",
    "pelicula": "tt45368240",
    "diaDeCine": "2026-12-15",
    "inicio": "2026-12-15T21:10",
@@ -1341,6 +1649,17 @@
    "version": "SUB",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/puedes-verlo-todo",
+   "estado": "ok"
+  },
+  {
+   "cine": "nuevocentro",
+   "pelicula": "tt22084616",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T21:10",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 2",
+   "compra": "https://www.cinemark.com.ar/pelicula/spider-man-un-nuevo-nuevo-dia",
    "estado": "ok"
   },
   {
@@ -1352,6 +1671,17 @@
    "version": "SUB",
    "sala": "Sala 2",
    "compra": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt33214716",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T21:40",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/la-ultima-entrega",
    "estado": "ok"
   },
   {
@@ -1367,12 +1697,24 @@
   },
   {
    "cine": "lastipas",
+   "pelicula": "tt38686316",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-15T21:50",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/el-angel-guardian",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
    "pelicula": "tt31378509",
    "diaDeCine": "2026-12-15",
    "inicio": "2026-12-15T22:00",
-   "formato": "4D",
+   "formato": "2D · 4D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1680&pid=520",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
    "estado": "ok"
   },
   {
@@ -1446,9 +1788,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-15",
    "inicio": "2026-12-16T00:00",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1825&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -1491,7 +1834,8 @@
    "inicio": "2026-12-16T00:15",
    "formato": "2D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=3648&pid=592",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -1503,6 +1847,28 @@
    "version": "CAST",
    "sala": "Sala 4",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-16T00:20",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-16T00:30",
+   "formato": "3D",
+   "version": "SUB",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -1525,6 +1891,17 @@
    "version": "SUB",
    "sala": "Sala 4",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-15",
+   "inicio": "2026-12-16T00:40",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -1587,9 +1964,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-15",
    "inicio": "2026-12-16T01:10",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1938&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -1795,9 +2173,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-16",
    "inicio": "2026-12-16T14:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1902&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -1818,7 +2197,8 @@
    "inicio": "2026-12-16T15:00",
    "formato": "2D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1681&pid=519",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
    "estado": "ok"
   },
   {
@@ -1848,9 +2228,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-16",
    "inicio": "2026-12-16T15:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1928&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -1945,6 +2326,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt0314331",
+   "diaDeCine": "2026-12-16",
+   "inicio": "2026-12-16T16:40",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/realmente-amor",
+   "estado": "ok"
+  },
+  {
    "cine": "altagracia",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-16",
@@ -1957,6 +2349,17 @@
     "cinexo": "CAST",
     "cinemacenter": "CAST"
    }
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-16",
+   "inicio": "2026-12-16T17:00",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
+   "estado": "ok"
   },
   {
    "cine": "patioolmos",
@@ -2010,9 +2413,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-16",
    "inicio": "2026-12-16T18:00",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1935&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -2058,7 +2462,8 @@
    "inicio": "2026-12-16T18:30",
    "formato": "2D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1682&pid=519",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
    "estado": "ok"
   },
   {
@@ -2088,9 +2493,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-16",
    "inicio": "2026-12-16T19:00",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1940&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -2102,6 +2508,17 @@
    "version": "CAST",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt7526136",
+   "diaDeCine": "2026-12-16",
+   "inicio": "2026-12-16T19:10",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/el-corazon-de-la-bestia",
    "estado": "ok"
   },
   {
@@ -2157,6 +2574,17 @@
    "version": "SUB",
    "sala": "Sala 6",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-16",
+   "inicio": "2026-12-16T19:40",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
    "estado": "ok"
   },
   {
@@ -2250,9 +2678,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-16",
    "inicio": "2026-12-16T21:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1934&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -2284,7 +2713,8 @@
    "inicio": "2026-12-16T22:00",
    "formato": "2D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1683&pid=519",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
    "estado": "ok"
   },
   {
@@ -2325,9 +2755,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-16",
    "inicio": "2026-12-16T22:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1894&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -2581,9 +3012,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-17",
    "inicio": "2026-12-17T14:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1905&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -2635,9 +3067,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-17",
    "inicio": "2026-12-17T15:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1879&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -2743,9 +3176,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-17",
    "inicio": "2026-12-17T18:00",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1906&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -2808,9 +3242,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-17",
    "inicio": "2026-12-17T19:00",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1887&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -2927,9 +3362,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-17",
    "inicio": "2026-12-17T21:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1907&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -3014,9 +3450,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-17",
    "inicio": "2026-12-17T22:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1895&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -3167,9 +3604,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-18",
    "inicio": "2026-12-18T14:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1908&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -3221,9 +3659,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-18",
    "inicio": "2026-12-18T15:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1880&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -3329,9 +3768,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-18",
    "inicio": "2026-12-18T18:00",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1909&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -3394,9 +3834,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-18",
    "inicio": "2026-12-18T19:00",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1888&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -3513,9 +3954,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-18",
    "inicio": "2026-12-18T21:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1910&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -3600,9 +4042,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-18",
    "inicio": "2026-12-18T22:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1896&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -3808,9 +4251,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-19",
    "inicio": "2026-12-19T14:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1911&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -3862,9 +4306,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-19",
    "inicio": "2026-12-19T15:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1881&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -3970,9 +4415,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-19",
    "inicio": "2026-12-19T18:00",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1912&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -4035,9 +4481,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-19",
    "inicio": "2026-12-19T19:00",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1889&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -4154,9 +4601,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-19",
    "inicio": "2026-12-19T21:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1913&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -4241,9 +4689,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-19",
    "inicio": "2026-12-19T22:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1897&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -4449,9 +4898,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-20",
    "inicio": "2026-12-20T14:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1914&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -4503,9 +4953,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-20",
    "inicio": "2026-12-20T15:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1882&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -4611,9 +5062,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-20",
    "inicio": "2026-12-20T18:00",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1915&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -4676,9 +5128,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-20",
    "inicio": "2026-12-20T19:00",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1890&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -4795,9 +5248,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-20",
    "inicio": "2026-12-20T21:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1916&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -4882,9 +5336,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-20",
    "inicio": "2026-12-20T22:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1898&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -5035,9 +5490,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-21",
    "inicio": "2026-12-21T14:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1917&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -5089,9 +5545,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-21",
    "inicio": "2026-12-21T15:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1883&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -5197,9 +5654,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-21",
    "inicio": "2026-12-21T18:00",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1918&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -5262,9 +5720,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-21",
    "inicio": "2026-12-21T19:00",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1891&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -5381,9 +5840,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-21",
    "inicio": "2026-12-21T21:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1919&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -5468,9 +5928,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-21",
    "inicio": "2026-12-21T22:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1899&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -5621,9 +6082,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-22",
    "inicio": "2026-12-22T14:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1920&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -5675,9 +6137,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-22",
    "inicio": "2026-12-22T15:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1884&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -5773,9 +6236,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-22",
    "inicio": "2026-12-22T18:00",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1921&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -5838,9 +6302,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-22",
    "inicio": "2026-12-22T19:00",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1892&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -5947,9 +6412,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-22",
    "inicio": "2026-12-22T21:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1922&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -6034,9 +6500,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-22",
    "inicio": "2026-12-22T22:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1900&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -6187,9 +6654,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-23",
    "inicio": "2026-12-23T14:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1923&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -6241,9 +6709,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-23",
    "inicio": "2026-12-23T15:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1885&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -6349,9 +6818,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-23",
    "inicio": "2026-12-23T18:00",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1924&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -6414,9 +6884,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-23",
    "inicio": "2026-12-23T19:00",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1893&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -6533,9 +7004,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-23",
    "inicio": "2026-12-23T21:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "CAST",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1925&pid=524",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -6620,9 +7092,10 @@
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-23",
    "inicio": "2026-12-23T22:30",
-   "formato": "4D",
+   "formato": "3D · 4D",
    "version": "SUB",
-   "compra": "https://www.cordoba.lastipas.com.ar/es-AR/compra?cid=1009&fid=1901&pid=360",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {

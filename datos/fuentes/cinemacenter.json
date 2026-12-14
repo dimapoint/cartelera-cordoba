@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T03:16",
+ "actualizado": "2026-12-14T13:29",
  "funciones": [
   {
    "fuente": "cinemacenter",
@@ -75,51 +75,11 @@
    "fuente": "cinemacenter",
    "cine": "altagracia",
    "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-   "diaDeCine": "2026-12-12",
-   "inicio": "2026-12-12T18:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6090"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-   "diaDeCine": "2026-12-13",
-   "inicio": "2026-12-13T18:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6090"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
    "diaDeCine": "2026-12-14",
    "inicio": "2026-12-14T18:30",
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinemacenter.com.ar/ficha/6090"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-   "diaDeCine": "2026-12-12",
-   "inicio": "2026-12-12T21:40",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6091"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
-   "diaDeCine": "2026-12-13",
-   "inicio": "2026-12-13T21:40",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6091"
   },
   {
    "fuente": "cinemacenter",
@@ -135,26 +95,6 @@
    "fuente": "cinemacenter",
    "cine": "altagracia",
    "titulo": "LA NUEVA FOCKER",
-   "diaDeCine": "2026-12-12",
-   "inicio": "2026-12-12T19:20",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6129"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "LA NUEVA FOCKER",
-   "diaDeCine": "2026-12-13",
-   "inicio": "2026-12-13T19:20",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6129"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "LA NUEVA FOCKER",
    "diaDeCine": "2026-12-14",
    "inicio": "2026-12-14T19:20",
    "formato": "2D",
@@ -165,71 +105,11 @@
    "fuente": "cinemacenter",
    "cine": "altagracia",
    "titulo": "LA NUEVA FOCKER",
-   "diaDeCine": "2026-12-12",
-   "inicio": "2026-12-12T21:30",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6130"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "LA NUEVA FOCKER",
-   "diaDeCine": "2026-12-13",
-   "inicio": "2026-12-13T21:30",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6130"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "LA NUEVA FOCKER",
    "diaDeCine": "2026-12-14",
    "inicio": "2026-12-14T21:30",
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinemacenter.com.ar/ficha/6130"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "HECHIZO: BIENVENIDOS A HEXE",
-   "diaDeCine": "2026-12-12",
-   "inicio": "2026-12-12T17:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6132"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "HECHIZO: BIENVENIDOS A HEXE",
-   "diaDeCine": "2026-12-12",
-   "inicio": "2026-12-12T19:40",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6132"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "HECHIZO: BIENVENIDOS A HEXE",
-   "diaDeCine": "2026-12-13",
-   "inicio": "2026-12-13T17:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6132"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "HECHIZO: BIENVENIDOS A HEXE",
-   "diaDeCine": "2026-12-13",
-   "inicio": "2026-12-13T19:40",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6132"
   },
   {
    "fuente": "cinemacenter",
@@ -260,26 +140,6 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinemacenter.com.ar/ficha/6132"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "LA PSICÓPATA",
-   "diaDeCine": "2026-12-12",
-   "inicio": "2026-12-12T22:00",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6165"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "LA PSICÓPATA",
-   "diaDeCine": "2026-12-13",
-   "inicio": "2026-12-13T22:00",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinemacenter.com.ar/ficha/6165"
   },
   {
    "fuente": "cinemacenter",
