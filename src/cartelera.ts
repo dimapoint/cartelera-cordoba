@@ -60,5 +60,15 @@ export function etiquetaDelDia(dia: string, hoy: string): string {
   return DIA_SEMANA.format(new Date(`${dia}T12:00:00Z`)).replace(".", "")
 }
 
+/**
+ * La trasnoche se lista bajo el día de cine anterior: se le anota el día calendario en que empieza, para que "00:40"
+ * bajo el jueves no se lea como la madrugada del jueves. "vie." para una que empieza el viernes; nada si es del día.
+ */
+export function diaDeTrasnoche(funcion: Funcion): string | undefined {
+  const diaDeInicio = funcion.inicio.slice(0, 10)
+  if (diaDeInicio === funcion.diaDeCine) return undefined
+  return `${DIA_SEMANA.format(new Date(`${diaDeInicio}T12:00:00Z`)).replace(".", "")}.`
+}
+
 /** "2026-11-18T15:55" → "18/11 a las 15:55" */
 export const formatearMarca = (marca: string) => `${marca.slice(8, 10)}/${marca.slice(5, 7)} a las ${marca.slice(11, 16)}`

@@ -30,6 +30,7 @@ Como en la cartelera de un diario, se anota solo lo que se sale de lo normal. Un
 | Marca | Significado |
 |---|---|
 | `D-BOX`, `4D`, `3D`… | Formato distinto de 2D |
+| `(sáb.)` y otros días | Trasnoche: figura bajo la noche del día anterior, pero empieza pasada la medianoche del día anotado. «00:40 (sáb.)» bajo el viernes es la madrugada del sábado |
 | `cast.` | Hablada en castellano (película hispanohablante) |
 | `cast.?` | En castellano de una película cuyo idioma original no se pudo confirmar. Estas funciones quedan ocultas hasta que se tilda «Mostrar funciones en castellano de películas sin idioma confirmado», una casilla que solo aparece cuando hay alguna |
 | `†` en rojo | Los dos sitios de Alta Gracia no coinciden en si la función es subtitulada o doblada |

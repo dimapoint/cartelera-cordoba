@@ -191,6 +191,7 @@ a.horario:hover .hora { text-decoration: underline; text-underline-offset: 3px; 
 .hora { font-size: 1rem; font-weight: 600; font-variant-numeric: tabular-nums; }
 .extras { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--gris); margin-left: 5px; }
 .horario-nota { font: italic 0.85rem var(--serif); color: var(--gris); margin-left: 5px; white-space: normal; }
+.dia-trasnoche { font: italic 0.85rem var(--serif); color: var(--gris); margin-left: 4px; }
 .llamada { color: var(--rojo); font-weight: 700; margin-left: 1px; vertical-align: super; font-size: 0.7em; }
 .horario.pasada { color: var(--gris); }
 .horario.pasada .hora { text-decoration: line-through; font-weight: 400; }

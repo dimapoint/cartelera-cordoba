@@ -1,3 +1,4 @@
+import { diaDeTrasnoche } from "../cartelera"
 import { SITIO_ALTA_GRACIA } from "../cines"
 import type { Fuente, Funcion, Pelicula } from "../tipos"
 
@@ -19,11 +20,13 @@ function describir(funcion: Funcion, pelicula: Pelicula) {
 
 export function Horario({ funcion, pelicula, pasada }: { funcion: Funcion; pelicula: Pelicula; pasada: boolean }) {
   const { extras, nota } = describir(funcion, pelicula)
+  const trasnoche = diaDeTrasnoche(funcion)
   const clases = ["horario", `estado-${funcion.estado}`, pasada ? "pasada" : ""].join(" ")
-  const titulo = [funcion.sala, nota, pasada ? "ya empezó" : ""].filter(Boolean).join(" · ") || undefined
+  const titulo = [funcion.sala, trasnoche && `trasnoche: empieza el ${trasnoche} ${funcion.inicio.slice(8, 10)}`, nota, pasada ? "ya empezó" : ""].filter(Boolean).join(" · ") || undefined
   const contenido = (
     <>
       <span className="hora">{funcion.inicio.slice(11, 16)}</span>
+      {trasnoche && <span className="dia-trasnoche">({trasnoche})</span>}
       {funcion.estado === "conflicto" && <span className="llamada" aria-hidden="true">†</span>}
       {funcion.estado === "sospechosa" && <span className="llamada" aria-hidden="true">?</span>}
       {extras && <span className="extras">{extras}</span>}

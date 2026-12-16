@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test"
-import { agruparDiasPorMes, agruparPorPelicula, diasConFunciones, esVisible, etiquetaDelDia, formatearMarca, fuentesCriticasCaidas, hayDudosas } from "./cartelera"
+import { agruparDiasPorMes, agruparPorPelicula, diaDeTrasnoche, diasConFunciones, esVisible, etiquetaDelDia, formatearMarca, fuentesCriticasCaidas, hayDudosas } from "./cartelera"
 import { ahoraEnCordoba, sumarDias } from "./fechas"
 import type { Cine, Funcion, IdiomaOriginal, Pelicula } from "./tipos"
 
@@ -113,6 +113,11 @@ describe("días y fechas", () => {
   test("la hora de Córdoba es UTC-3 y cambia de día a las 03:00 UTC", () => {
     expect(ahoraEnCordoba(new Date("2026-11-18T02:30:00Z"))).toBe("2026-11-17T23:30")
     expect(ahoraEnCordoba(new Date("2026-11-18T03:00:00Z"))).toBe("2026-11-18T00:00")
+  })
+  test("la trasnoche lleva el día en que empieza; una de las 23:00 no lleva nada", () => {
+    expect(diaDeTrasnoche(funcion({ diaDeCine: "2026-12-18", inicio: "2026-12-19T00:40" }))).toBe("sáb.")
+    expect(diaDeTrasnoche(funcion({ diaDeCine: "2026-12-31", inicio: "2027-01-01T00:10" }))).toBe("vie.")
+    expect(diaDeTrasnoche(funcion({ diaDeCine: "2026-12-17", inicio: "2026-12-17T23:00" }))).toBeUndefined()
   })
   test("formatea la marca de actualización", () => expect(formatearMarca("2026-11-18T15:55")).toBe("18/11 a las 15:55"))
 })
