@@ -1,22 +1,22 @@
 {
- "generado": "2026-12-16T03:14",
+ "generado": "2026-12-16T10:53",
  "fuentes": {
   "cinemark": {
    "ok": true,
-   "actualizado": "2026-12-16T03:14"
+   "actualizado": "2026-12-16T10:53"
   },
   "cinexo": {
    "ok": true,
-   "actualizado": "2026-12-16T03:14"
+   "actualizado": "2026-12-16T10:53"
   },
   "lastipas": {
-   "ok": false,
-   "actualizado": "2026-12-15T07:27",
-   "error": "Las Tipas: horario 2734: el día de cine 2026-12-17 no cuadra con 2026-12-17 23:00 (trasnoche: true)"
+   "ok": true,
+   "actualizado": "2026-12-16T10:53"
   },
   "cinemacenter": {
-   "ok": true,
-   "actualizado": "2026-12-16T03:14"
+   "ok": false,
+   "actualizado": "2026-12-16T03:14",
+   "error": "The operation timed out. en https://www.cinemacenter.com.ar/horarios"
   }
  },
  "peliculas": [
@@ -70,28 +70,6 @@
   }
  ],
  "funciones": [
-  {
-   "cine": "nuevocentro",
-   "pelicula": "tt21357150",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T10:30",
-   "formato": "2D · D-BOX",
-   "version": "SUB",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt21357150",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T10:30",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "estado": "ok"
-  },
   {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
@@ -1240,6 +1218,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T14:30",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-17",
@@ -1273,6 +1262,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T15:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-17",
@@ -1295,6 +1295,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T15:10",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
+   "estado": "ok"
+  },
+  {
    "cine": "altagracia",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-17",
@@ -1302,6 +1313,17 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19019&pid=463",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T15:30",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -1349,6 +1371,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T16:00",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-17",
@@ -1381,6 +1414,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T17:00",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-17",
@@ -1389,6 +1433,17 @@
    "version": "CAST",
    "sala": "Sala 1",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T17:20",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
    "estado": "ok"
   },
   {
@@ -1421,6 +1476,28 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18386&pid=463",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T18:00",
+   "formato": "3D · 4D",
+   "version": "SUB",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T18:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -1489,6 +1566,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T19:00",
+   "formato": "3D · 4D",
+   "version": "SUB",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt31378509",
    "diaDeCine": "2026-12-17",
@@ -1533,6 +1621,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T19:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-17",
@@ -1544,6 +1643,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt31378509",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T19:40",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-17",
@@ -1552,6 +1662,17 @@
    "version": "CAST",
    "sala": "Sala 2",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T20:00",
+   "formato": "3D",
+   "version": "SUB",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -1573,6 +1694,17 @@
    "version": "SUB",
    "sala": "Sala 1",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T21:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -1605,6 +1737,17 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18378&pid=463",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T21:30",
+   "formato": "3D · 4D",
+   "version": "SUB",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -1695,6 +1838,28 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T22:30",
+   "formato": "3D · 4D",
+   "version": "SUB",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt31378509",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T22:40",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-17",
@@ -1714,6 +1879,28 @@
    "version": "CAST",
    "sala": "Sala 8",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T22:45",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-17",
+   "inicio": "2026-12-17T23:00",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -1948,6 +2135,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T14:30",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-18",
@@ -1981,6 +2179,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T15:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-18",
@@ -2003,6 +2212,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T15:10",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
+   "estado": "ok"
+  },
+  {
    "cine": "altagracia",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-18",
@@ -2010,6 +2230,17 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19020&pid=463",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T15:30",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -2057,6 +2288,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T16:00",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-18",
@@ -2089,6 +2331,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T17:00",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-18",
@@ -2097,6 +2350,17 @@
    "version": "CAST",
    "sala": "Sala 1",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T17:20",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
    "estado": "ok"
   },
   {
@@ -2129,6 +2393,28 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18387&pid=463",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T18:00",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T18:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -2197,6 +2483,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T19:00",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt31378509",
    "diaDeCine": "2026-12-18",
@@ -2241,6 +2538,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T19:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-18",
@@ -2252,6 +2560,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt31378509",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T19:40",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-18",
@@ -2260,6 +2579,17 @@
    "version": "CAST",
    "sala": "Sala 2",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T20:00",
+   "formato": "3D",
+   "version": "SUB",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -2281,6 +2611,17 @@
    "version": "SUB",
    "sala": "Sala 1",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T21:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -2313,6 +2654,17 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18379&pid=463",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T21:30",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -2403,6 +2755,28 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T22:30",
+   "formato": "3D · 4D",
+   "version": "SUB",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt31378509",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T22:40",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-18",
@@ -2422,6 +2796,28 @@
    "version": "CAST",
    "sala": "Sala 8",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T22:45",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-18T23:00",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -2458,6 +2854,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-19T00:10",
+   "formato": "3D",
+   "version": "SUB",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-18",
@@ -2488,6 +2895,17 @@
    "version": "CAST",
    "sala": "Sala 7",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-18",
+   "inicio": "2026-12-19T00:40",
+   "formato": "3D · 4D",
+   "version": "SUB",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -2656,6 +3074,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T14:00",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-19",
@@ -2675,6 +3104,17 @@
    "version": "SUB",
    "sala": "Sala 4",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T14:30",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -2711,6 +3151,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T15:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-19",
@@ -2733,6 +3184,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T15:10",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
+   "estado": "ok"
+  },
+  {
    "cine": "altagracia",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-19",
@@ -2740,6 +3202,17 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19021&pid=463",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T15:30",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -2787,6 +3260,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T16:00",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-19",
@@ -2819,6 +3303,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T17:00",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-19",
@@ -2827,6 +3322,17 @@
    "version": "CAST",
    "sala": "Sala 1",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T17:20",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
    "estado": "ok"
   },
   {
@@ -2859,6 +3365,28 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18388&pid=463",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T18:00",
+   "formato": "3D · 4D",
+   "version": "SUB",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T18:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -2927,6 +3455,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T19:00",
+   "formato": "3D · 4D",
+   "version": "SUB",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt31378509",
    "diaDeCine": "2026-12-19",
@@ -2971,6 +3510,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T19:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-19",
@@ -2982,6 +3532,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt31378509",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T19:40",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-19",
@@ -2990,6 +3551,17 @@
    "version": "CAST",
    "sala": "Sala 2",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T20:00",
+   "formato": "3D",
+   "version": "SUB",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -3011,6 +3583,17 @@
    "version": "SUB",
    "sala": "Sala 1",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T21:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -3043,6 +3626,17 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18380&pid=463",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T21:30",
+   "formato": "3D · 4D",
+   "version": "SUB",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -3133,6 +3727,28 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T22:30",
+   "formato": "3D · 4D",
+   "version": "SUB",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt31378509",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T22:40",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-19",
@@ -3152,6 +3768,28 @@
    "version": "CAST",
    "sala": "Sala 8",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T22:45",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-19T23:00",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -3188,6 +3826,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-20T00:10",
+   "formato": "3D",
+   "version": "SUB",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-19",
@@ -3218,6 +3867,17 @@
    "version": "CAST",
    "sala": "Sala 7",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-19",
+   "inicio": "2026-12-20T00:40",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -3375,6 +4035,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T14:00",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-20",
@@ -3394,6 +4065,17 @@
    "version": "SUB",
    "sala": "Sala 4",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T14:30",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -3430,6 +4112,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T15:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-20",
@@ -3452,6 +4145,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T15:10",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
+   "estado": "ok"
+  },
+  {
    "cine": "altagracia",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-20",
@@ -3459,6 +4163,17 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19022&pid=463",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T15:30",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -3506,6 +4221,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T16:00",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-20",
@@ -3538,6 +4264,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T17:00",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-20",
@@ -3546,6 +4283,17 @@
    "version": "CAST",
    "sala": "Sala 1",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T17:20",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
    "estado": "ok"
   },
   {
@@ -3578,6 +4326,28 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18389&pid=463",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T18:00",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T18:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -3646,6 +4416,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T19:00",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt31378509",
    "diaDeCine": "2026-12-20",
@@ -3690,6 +4471,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T19:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-20",
@@ -3701,6 +4493,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt31378509",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T19:40",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-20",
@@ -3709,6 +4512,17 @@
    "version": "CAST",
    "sala": "Sala 2",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T20:00",
+   "formato": "3D",
+   "version": "SUB",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -3730,6 +4544,17 @@
    "version": "SUB",
    "sala": "Sala 1",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T21:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -3762,6 +4587,17 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18381&pid=463",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T21:30",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -3852,6 +4688,28 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T22:30",
+   "formato": "3D · 4D",
+   "version": "SUB",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt31378509",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T22:40",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-20",
@@ -3871,6 +4729,28 @@
    "version": "CAST",
    "sala": "Sala 8",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T22:45",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-20",
+   "inicio": "2026-12-20T23:00",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -4072,6 +4952,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T14:30",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-21",
@@ -4105,6 +4996,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T15:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-21",
@@ -4127,6 +5029,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T15:10",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
+   "estado": "ok"
+  },
+  {
    "cine": "altagracia",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-21",
@@ -4134,6 +5047,17 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19023&pid=463",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T15:30",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -4181,6 +5105,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T16:00",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-21",
@@ -4213,6 +5148,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T17:00",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-21",
@@ -4221,6 +5167,17 @@
    "version": "CAST",
    "sala": "Sala 1",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T17:20",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
    "estado": "ok"
   },
   {
@@ -4253,6 +5210,28 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18390&pid=463",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T18:00",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T18:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -4321,6 +5300,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T19:00",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt31378509",
    "diaDeCine": "2026-12-21",
@@ -4365,6 +5355,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T19:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-21",
@@ -4376,6 +5377,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt31378509",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T19:40",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-21",
@@ -4384,6 +5396,17 @@
    "version": "CAST",
    "sala": "Sala 2",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T20:00",
+   "formato": "3D",
+   "version": "SUB",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -4405,6 +5428,17 @@
    "version": "SUB",
    "sala": "Sala 1",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T21:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -4437,6 +5471,17 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18382&pid=463",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T21:30",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -4527,6 +5572,28 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T22:30",
+   "formato": "3D · 4D",
+   "version": "SUB",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt31378509",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T22:40",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-21",
@@ -4546,6 +5613,28 @@
    "version": "CAST",
    "sala": "Sala 8",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T22:45",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-21",
+   "inicio": "2026-12-21T23:00",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -4747,6 +5836,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T14:30",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-22",
@@ -4780,6 +5880,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T15:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-22",
@@ -4802,6 +5913,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T15:10",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
+   "estado": "ok"
+  },
+  {
    "cine": "altagracia",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-22",
@@ -4809,6 +5931,17 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19024&pid=463",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T15:30",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -4856,6 +5989,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T16:00",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-22",
@@ -4891,6 +6035,17 @@
    }
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T17:00",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-22",
@@ -4899,6 +6054,17 @@
    "version": "CAST",
    "sala": "Sala 1",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T17:20",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
    "estado": "ok"
   },
   {
@@ -4931,6 +6097,28 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19054&pid=463",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T18:00",
+   "formato": "3D · 4D",
+   "version": "SUB",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T18:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -4999,6 +6187,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T19:00",
+   "formato": "3D · 4D",
+   "version": "SUB",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt31378509",
    "diaDeCine": "2026-12-22",
@@ -5043,6 +6242,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T19:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-22",
@@ -5054,6 +6264,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt31378509",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T19:40",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-22",
@@ -5062,6 +6283,17 @@
    "version": "CAST",
    "sala": "Sala 2",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T20:00",
+   "formato": "3D",
+   "version": "SUB",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -5083,6 +6315,17 @@
    "version": "SUB",
    "sala": "Sala 1",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T21:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -5115,6 +6358,17 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19055&pid=463",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T21:30",
+   "formato": "3D · 4D",
+   "version": "SUB",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -5205,6 +6459,28 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T22:30",
+   "formato": "3D · 4D",
+   "version": "SUB",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt31378509",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T22:40",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-22",
@@ -5224,6 +6500,28 @@
    "version": "CAST",
    "sala": "Sala 8",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T22:45",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-22",
+   "inicio": "2026-12-22T23:00",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -5425,6 +6723,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T14:30",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-23",
@@ -5458,6 +6767,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T15:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-23",
@@ -5480,6 +6800,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T15:10",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
+   "estado": "ok"
+  },
+  {
    "cine": "altagracia",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-23",
@@ -5487,6 +6818,17 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19025&pid=463",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T15:30",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -5534,6 +6876,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T16:00",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-23",
@@ -5566,6 +6919,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T17:00",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-23",
@@ -5574,6 +6938,17 @@
    "version": "CAST",
    "sala": "Sala 1",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt38077943",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T17:20",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
    "estado": "ok"
   },
   {
@@ -5606,6 +6981,28 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18392&pid=463",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T18:00",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T18:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -5674,6 +7071,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T19:00",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt31378509",
    "diaDeCine": "2026-12-23",
@@ -5718,6 +7126,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T19:30",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-23",
@@ -5729,6 +7148,17 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt31378509",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T19:40",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-23",
@@ -5737,6 +7167,17 @@
    "version": "CAST",
    "sala": "Sala 2",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T20:00",
+   "formato": "3D",
+   "version": "SUB",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -5758,6 +7199,17 @@
    "version": "SUB",
    "sala": "Sala 1",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T21:00",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -5790,6 +7242,17 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18384&pid=463",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T21:30",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
@@ -5880,6 +7343,28 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T22:30",
+   "formato": "3D · 4D",
+   "version": "SUB",
+   "sala": "Sala 1",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt31378509",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T22:40",
+   "formato": "2D",
+   "version": "SUB",
+   "sala": "Sala 6",
+   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
+   "estado": "ok"
+  },
+  {
    "cine": "nuevocentro",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-23",
@@ -5902,6 +7387,28 @@
    "estado": "ok"
   },
   {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T22:45",
+   "formato": "2D",
+   "version": "CAST",
+   "sala": "Sala 4",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-23T23:00",
+   "formato": "3D",
+   "version": "CAST",
+   "sala": "Sala 3",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
    "cine": "patioolmos",
    "pelicula": "tt21357150",
    "diaDeCine": "2026-12-23",
@@ -5921,6 +7428,28 @@
    "version": "CAST",
    "sala": "Sala 2",
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-24T00:10",
+   "formato": "3D",
+   "version": "SUB",
+   "sala": "Sala 5",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
+   "estado": "ok"
+  },
+  {
+   "cine": "lastipas",
+   "pelicula": "tt21357150",
+   "diaDeCine": "2026-12-23",
+   "inicio": "2026-12-24T00:40",
+   "formato": "3D · 4D",
+   "version": "CAST",
+   "sala": "Sala 2 XL",
+   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "estado": "ok"
   },
   {
