@@ -1,18 +1,6 @@
 {
- "actualizado": "2026-12-16T14:13",
+ "actualizado": "2026-12-16T18:28",
  "funciones": [
-  {
-   "fuente": "cinexo",
-   "cine": "altagracia",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T17:00",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19015&pid=463",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F463%2Fprimario.png?alt=media",
-   "duracion": 160
-  },
   {
    "fuente": "cinexo",
    "cine": "altagracia",
@@ -72,18 +60,6 @@
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19017&pid=489",
    "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F489%2Fprimario.png?alt=media",
    "duracion": 180
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "altagracia",
-   "titulo": "HECHIZO: BIENVENIDOS A HEZE",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T16:00",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19018&pid=491",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F491%2Fprimario.png?alt=media",
-   "duracion": 94
   },
   {
    "fuente": "cinexo",
