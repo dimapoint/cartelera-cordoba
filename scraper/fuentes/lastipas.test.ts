@@ -59,6 +59,14 @@ describe("parsearLasTipas", () => {
     expect(funcion.sala).toBe("Sala 2 XL")
   })
 
+  test("una función de las 23:00 con marca de trasnoche es del mismo día", async () => {
+    // Horario 2734 del 16/12/2026: el cine marca is_late_night en las de las 23:00 aunque no pasen la medianoche.
+    const [comun] = await horarios(26)
+    const tardia = { ...comun, show_date: "2026-12-17", showtime_display_date: "2026-12-17", start_time: "23:00:00", is_late_night: true }
+    const [funcion] = parsearLasTipas([tardia], await pelicula(26), CORDOBA)
+    expect([funcion.diaDeCine, funcion.inicio]).toEqual(["2026-12-17", "2026-12-17T23:00"])
+  })
+
   test("una función dada de baja no sale", async () => {
     const [primera, ...resto] = await horarios(26)
     expect(parsearLasTipas([{ ...primera, is_active: false }, ...resto], await pelicula(26), CORDOBA)).toHaveLength(5)
@@ -71,6 +79,7 @@ describe("parsearLasTipas", () => {
     // Si corrigen la zona horaria, una función de las 22 pasa a las 01 del día siguiente sin marca de trasnoche.
     await expect(parsear({ ...comun, show_date: "2026-12-16", start_time: "01:00:00" })).rejects.toThrow("no cuadra")
     await expect(parsear({ ...trasnoche, start_time: "09:00:00" })).rejects.toThrow("no cuadra")
+    await expect(parsear({ ...trasnoche, show_date: trasnoche.showtime_display_date })).rejects.toThrow("no cuadra")
     await expect(parsear({ ...comun, language: { short_name: "VOSE" } })).rejects.toThrow('idioma nuevo "VOSE"')
     await expect(parsear({ ...comun, start_time: "7:30" })).rejects.toThrow('hora rara "7:30"')
     await expect(parsear({ ...comun, show_date: "15/12/2026" })).rejects.toThrow("cambió la forma")

@@ -22,7 +22,7 @@ export type HorarioLasTipas = {
   start_time: string // HH:MM:SS, hora de Córdoba (starts_at trae la misma hora con una "Z" falsa)
   showtime_display_date: string // día de cine: la trasnoche figura bajo el día anterior
   is_active: boolean
-  is_late_night: boolean
+  is_late_night: boolean // función tardía: la trasnoche y también las de las 23:00
   movie_duration?: number
   movie?: { id: number; title: string }
   functionModes: Modo[]
@@ -86,8 +86,11 @@ export function parsearLasTipas(horarios: HorarioLasTipas[], pelicula: PeliculaL
       if (horario.cinemaRoom?.cinemaBranch?.id !== idComplejo) throw new Error(`${donde}: es de otro complejo`)
       const hora = horario.start_time.slice(0, 5)
       const diaDeCine = horario.showtime_display_date
-      // La trasnoche empieza de madrugada del día siguiente; si no cuadra, cambió la zona horaria o la regla del sitio.
-      const cuadra = horario.is_late_night ? horario.show_date === sumarDias(diaDeCine, 1) && hora < "07:00" : horario.show_date === diaDeCine
+      // La trasnoche empieza de madrugada del día siguiente y siempre lleva la marca; si no cuadra, cambió la zona
+      // horaria o la regla del sitio. La marca no alcanza para saber el día: el cine también la pone en funciones
+      // de las 23:00, que empiezan el mismo día de cine.
+      const cuadra =
+        hora < "07:00" ? horario.is_late_night && horario.show_date === sumarDias(diaDeCine, 1) : horario.show_date === diaDeCine
       if (!cuadra) throw new Error(`${donde}: el día de cine ${diaDeCine} no cuadra con ${horario.show_date} ${hora} (trasnoche: ${horario.is_late_night})`)
       const idioma = horario.language?.short_name
       if (idioma !== "Sub" && idioma !== "Dob") throw new Error(`${donde}: idioma nuevo "${idioma}"`)
