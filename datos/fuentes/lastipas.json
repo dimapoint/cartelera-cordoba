@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T18:28",
+ "actualizado": "2026-12-16T22:59",
  "funciones": [
   {
    "fuente": "lastipas",
@@ -44,32 +44,6 @@
    "fuente": "lastipas",
    "cine": "lastipas",
    "titulo": "Avengers: Doomsday",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T19:00",
-   "formato": "3D · 4D",
-   "version": "CAST",
-   "sala": "Sala 1",
-   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
-   "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/706484b6-0ce1-4bc9-be8a-dd1375434490/md.webp",
-   "duracion": 165
-  },
-  {
-   "fuente": "lastipas",
-   "cine": "lastipas",
-   "titulo": "Avengers: Doomsday",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T22:30",
-   "formato": "3D · 4D",
-   "version": "SUB",
-   "sala": "Sala 1",
-   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
-   "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/706484b6-0ce1-4bc9-be8a-dd1375434490/md.webp",
-   "duracion": 165
-  },
-  {
-   "fuente": "lastipas",
-   "cine": "lastipas",
-   "titulo": "Avengers: Doomsday",
    "diaDeCine": "2026-12-17",
    "inicio": "2026-12-17T15:30",
    "formato": "3D · 4D",
@@ -101,19 +75,6 @@
    "formato": "3D · 4D",
    "version": "SUB",
    "sala": "Sala 1",
-   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
-   "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/706484b6-0ce1-4bc9-be8a-dd1375434490/md.webp",
-   "duracion": 165
-  },
-  {
-   "fuente": "lastipas",
-   "cine": "lastipas",
-   "titulo": "Avengers: Doomsday",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T20:20",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 5",
    "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/706484b6-0ce1-4bc9-be8a-dd1375434490/md.webp",
    "duracion": 165
@@ -348,45 +309,6 @@
    "formato": "3D · 4D",
    "version": "SUB",
    "sala": "Sala 1",
-   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
-   "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/706484b6-0ce1-4bc9-be8a-dd1375434490/md.webp",
-   "duracion": 165
-  },
-  {
-   "fuente": "lastipas",
-   "cine": "lastipas",
-   "titulo": "Avengers: Doomsday",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T22:10",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 6",
-   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
-   "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/706484b6-0ce1-4bc9-be8a-dd1375434490/md.webp",
-   "duracion": 165
-  },
-  {
-   "fuente": "lastipas",
-   "cine": "lastipas",
-   "titulo": "Avengers: Doomsday",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T21:50",
-   "formato": "3D",
-   "version": "SUB",
-   "sala": "Sala 3",
-   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
-   "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/706484b6-0ce1-4bc9-be8a-dd1375434490/md.webp",
-   "duracion": 165
-  },
-  {
-   "fuente": "lastipas",
-   "cine": "lastipas",
-   "titulo": "Avengers: Doomsday",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T21:30",
-   "formato": "3D · 4D",
-   "version": "CAST",
-   "sala": "Sala 2 XL",
    "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/706484b6-0ce1-4bc9-be8a-dd1375434490/md.webp",
    "duracion": 165
@@ -1552,19 +1474,6 @@
    "fuente": "lastipas",
    "cine": "lastipas",
    "titulo": "Duna: Parte Tres",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T22:00",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 4",
-   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
-   "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/bf304d75-5f18-4008-864a-ca9d6924a22a/md.webp",
-   "duracion": 167
-  },
-  {
-   "fuente": "lastipas",
-   "cine": "lastipas",
-   "titulo": "Duna: Parte Tres",
    "diaDeCine": "2026-12-17",
    "inicio": "2026-12-17T19:40",
    "formato": "2D",
@@ -1747,19 +1656,6 @@
    "fuente": "lastipas",
    "cine": "lastipas",
    "titulo": "Hechizo: Bienvenidos a Hexe",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T19:40",
-   "formato": "3D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
-   "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/308edd7e-fd93-440e-9be2-d7857da76e97/md.webp",
-   "duracion": 103
-  },
-  {
-   "fuente": "lastipas",
-   "cine": "lastipas",
-   "titulo": "Hechizo: Bienvenidos a Hexe",
    "diaDeCine": "2026-12-17",
    "inicio": "2026-12-17T15:10",
    "formato": "3D",
@@ -1937,19 +1833,6 @@
    "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
    "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/308edd7e-fd93-440e-9be2-d7857da76e97/md.webp",
    "duracion": 103
-  },
-  {
-   "fuente": "lastipas",
-   "cine": "lastipas",
-   "titulo": "El corazón de la bestia",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T19:10",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 3",
-   "compra": "https://lastipascinemas.com.ar/movie/el-corazon-de-la-bestia",
-   "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/0c6e7415-e479-4b1e-af8f-0e542a8b7ad2/md.webp",
-   "duracion": 101
   }
  ]
 }

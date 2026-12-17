@@ -1,292 +1,6 @@
 {
- "actualizado": "2026-12-16T18:28",
+ "actualizado": "2026-12-16T22:59",
  "funciones": [
-  {
-   "fuente": "cinemark",
-   "cine": "nuevocentro",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T18:30",
-   "formato": "3D · D-BOX",
-   "version": "CAST",
-   "sala": "Sala 3",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T18:30",
-   "formato": "3D",
-   "version": "SUB",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "nuevocentro",
-   "titulo": "DUNA: PARTE TRES",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T19:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "nuevocentro",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T19:10",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "nuevocentro",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T19:10",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T19:10",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "DUNA: PARTE TRES",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T19:20",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 3",
-   "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T19:30",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T19:50",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T20:30",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "nuevocentro",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T21:00",
-   "formato": "3D · D-BOX",
-   "version": "SUB",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T21:00",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "nuevocentro",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T21:30",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T21:30",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 7",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "nuevocentro",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T22:00",
-   "formato": "3D · D-BOX",
-   "version": "CAST",
-   "sala": "Sala 3",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T22:00",
-   "formato": "3D",
-   "version": "SUB",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "nuevocentro",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T22:15",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "nuevocentro",
-   "titulo": "DUNA: PARTE TRES",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T22:30",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T22:40",
-   "formato": "3D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "nuevocentro",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T22:40",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "DUNA: PARTE TRES",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T22:45",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 3",
-   "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
-   "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-16",
-   "inicio": "2026-12-16T23:00",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
-   "duracion": 150
-  },
   {
    "fuente": "cinemark",
    "cine": "patioolmos",
@@ -531,7 +245,7 @@
    "version": "CAST",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -661,7 +375,7 @@
    "version": "SUB",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -700,7 +414,7 @@
    "version": "SUB",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -843,7 +557,7 @@
    "version": "CAST",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -856,7 +570,7 @@
    "version": "SUB",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -1012,7 +726,7 @@
    "version": "SUB",
    "sala": "Sala 6",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -1038,7 +752,7 @@
    "version": "SUB",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -1246,7 +960,7 @@
    "version": "CAST",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -1376,7 +1090,7 @@
    "version": "SUB",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -1415,7 +1129,7 @@
    "version": "SUB",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -1558,7 +1272,7 @@
    "version": "CAST",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -1571,7 +1285,7 @@
    "version": "SUB",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -1727,7 +1441,7 @@
    "version": "SUB",
    "sala": "Sala 6",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -1740,7 +1454,7 @@
    "version": "SUB",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -2026,7 +1740,7 @@
    "version": "SUB",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -2156,7 +1870,7 @@
    "version": "SUB",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -2195,7 +1909,7 @@
    "version": "CAST",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -2338,7 +2052,7 @@
    "version": "CAST",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -2351,7 +2065,7 @@
    "version": "SUB",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -2507,7 +2221,7 @@
    "version": "SUB",
    "sala": "Sala 6",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -2533,7 +2247,7 @@
    "version": "SUB",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -2793,7 +2507,7 @@
    "version": "SUB",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -2923,7 +2637,7 @@
    "version": "SUB",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -2962,7 +2676,7 @@
    "version": "CAST",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -3105,7 +2819,7 @@
    "version": "CAST",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -3118,7 +2832,7 @@
    "version": "SUB",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -3274,7 +2988,7 @@
    "version": "SUB",
    "sala": "Sala 6",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -3300,7 +3014,7 @@
    "version": "SUB",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -3508,7 +3222,7 @@
    "version": "CAST",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -3638,7 +3352,7 @@
    "version": "SUB",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -3677,7 +3391,7 @@
    "version": "SUB",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -3820,7 +3534,7 @@
    "version": "CAST",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -3833,7 +3547,7 @@
    "version": "SUB",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -3989,7 +3703,7 @@
    "version": "SUB",
    "sala": "Sala 6",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -4015,7 +3729,7 @@
    "version": "SUB",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -4223,7 +3937,7 @@
    "version": "CAST",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -4353,7 +4067,7 @@
    "version": "SUB",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -4392,7 +4106,7 @@
    "version": "SUB",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -4535,7 +4249,7 @@
    "version": "CAST",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -4548,7 +4262,7 @@
    "version": "SUB",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -4704,7 +4418,7 @@
    "version": "SUB",
    "sala": "Sala 6",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -4730,7 +4444,7 @@
    "version": "SUB",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -4938,7 +4652,7 @@
    "version": "CAST",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -5068,7 +4782,7 @@
    "version": "SUB",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -5107,7 +4821,7 @@
    "version": "SUB",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -5250,7 +4964,7 @@
    "version": "CAST",
    "sala": "Sala 5",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -5263,7 +4977,7 @@
    "version": "SUB",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -5419,7 +5133,7 @@
    "version": "SUB",
    "sala": "Sala 6",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -5432,7 +5146,7 @@
    "version": "SUB",
    "sala": "Sala 3",
    "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012914.jpg",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012900.jpg",
    "duracion": 150
   },
   {
@@ -6327,7 +6041,7 @@
    "inicio": "2026-12-29T14:00",
    "formato": "2D",
    "version": "SUB",
-   "sala": "Sala 4",
+   "sala": "Sala 2",
    "compra": "https://www.cinemark.com.ar/pelicula/bts-world-tour-arirang-in-jakarta",
    "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013348.jpg",
    "duracion": 195
@@ -6379,7 +6093,7 @@
    "inicio": "2026-12-29T14:00",
    "formato": "2D",
    "version": "SUB",
-   "sala": "Sala 2",
+   "sala": "Sala 4",
    "compra": "https://www.cinemark.com.ar/pelicula/bts-world-tour-arirang-in-jakarta",
    "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013348.jpg",
    "duracion": 195
@@ -6816,19 +6530,6 @@
   {
    "fuente": "cinemark",
    "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T20:15",
-   "formato": "3D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
    "titulo": "AVENGERS: DOOMSDAY",
    "diaDeCine": "2027-01-01",
    "inicio": "2027-01-01T22:00",
@@ -6841,32 +6542,6 @@
   },
   {
    "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T23:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-02",
-   "inicio": "2027-01-02T12:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
-  },
-  {
-   "fuente": "cinemark",
    "cine": "nuevocentro",
    "titulo": "AVENGERS: DOOMSDAY",
    "diaDeCine": "2027-01-02",
@@ -6890,19 +6565,6 @@
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
    "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-02",
-   "inicio": "2027-01-02T14:45",
-   "formato": "3D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
   },
   {
    "fuente": "cinemark",
@@ -6932,19 +6594,6 @@
   },
   {
    "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-02",
-   "inicio": "2027-01-02T17:30",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
-  },
-  {
-   "fuente": "cinemark",
    "cine": "nuevocentro",
    "titulo": "AVENGERS: DOOMSDAY",
    "diaDeCine": "2027-01-02",
@@ -6968,19 +6617,6 @@
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
    "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-02",
-   "inicio": "2027-01-02T20:15",
-   "formato": "3D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
   },
   {
    "fuente": "cinemark",
@@ -7010,32 +6646,6 @@
   },
   {
    "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-02",
-   "inicio": "2027-01-02T23:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-03",
-   "inicio": "2027-01-03T12:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
-  },
-  {
-   "fuente": "cinemark",
    "cine": "nuevocentro",
    "titulo": "AVENGERS: DOOMSDAY",
    "diaDeCine": "2027-01-03",
@@ -7059,19 +6669,6 @@
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
    "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-03",
-   "inicio": "2027-01-03T14:45",
-   "formato": "3D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
   },
   {
    "fuente": "cinemark",
@@ -7101,19 +6698,6 @@
   },
   {
    "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-03",
-   "inicio": "2027-01-03T17:30",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
-  },
-  {
-   "fuente": "cinemark",
    "cine": "nuevocentro",
    "titulo": "AVENGERS: DOOMSDAY",
    "diaDeCine": "2027-01-03",
@@ -7137,19 +6721,6 @@
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
    "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-03",
-   "inicio": "2027-01-03T20:15",
-   "formato": "3D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
   },
   {
    "fuente": "cinemark",
@@ -7179,32 +6750,6 @@
   },
   {
    "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-03",
-   "inicio": "2027-01-03T23:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-04",
-   "inicio": "2027-01-04T12:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
-  },
-  {
-   "fuente": "cinemark",
    "cine": "nuevocentro",
    "titulo": "AVENGERS: DOOMSDAY",
    "diaDeCine": "2027-01-04",
@@ -7228,19 +6773,6 @@
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
    "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-04",
-   "inicio": "2027-01-04T14:45",
-   "formato": "3D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
   },
   {
    "fuente": "cinemark",
@@ -7270,19 +6802,6 @@
   },
   {
    "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-04",
-   "inicio": "2027-01-04T17:30",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
-  },
-  {
-   "fuente": "cinemark",
    "cine": "nuevocentro",
    "titulo": "AVENGERS: DOOMSDAY",
    "diaDeCine": "2027-01-04",
@@ -7306,19 +6825,6 @@
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
    "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-04",
-   "inicio": "2027-01-04T20:15",
-   "formato": "3D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
   },
   {
    "fuente": "cinemark",
@@ -7348,32 +6854,6 @@
   },
   {
    "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-04",
-   "inicio": "2027-01-04T23:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-05",
-   "inicio": "2027-01-05T12:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
-  },
-  {
-   "fuente": "cinemark",
    "cine": "nuevocentro",
    "titulo": "AVENGERS: DOOMSDAY",
    "diaDeCine": "2027-01-05",
@@ -7397,19 +6877,6 @@
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
    "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-05",
-   "inicio": "2027-01-05T14:45",
-   "formato": "3D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
   },
   {
    "fuente": "cinemark",
@@ -7439,19 +6906,6 @@
   },
   {
    "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-05",
-   "inicio": "2027-01-05T17:30",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
-  },
-  {
-   "fuente": "cinemark",
    "cine": "nuevocentro",
    "titulo": "AVENGERS: DOOMSDAY",
    "diaDeCine": "2027-01-05",
@@ -7475,19 +6929,6 @@
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
    "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-05",
-   "inicio": "2027-01-05T20:15",
-   "formato": "3D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
   },
   {
    "fuente": "cinemark",
@@ -7517,32 +6958,6 @@
   },
   {
    "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-05",
-   "inicio": "2027-01-05T23:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-06",
-   "inicio": "2027-01-06T12:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
-  },
-  {
-   "fuente": "cinemark",
    "cine": "nuevocentro",
    "titulo": "AVENGERS: DOOMSDAY",
    "diaDeCine": "2027-01-06",
@@ -7566,19 +6981,6 @@
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
    "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-06",
-   "inicio": "2027-01-06T14:45",
-   "formato": "3D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
   },
   {
    "fuente": "cinemark",
@@ -7608,19 +7010,6 @@
   },
   {
    "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-06",
-   "inicio": "2027-01-06T17:30",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
-  },
-  {
-   "fuente": "cinemark",
    "cine": "nuevocentro",
    "titulo": "AVENGERS: DOOMSDAY",
    "diaDeCine": "2027-01-06",
@@ -7647,19 +7036,6 @@
   },
   {
    "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-06",
-   "inicio": "2027-01-06T20:15",
-   "formato": "3D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
-  },
-  {
-   "fuente": "cinemark",
    "cine": "nuevocentro",
    "titulo": "AVENGERS: DOOMSDAY",
    "diaDeCine": "2027-01-06",
@@ -7683,19 +7059,6 @@
    "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
    "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012878.jpg",
    "duracion": 150
-  },
-  {
-   "fuente": "cinemark",
-   "cine": "patioolmos",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "diaDeCine": "2027-01-06",
-   "inicio": "2027-01-06T23:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121
   }
  ]
 }
