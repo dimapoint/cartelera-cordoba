@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T03:04",
+ "actualizado": "2026-12-18T14:56",
  "funciones": [
   {
    "fuente": "lastipas",
@@ -278,19 +278,6 @@
    "fuente": "lastipas",
    "cine": "lastipas",
    "titulo": "Avengers: Doomsday",
-   "diaDeCine": "2026-12-18",
-   "inicio": "2026-12-18T14:30",
-   "formato": "3D · 4D",
-   "version": "CAST",
-   "sala": "Sala 2 XL",
-   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
-   "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/706484b6-0ce1-4bc9-be8a-dd1375434490/md.webp",
-   "duracion": 165
-  },
-  {
-   "fuente": "lastipas",
-   "cine": "lastipas",
-   "titulo": "Avengers: Doomsday",
    "diaDeCine": "2026-12-20",
    "inicio": "2026-12-20T14:30",
    "formato": "3D · 4D",
@@ -465,19 +452,6 @@
    "formato": "3D · 4D",
    "version": "SUB",
    "sala": "Sala 2 XL",
-   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
-   "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/706484b6-0ce1-4bc9-be8a-dd1375434490/md.webp",
-   "duracion": 165
-  },
-  {
-   "fuente": "lastipas",
-   "cine": "lastipas",
-   "titulo": "Avengers: Doomsday",
-   "diaDeCine": "2026-12-18",
-   "inicio": "2026-12-18T15:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 5",
    "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
    "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/706484b6-0ce1-4bc9-be8a-dd1375434490/md.webp",
    "duracion": 165
