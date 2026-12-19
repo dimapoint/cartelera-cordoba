@@ -1,30 +1,6 @@
 {
- "actualizado": "2026-12-19T14:24",
+ "actualizado": "2026-12-19T18:47",
  "funciones": [
-  {
-   "fuente": "cinexo",
-   "cine": "altagracia",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-19",
-   "inicio": "2026-12-19T15:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19021&pid=463",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F463%2Fprimario.png?alt=media",
-   "duracion": 160
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "altagracia",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-19",
-   "inicio": "2026-12-19T18:00",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18388&pid=463",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F463%2Fprimario.png?alt=media",
-   "duracion": 160
-  },
   {
    "fuente": "cinexo",
    "cine": "altagracia",
@@ -47,18 +23,6 @@
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18380&pid=463",
    "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F463%2Fprimario.png?alt=media",
-   "duracion": 160
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "altagracia",
-   "titulo": "3D AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-19",
-   "inicio": "2026-12-19T17:00",
-   "formato": "3D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19049&pid=464",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F464%2Fprimario.png?alt=media",
    "duracion": 160
   },
   {
