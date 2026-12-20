@@ -1,26 +1,6 @@
 {
- "actualizado": "2026-12-18T19:34",
+ "actualizado": "2026-12-20T14:34",
  "funciones": [
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "DUNA: PARTE TRES",
-   "diaDeCine": "2026-12-18",
-   "inicio": "2026-12-18T18:40",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/5777"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "DUNA: PARTE TRES",
-   "diaDeCine": "2026-12-19",
-   "inicio": "2026-12-19T18:40",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/5777"
-  },
   {
    "fuente": "cinemacenter",
    "cine": "altagracia",
@@ -65,26 +45,6 @@
    "fuente": "cinemacenter",
    "cine": "altagracia",
    "titulo": "DUNA: PARTE TRES",
-   "diaDeCine": "2026-12-18",
-   "inicio": "2026-12-18T21:40",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinemacenter.com.ar/ficha/5778"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "DUNA: PARTE TRES",
-   "diaDeCine": "2026-12-19",
-   "inicio": "2026-12-19T21:40",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinemacenter.com.ar/ficha/5778"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "DUNA: PARTE TRES",
    "diaDeCine": "2026-12-20",
    "inicio": "2026-12-20T21:40",
    "formato": "2D",
@@ -120,66 +80,6 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinemacenter.com.ar/ficha/5778"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "AVENGERS DOOMSDAY",
-   "diaDeCine": "2026-12-18",
-   "inicio": "2026-12-18T15:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/5818"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "AVENGERS DOOMSDAY",
-   "diaDeCine": "2026-12-18",
-   "inicio": "2026-12-18T18:00",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/5818"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "AVENGERS DOOMSDAY",
-   "diaDeCine": "2026-12-18",
-   "inicio": "2026-12-18T20:20",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/5818"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "AVENGERS DOOMSDAY",
-   "diaDeCine": "2026-12-19",
-   "inicio": "2026-12-19T15:30",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/5818"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "AVENGERS DOOMSDAY",
-   "diaDeCine": "2026-12-19",
-   "inicio": "2026-12-19T18:00",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/5818"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "AVENGERS DOOMSDAY",
-   "diaDeCine": "2026-12-19",
-   "inicio": "2026-12-19T20:20",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/5818"
   },
   {
    "fuente": "cinemacenter",
@@ -305,26 +205,6 @@
    "fuente": "cinemacenter",
    "cine": "altagracia",
    "titulo": "AVENGERS DOOMSDAY",
-   "diaDeCine": "2026-12-18",
-   "inicio": "2026-12-18T21:20",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinemacenter.com.ar/ficha/5819"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "AVENGERS DOOMSDAY",
-   "diaDeCine": "2026-12-19",
-   "inicio": "2026-12-19T21:20",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinemacenter.com.ar/ficha/5819"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "AVENGERS DOOMSDAY",
    "diaDeCine": "2026-12-20",
    "inicio": "2026-12-20T21:20",
    "formato": "2D",
@@ -360,26 +240,6 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinemacenter.com.ar/ficha/5819"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "AVENGERS DOOMSDAY",
-   "diaDeCine": "2026-12-18",
-   "inicio": "2026-12-18T17:00",
-   "formato": "3D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/5820"
-  },
-  {
-   "fuente": "cinemacenter",
-   "cine": "altagracia",
-   "titulo": "AVENGERS DOOMSDAY",
-   "diaDeCine": "2026-12-19",
-   "inicio": "2026-12-19T17:00",
-   "formato": "3D",
-   "version": "CAST",
-   "compra": "https://www.cinemacenter.com.ar/ficha/5820"
   },
   {
    "fuente": "cinemacenter",
