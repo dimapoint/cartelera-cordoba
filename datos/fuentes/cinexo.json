@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T18:47",
+ "actualizado": "2026-12-19T21:18",
  "funciones": [
   {
    "fuente": "cinexo",
@@ -24,18 +24,6 @@
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=18380&pid=463",
    "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F463%2Fprimario.png?alt=media",
    "duracion": 160
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "altagracia",
-   "titulo": "DUNA: PARTE 3",
-   "diaDeCine": "2026-12-19",
-   "inicio": "2026-12-19T18:40",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19028&pid=489",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F489%2Fprimario.png?alt=media",
-   "duracion": 180
   },
   {
    "fuente": "cinexo",
