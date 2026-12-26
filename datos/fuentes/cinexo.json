@@ -1,42 +1,6 @@
 {
- "actualizado": "2026-12-25T16:08",
+ "actualizado": "2026-12-25T22:56",
  "funciones": [
-  {
-   "fuente": "cinexo",
-   "cine": "altagracia",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-25",
-   "inicio": "2026-12-25T20:15",
-   "formato": "2D",
-   "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19080&pid=463",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F463%2Fprimario.png?alt=media",
-   "duracion": 160
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "altagracia",
-   "titulo": "AVENGERS: DOOMSDAY",
-   "diaDeCine": "2026-12-25",
-   "inicio": "2026-12-25T21:20",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19092&pid=463",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F463%2Fprimario.png?alt=media",
-   "duracion": 160
-  },
-  {
-   "fuente": "cinexo",
-   "cine": "altagracia",
-   "titulo": "DUNA: PARTE 3",
-   "diaDeCine": "2026-12-25",
-   "inicio": "2026-12-25T21:40",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19068&pid=489",
-   "poster": "https://firebasestorage.googleapis.com/v0/b/cinexo-lastipas.appspot.com/o/Peliculas%2F4000%2F489%2Fprimario.png?alt=media",
-   "duracion": 180
-  },
   {
    "fuente": "cinexo",
    "cine": "altagracia",
