@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T23:03",
+ "actualizado": "2026-12-31T17:20",
  "funciones": [
   {
    "fuente": "lastipas",
@@ -130,32 +130,6 @@
    "compra": "https://lastipascinemas.com.ar/movie/hechizo-bienvenidos-a-hexe",
    "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/308edd7e-fd93-440e-9be2-d7857da76e97/md.webp",
    "duracion": 103
-  },
-  {
-   "fuente": "lastipas",
-   "cine": "lastipas",
-   "titulo": "Avengers: Doomsday",
-   "diaDeCine": "2026-12-30",
-   "inicio": "2026-12-30T23:30",
-   "formato": "3D",
-   "version": "CAST",
-   "sala": "Sala 3",
-   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
-   "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/706484b6-0ce1-4bc9-be8a-dd1375434490/md.webp",
-   "duracion": 165
-  },
-  {
-   "fuente": "lastipas",
-   "cine": "lastipas",
-   "titulo": "Avengers: Doomsday",
-   "diaDeCine": "2026-12-30",
-   "inicio": "2026-12-30T23:15",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
-   "poster": "https://pub-b61699963c094467aca8d006ced995c7.r2.dev/las-tipas-bucket/movies/706484b6-0ce1-4bc9-be8a-dd1375434490/md.webp",
-   "duracion": 165
   },
   {
    "fuente": "lastipas",
