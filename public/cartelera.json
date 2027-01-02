@@ -1,22 +1,21 @@
 {
- "generado": "2027-01-01T17:37",
+ "generado": "2027-01-01T23:21",
  "fuentes": {
   "cinemark": {
    "ok": true,
-   "actualizado": "2027-01-01T17:37"
+   "actualizado": "2027-01-01T23:21"
   },
   "cinexo": {
    "ok": true,
-   "actualizado": "2027-01-01T17:37"
+   "actualizado": "2027-01-01T23:21"
   },
   "lastipas": {
    "ok": true,
-   "actualizado": "2027-01-01T17:37"
+   "actualizado": "2027-01-01T23:21"
   },
   "cinemacenter": {
-   "ok": false,
-   "actualizado": "2026-12-30T23:03",
-   "error": "The operation timed out. en https://www.cinemacenter.com.ar/horarios"
+   "ok": true,
+   "actualizado": "2027-01-01T23:21"
   }
  },
  "peliculas": [
@@ -29,10 +28,10 @@
    "decididoPor": "Wikidata (idioma original: en)"
   },
   {
-   "id": "tt26735127",
-   "titulo": "JUMANJI: EN EL MUNDO REAL",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
-   "duracion": 121,
+   "id": "tt38077943",
+   "titulo": "HECHIZO: BIENVENIDOS A HEXE",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012623.jpg",
+   "duracion": 109,
    "idiomaOriginal": "otro",
    "decididoPor": "Wikidata (idioma original: en)"
   },
@@ -45,10 +44,10 @@
    "decididoPor": "Wikidata (idioma original: en)"
   },
   {
-   "id": "tt38077943",
-   "titulo": "HECHIZO: BIENVENIDOS A HEXE",
-   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00012623.jpg",
-   "duracion": 109,
+   "id": "tt26735127",
+   "titulo": "JUMANJI: EN EL MUNDO REAL",
+   "poster": "https://cdn.cinemark.com.ar/content/posters/HO00013605.jpg",
+   "duracion": 121,
    "idiomaOriginal": "otro",
    "decididoPor": "Wikidata (idioma original: en)"
   },
@@ -79,244 +78,17 @@
  ],
  "funciones": [
   {
-   "cine": "lastipas",
-   "pelicula": "tt26735127",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T18:00",
-   "formato": "3D · 4D",
-   "version": "CAST",
-   "sala": "Sala 2 XL",
-   "compra": "https://lastipascinemas.com.ar/movie/jumanji-en-el-mundo-real",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt21357150",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T18:10",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 3",
-   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt31378509",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T18:25",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt21357150",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T18:30",
-   "formato": "3D · 4D",
-   "version": "CAST",
-   "sala": "Sala 1",
-   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt26735127",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T18:30",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt21357150",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T18:45",
-   "formato": "3D",
-   "version": "CAST",
-   "sala": "Sala 3",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt31378509",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T19:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 4",
-   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt38077943",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T19:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt21357150",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T19:15",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt21357150",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T19:30",
-   "formato": "3D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt26735127",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T19:30",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 7",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt21357150",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T19:45",
-   "formato": "3D",
-   "version": "SUB",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt26735127",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T19:50",
-   "formato": "3D",
-   "version": "CAST",
-   "sala": "Sala 5",
-   "compra": "https://lastipascinemas.com.ar/movie/jumanji-en-el-mundo-real",
-   "estado": "ok"
-  },
-  {
    "cine": "altagracia",
    "pelicula": "tt21357150",
    "diaDeCine": "2027-01-01",
    "inicio": "2027-01-01T20:15",
    "formato": "2D",
    "version": "CAST",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19122&pid=463",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt26735127",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T20:15",
-   "formato": "3D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt21357150",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T21:00",
-   "formato": "3D · 4D",
-   "version": "CAST",
-   "sala": "Sala 2 XL",
-   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt21357150",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T21:20",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 3",
-   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt21357150",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T21:30",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 6",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt26735127",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T21:30",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 2",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "estado": "ok"
-  },
-  {
-   "cine": "altagracia",
-   "pelicula": "tt21357150",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T21:40",
-   "formato": "2D",
-   "version": "SUB",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19110&pid=463",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt26735127",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T21:40",
-   "formato": "3D · 4D",
-   "version": "CAST",
-   "sala": "Sala 1",
-   "compra": "https://lastipascinemas.com.ar/movie/jumanji-en-el-mundo-real",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt31378509",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T21:40",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 4",
-   "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "estado": "ok"
+   "compra": "https://www.cinemacenter.com.ar/ficha/5818",
+   "estado": "una_fuente",
+   "segun": {
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "altagracia",
@@ -325,96 +97,11 @@
    "inicio": "2027-01-01T22:00",
    "formato": "2D",
    "version": "SUB",
-   "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19141&pid=493",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt21357150",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T22:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 3",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt31378509",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T22:10",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 4",
-   "compra": "https://lastipascinemas.com.ar/movie/duna-parte-tres",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt26735127",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T22:30",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 5",
-   "compra": "https://lastipascinemas.com.ar/movie/jumanji-en-el-mundo-real",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt21357150",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T22:30",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 1",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "estado": "ok"
-  },
-  {
-   "cine": "lastipas",
-   "pelicula": "tt21357150",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T22:40",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 6",
-   "compra": "https://lastipascinemas.com.ar/movie/avengers-doomsday",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt31378509",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T22:50",
-   "formato": "2D",
-   "version": "SUB",
-   "sala": "Sala 7",
-   "compra": "https://www.cinemark.com.ar/pelicula/duna-parte-tres",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt26735127",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T23:00",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 8",
-   "compra": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real",
-   "estado": "ok"
-  },
-  {
-   "cine": "patioolmos",
-   "pelicula": "tt21357150",
-   "diaDeCine": "2027-01-01",
-   "inicio": "2027-01-01T23:05",
-   "formato": "2D",
-   "version": "CAST",
-   "sala": "Sala 5",
-   "compra": "https://www.cinemark.com.ar/pelicula/avengers-doomsday",
-   "estado": "ok"
+   "compra": "https://www.cinemacenter.com.ar/ficha/6191",
+   "estado": "una_fuente",
+   "segun": {
+    "cinemacenter": "SUB"
+   }
   },
   {
    "cine": "patioolmos",
@@ -743,7 +430,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19100&pid=463",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "lastipas",
@@ -852,7 +543,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19131&pid=493",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "lastipas",
@@ -873,7 +568,11 @@
    "formato": "3D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19117&pid=464",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "patioolmos",
@@ -971,7 +670,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19101&pid=463",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "lastipas",
@@ -1058,7 +761,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19132&pid=493",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "nuevocentro",
@@ -1134,7 +841,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19123&pid=463",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "nuevocentro",
@@ -1221,7 +932,11 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19111&pid=463",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "SUB",
+    "cinemacenter": "SUB"
+   }
   },
   {
    "cine": "lastipas",
@@ -1242,7 +957,11 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19142&pid=493",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "SUB",
+    "cinemacenter": "SUB"
+   }
   },
   {
    "cine": "nuevocentro",
@@ -1725,7 +1444,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19102&pid=463",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "lastipas",
@@ -1834,7 +1557,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19133&pid=493",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "lastipas",
@@ -1855,7 +1582,11 @@
    "formato": "3D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19118&pid=464",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "patioolmos",
@@ -1953,7 +1684,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19103&pid=463",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "lastipas",
@@ -2040,7 +1775,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19134&pid=493",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "nuevocentro",
@@ -2116,7 +1855,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19124&pid=463",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "nuevocentro",
@@ -2203,7 +1946,11 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19112&pid=463",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "SUB",
+    "cinemacenter": "SUB"
+   }
   },
   {
    "cine": "lastipas",
@@ -2224,7 +1971,11 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19143&pid=493",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "SUB",
+    "cinemacenter": "SUB"
+   }
   },
   {
    "cine": "nuevocentro",
@@ -2696,7 +2447,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19104&pid=463",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "lastipas",
@@ -2805,7 +2560,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19135&pid=493",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "lastipas",
@@ -2826,7 +2585,11 @@
    "formato": "3D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19119&pid=464",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "patioolmos",
@@ -2924,7 +2687,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19105&pid=463",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "lastipas",
@@ -3011,7 +2778,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19136&pid=493",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "nuevocentro",
@@ -3087,7 +2858,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19125&pid=463",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "nuevocentro",
@@ -3174,7 +2949,11 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19113&pid=463",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "SUB",
+    "cinemacenter": "SUB"
+   }
   },
   {
    "cine": "lastipas",
@@ -3195,7 +2974,11 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19144&pid=493",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "SUB",
+    "cinemacenter": "SUB"
+   }
   },
   {
    "cine": "nuevocentro",
@@ -4558,7 +4341,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19108&pid=463",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "lastipas",
@@ -4667,7 +4454,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19139&pid=493",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "lastipas",
@@ -4688,7 +4479,11 @@
    "formato": "3D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19121&pid=464",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "patioolmos",
@@ -4786,7 +4581,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19109&pid=463",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "lastipas",
@@ -4873,7 +4672,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19140&pid=493",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "nuevocentro",
@@ -4949,7 +4752,11 @@
    "formato": "2D",
    "version": "CAST",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19127&pid=463",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "CAST",
+    "cinemacenter": "CAST"
+   }
   },
   {
    "cine": "nuevocentro",
@@ -5036,7 +4843,11 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19115&pid=463",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "SUB",
+    "cinemacenter": "SUB"
+   }
   },
   {
    "cine": "lastipas",
@@ -5057,7 +4868,11 @@
    "formato": "2D",
    "version": "SUB",
    "compra": "https://www.cinealtagracia.com.ar/es-AR/compra?cid=4000&fid=19146&pid=493",
-   "estado": "ok"
+   "estado": "ok",
+   "segun": {
+    "cinexo": "SUB",
+    "cinemacenter": "SUB"
+   }
   },
   {
    "cine": "nuevocentro",
